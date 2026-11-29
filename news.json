@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "items": [
+    {
+      "fecha": "2026-11-29",
+      "categoria": "Exportación",
+      "titulo": "OCDE: Argentina, tercera en el mundo en restricciones a la exportación de granos, detrás de Rusia e India",
+      "resumen": "Un informe de la OCDE basado en la base AMIS del G20 ubica a Argentina entre los tres países que más restringen la exportación de maíz, arroz, soja y trigo, detrás de Rusia e India. Entre julio de 2025 y junio de 2026, cerca del 75% de las medidas vigentes se concentraron en esas tres economías. En Argentina, el 100% de las restricciones son derechos de exportación sobre maíz, soja y trigo. El cronograma oficial de junio de 2026 prevé bajas graduales hasta diciembre de 2028.",
+      "porque": "Los derechos de exportación siguen siendo el principal costo extra para exportar granos: si exportás o asesorás a productores, seguí el cronograma de bajas porque cambia el precio que se puede ofrecer cada año.",
+      "claves": [
+        "detrás de Rusia e India",
+        "el 100% de las restricciones son derechos de exportación sobre maíz, soja y trigo",
+        "prevé bajas graduales hasta diciembre de 2028"
+      ],
+      "fuentes": [
+        {
+          "nombre": "El Día",
+          "url": "https://www.eldia.com/economia-dominical/argentina-podio-en-restricciones-para-las-exportaciones-agricolas-economia-dominical_1795919420",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Si estudiás comex o exportás agro, este ranking explica por qué los derechos de exportación pesan tanto en la competitividad argentina.",
+      "agregado": "2026-11-29T07:58:00-03:00"
+    },
     {
       "fecha": "2026-11-28",
       "categoria": "ARCA · Aduana",
@@ -896,51 +919,6 @@
       "sector": "Mundo",
       "urgencia": "Informativa",
       "impacto": "Pedile a tu forwarder que actualice el BAF: con el crudo en baja, el recargo debería bajar.",
-      "agregado": "2026-11-20T10:05:00-03:00"
-    },
-    {
-      "fecha": "2026-11-19",
-      "categoria": "INDEC",
-      "titulo": "Exportaciones récord en octubre: US$10.061 millones y superávit de US$3.394 millones",
-      "resumen": "Según el INDEC, en octubre las exportaciones sumaron US$10.061 millones (+26,4% interanual), un récord histórico, y las importaciones US$6.668 millones (-6,7%). El superávit fue de US$3.394 millones. Combustibles y energía crecieron 93,9% (US$1.734 millones); las MOA sumaron US$3.314 millones y las MOI US$2.685 millones. En enero-octubre las exportaciones suben 22,1% y las importaciones bajan 2,9%.",
-      "porque": "Más dólares de exportación sostienen la oferta para pagar importaciones, mientras las compras al exterior siguen cayendo.",
-      "claves": [
-        "US$10.061 millones (+26,4% interanual)",
-        "superávit fue de US$3.394 millones",
-        "importaciones US$6.668 millones (-6,7%)"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Bloomberg Línea",
-          "url": "https://www.bloomberglinea.com/latinoamerica/argentina/exportaciones-argentinas-marcaron-record-en-octubre-y-el-superavit-comercial-supero-los-us3000-millones/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Informativa",
-      "impacto": "Si importás, el dato confirma un mercado interno más flojo: las importaciones caen en el año.",
-      "agregado": "2026-11-20T10:05:00-03:00"
-    },
-    {
-      "fecha": "2026-11-19",
-      "categoria": "Dólar",
-      "titulo": "El mayorista marcó otro récord en $1.565 y el BCRA compró apenas US$3 millones",
-      "resumen": "El dólar mayorista subió $5,50 y cerró en $1.565, cuarta suba seguida y nuevo máximo nominal. El BCRA compró solo US$3 millones, la menor compra desde que empezó su programa de acumulación; en noviembre lleva US$344 millones. Las reservas brutas bajaron US$108 millones por la caída del oro.",
-      "porque": "Con el mayorista subiendo cuatro días seguidos, quien tiene que pagar importaciones en dólares paga más pesos cada día.",
-      "claves": [
-        "cerró en $1.565",
-        "compró solo US$3 millones"
-      ],
-      "fuentes": [
-        {
-          "nombre": "BAE Negocios",
-          "url": "https://www.baenegocios.com/finanzas/el-banco-central-redujo-sus-compras-de-dolares-a-apenas-usd-3-millones-y-las-reservas-cayeron/",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Informativa",
-      "impacto": "Tomá $1.565 como referencia para cotizar y revisá tus pagos pendientes al exterior.",
       "agregado": "2026-11-20T10:05:00-03:00"
     }
   ]
