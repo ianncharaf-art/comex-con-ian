@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T12:14:19+00:00",
+ "actualizado": "2026-11-29T12:14:12+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -423,6 +423,24 @@
    "noticia": "Ormuz: dos tanqueros se incendiaron por minas; EE.UU. ya desvió 158 buques e inhabilitó seis desde abril; la OPEP+ (cerca del 35% del petróleo mundial) tendría un acuerdo para mantener producción hasta el primer trimestre de 2027.",
    "para": "Graciela",
    "titulo": "Si importás de Asia, antes de aceptar una cotización pedí esto."
+  },
+  "guion-2026-11-28-3": {
+   "fecha": "2026-11-28",
+   "fuente": "https://www.infobae.com/movant/2026/11/28/cuales-son-las-diferencias-entre-un-despachante-de-aduana-de-otros-paises-y-uno-argentino/",
+   "guion": "GANCHO: \"¿Se puede importar sin despachante? Sí. ¿Conviene? Mirá.\"\n\n1. \"Desde el DNU 70 de 2023 podés hacer el trámite vos mismo ante ARCA, como declarante.\" (en pantalla: sin despachante = legal)\n2. \"En Chile, en cambio, es obligatorio si la operación pasa los 1.000 dólares.\" (en pantalla: Chile: obligatorio +US$1.000)\n3. \"Pero en el mundo, aun donde es optativo, más del 85% de las operaciones se hacen con despachante.\" (en pantalla: 85% usa despachante)\n4. \"Si lo hacés solo y te equivocás, la multa es toda tuya.\" (en pantalla: el riesgo es tuyo)\n\nMI LECTURA: que se pueda no quiere decir que convenga; para tus primeras importaciones, el despachante te cuida más de lo que te cuesta.\n\nCIERRE: \"¿Vos lo harías solo o con despachante? Comentá.\"\n\nFUENTE para el caption: Infobae Movant, 28/11/2026.",
+   "kind": "guion",
+   "noticia": "Desde el DNU 70/2023 (art. 37 del Código Aduanero) importadores y exportadores pueden despachar como 'declarante' ante ARCA sin despachante; en Chile es obligatorio arriba de US$1.000 FOB; según la OMA, más del 85% de las operaciones se hace con despachante aun donde es optativo.",
+   "para": "Tomi",
+   "titulo": "¿Se puede importar sin despachante? Sí. ¿Conviene? Mirá."
+  },
+  "guion-2026-11-29-1": {
+   "fecha": "2026-11-29",
+   "fuente": "https://www.eldia.com/economia-dominical/argentina-podio-en-restricciones-para-las-exportaciones-agricolas-economia-dominical_1795919420",
+   "guion": "GANCHO: \"Argentina está en el podio mundial de algo que no está bueno.\"\n\n1. \"Según la OCDE, somos el tercer país que más restringe la exportación de granos, detrás de Rusia e India.\" (en pantalla: 1. Rusia 2. India 3. Argentina)\n2. \"Entre los tres concentran cerca del 75% de las medidas del mundo.\" (en pantalla: 75%)\n3. \"En nuestro caso, el 100% son derechos de exportación: maíz, soja y trigo.\" (en pantalla: 100% retenciones)\n4. \"Hay un cronograma de bajas graduales hasta diciembre de 2028.\" (en pantalla: bajas hasta dic-2028)\n\nMI LECTURA: si exportás granos o trabajás con productores, seguí ese cronograma, porque cambia el precio que podés pagar u ofrecer cada año.\n\nCIERRE: \"¿Creés que el cronograma se cumple? Comentá.\"\n\nFUENTE para el caption: El Día, 29/11/2026.",
+   "kind": "guion",
+   "noticia": "OCDE (base AMIS del G20): Argentina es tercera en restricciones a la exportación de maíz, arroz, soja y trigo, detrás de Rusia e India; las tres concentran ~75% de las medidas (jul-2025 a jun-2026); en Argentina el 100% son derechos de exportación; cronograma de bajas hasta diciembre de 2028.",
+   "para": "Graciela",
+   "titulo": "Argentina está en el podio mundial de algo que no está bueno."
   },
   "sem-2026-10-26": {
    "carruseles": [
