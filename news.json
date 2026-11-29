@@ -3,6 +3,29 @@
   "items": [
     {
       "fecha": "2026-11-29",
+      "categoria": "Mundo",
+      "titulo": "OPEP+ no cambia su producción: mantendría las metas en el primer trimestre de 2027 y posterga la revisión de capacidad",
+      "resumen": "La OPEP+ se reunió el domingo y su comunicado no anunció cambios en los niveles de producción. Según delegados, los miembros acordaron en principio mantener las metas sin cambios en el primer trimestre de 2027. La revisión de la capacidad de cada país se extendió hasta fines de marzo, tras los reclamos de Irak y Kazajistán, y se discutirá en junio. El grupo advirtió que reparar la infraestructura energética dañada es costoso y lleva mucho tiempo. La producción de la OPEP+ subió 2,04 millones de barriles diarios en octubre, a 41,23 millones.",
+      "porque": "Sin más oferta de la OPEP+ y con Ormuz complicado, el petróleo no tiene un freno claro a la baja: los recargos por combustible en fletes pueden seguir altos en el arranque de 2027.",
+      "claves": [
+        "su comunicado no anunció cambios en los niveles de producción",
+        "mantener las metas sin cambios en el primer trimestre de 2027",
+        "los recargos por combustible en fletes pueden seguir altos en el arranque de 2027"
+      ],
+      "fuentes": [
+        {
+          "nombre": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Si presupuestás importaciones para el primer trimestre de 2027, no cuentes con una baja del flete por el lado del combustible.",
+      "agregado": "2026-11-29T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-11-29",
       "categoria": "Exportación",
       "titulo": "OCDE: Argentina, tercera en el mundo en restricciones a la exportación de granos, detrás de Rusia e India",
       "resumen": "Un informe de la OCDE basado en la base AMIS del G20 ubica a Argentina entre los tres países que más restringen la exportación de maíz, arroz, soja y trigo, detrás de Rusia e India. Entre julio de 2025 y junio de 2026, cerca del 75% de las medidas vigentes se concentraron en esas tres economías. En Argentina, el 100% de las restricciones son derechos de exportación sobre maíz, soja y trigo. El cronograma oficial de junio de 2026 prevé bajas graduales hasta diciembre de 2028.",
