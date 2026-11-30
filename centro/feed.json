@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T12:14:12+00:00",
+ "actualizado": "2026-11-30T12:14:12+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -433,6 +433,15 @@
    "para": "Tomi",
    "titulo": "¿Se puede importar sin despachante? Sí. ¿Conviene? Mirá."
   },
+  "guion-2026-11-28-4": {
+   "fecha": "2026-11-28",
+   "fuente": "https://examedia.com.ar/portada/post/88321095",
+   "guion": "GANCHO: \"Argentina cosechó como nunca, pero mover los granos nos sale más caro que a Brasil.\"\n\n1. \"La cosecha fue récord: 171 millones de toneladas, 30 millones más que la anterior.\" (en pantalla: 171 M t récord)\n2. \"Pero mover granos acá cuesta 10% más que en Brasil y 36% más que en Estados Unidos.\" (en pantalla: +10% vs Brasil · +36% vs EE.UU.)\n3. \"¿Por qué? El 90% de la carga viaja en camión.\" (en pantalla: 90% en camión)\n\nMI LECTURA: producir ya sabemos; el cuello de botella es llevarlo al puerto, y ahí hay un montón de trabajo y negocio para el que entienda de logística.\n\nCIERRE: \"¿Sabías que casi todo viaja en camión? Comentá.\"\n\nFUENTE para el caption: Examedia con datos de FADA, 28/11/2026.",
+   "kind": "guion",
+   "noticia": "Cosecha 2025/26 récord de 171 millones de toneladas (+30 M), con 72,5 M t de maíz y 27,8 M t de trigo; según FADA mover granos cuesta 10% más que en Brasil y 36% más que en EE.UU., y el 90% viaja en camión.",
+   "para": "Tomi",
+   "titulo": "Argentina cosechó como nunca, pero mover los granos nos sale más caro que a Brasil."
+  },
   "guion-2026-11-29-1": {
    "fecha": "2026-11-29",
    "fuente": "https://www.eldia.com/economia-dominical/argentina-podio-en-restricciones-para-las-exportaciones-agricolas-economia-dominical_1795919420",
@@ -441,6 +450,15 @@
    "noticia": "OCDE (base AMIS del G20): Argentina es tercera en restricciones a la exportación de maíz, arroz, soja y trigo, detrás de Rusia e India; las tres concentran ~75% de las medidas (jul-2025 a jun-2026); en Argentina el 100% son derechos de exportación; cronograma de bajas hasta diciembre de 2028.",
    "para": "Graciela",
    "titulo": "Argentina está en el podio mundial de algo que no está bueno."
+  },
+  "guion-2026-11-30-1": {
+   "fecha": "2026-11-30",
+   "fuente": "https://www.shippingherald.com/oil-gains-but-heads-for-first-monthly-loss-in-five-on-middle-east-exports/",
+   "guion": "GANCHO: \"El petróleo bajó casi 20% en noviembre. ¿Te bajaron el flete?\"\n\n1. \"El Brent y el WTI cierran el mes con una caída de cerca del 19%.\" (en pantalla: -19% en noviembre)\n2. \"Es la primera baja mensual desde junio.\" (en pantalla: primera baja desde junio)\n3. \"Pero Ormuz sigue en conflicto y la OPEP+ no se puso de acuerdo para 2027.\" (en pantalla: riesgo sigue)\n\nMI LECTURA: si el combustible bajó, el recargo BAF también debería bajar; pedile a tu forwarder que lo actualice antes de cerrar la próxima cotización.\n\nCIERRE: \"¿Tu forwarder te actualizó el BAF este mes? Guardalo.\"\n\nFUENTE para el caption: Shipping Herald, 30/11/2026.",
+   "kind": "guion",
+   "noticia": "Brent US$96,37 y WTI US$83,90 el 30/11, pero ambos cierran noviembre con una caída de cerca del 19%, la primera baja mensual desde junio; la OPEP+ no acordó su producción para 2027.",
+   "para": "Graciela",
+   "titulo": "El petróleo bajó casi 20% en noviembre. ¿Te bajaron el flete?"
   },
   "sem-2026-10-26": {
    "carruseles": [
