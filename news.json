@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "items": [
+    {
+      "fecha": "2026-11-30",
+      "categoria": "Mundo",
+      "titulo": "El petróleo cierra noviembre con una caída de cerca del 19%, la primera baja mensual desde junio",
+      "resumen": "El Brent subía 0,97% a US$96,37 y el WTI 0,99% a US$83,90 el lunes a la mañana, pero ambos van a cerrar noviembre con una caída de cerca del 19%, la primera baja mensual desde junio. Pese a los ataques en Ormuz y a instalaciones sauditas, los productores del Golfo exportaron cerca de 15 millones de barriles diarios en septiembre y octubre, según Kpler. El domingo la OPEP+ no logró acordar su política de producción para 2027 por la disputa con Irak sobre la evaluación de capacidad.",
+      "porque": "Una baja del petróleo de casi 20% en el mes puede empezar a aliviar los recargos por combustible de los fletes, pero con Ormuz en conflicto conviene pedirle al forwarder que actualice el BAF antes de cerrar.",
+      "claves": [
+        "van a cerrar noviembre con una caída de cerca del 19%",
+        "la OPEP+ no logró acordar su política de producción para 2027",
+        "pedirle al forwarder que actualice el BAF antes de cerrar"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Shipping Herald (Reuters)",
+          "url": "https://www.shippingherald.com/oil-gains-but-heads-for-first-monthly-loss-in-five-on-middle-east-exports/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Si negociás fletes para diciembre o enero, la baja del crudo es un argumento para pedir recargos por combustible más bajos.",
+      "agregado": "2026-11-30T07:58:00-03:00"
+    },
     {
       "fecha": "2026-11-29",
       "categoria": "Mundo",
@@ -734,215 +757,6 @@
       "urgencia": "Media",
       "impacto": "Si tenés pagos al exterior o financiación en dólares, revisalos el lunes: el contexto se puso más tenso.",
       "agregado": "2026-11-21T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-20",
-      "categoria": "Dólar",
-      "titulo": "El mayorista cerró en $1.580 con la mayor suba semanal en 19 meses y la brecha llegó a 12,8%",
-      "resumen": "El dólar mayorista subió $15 (1%) y cerró en $1.580; en la semana subió 2,4%, la mayor suba semanal desde abril de 2025. El contado con liquidación terminó en $1.782,10 y la brecha con el mayorista llegó a 12,8%, la más alta desde la salida del cepo para personas en abril de 2025. El BCRA no compró dólares y las reservas brutas bajaron US$81 millones, a US$49.362 millones. El techo de la banda cambiaria está en $1.976,68.",
-      "porque": "Con el dólar subiendo 2,4% en una semana y la brecha en máximos, conviene revisar precios de reposición y cerrar pagos al exterior sin esperar.",
-      "claves": [
-        "cerró en $1.580",
-        "la brecha con el mayorista llegó a 12,8%",
-        "El BCRA no compró dólares"
-      ],
-      "fuentes": [
-        {
-          "nombre": "El Argentino Diario",
-          "url": "https://elargentinodiario.com.ar/zona-destacada/20/11/2026/el-dolar-mayorista-cerro-a-1-580-con-la-mayor-suba-semanal-en-19-meses/",
-          "oficial": false
-        },
-        {
-          "nombre": "Cholila Online",
-          "url": "https://cholilaonline.ar/2026/11/suba-dolar-mayorista-bcra-freno-compras-reservas-bajaron.html",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Media",
-      "impacto": "Si importás, actualizá tus precios de reposición con $1.580 de referencia.",
-      "agregado": "2026-11-20T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-20",
-      "categoria": "Comercio exterior",
-      "titulo": "El flete ya pesa más del 6% del valor importado y desde China subió 54%",
-      "resumen": "Según datos del INDEC de octubre, el flete representa 64,2 dólares por cada 1.000 dólares importados a valor FOB, 17,4% más que un año antes. El flete promedio llegó a 143,1 dólares por tonelada (+19%), el más alto desde comienzos de 2025. Desde China, que explica el 41,1% del total, el flete fue de 398,7 dólares por tonelada (+54,3%) y equivale a 106 dólares por cada 1.000 FOB; desde el Mercosur, 70,9 dólares por tonelada.",
-      "porque": "Desde China el flete ya es más del 10% del valor de la mercadería: si no lo calculás bien, se te come el margen.",
-      "claves": [
-        "64,2 dólares por cada 1.000 dólares importados",
-        "398,7 dólares por tonelada (+54,3%)",
-        "se te come el margen"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Infobae Movant",
-          "url": "https://www.infobae.com/movant/2026/11/20/comercio-exterior-argentino-el-flete-representa-mas-del-6-del-valor-importado/",
-          "oficial": false
-        }
-      ],
-      "sector": "Logística y Fletes",
-      "urgencia": "Media",
-      "impacto": "Al calcular el costo de importar desde China, sumá al menos 10% de flete sobre el FOB y pedí varias cotizaciones.",
-      "agregado": "2026-11-20T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-20",
-      "categoria": "Exportación",
-      "titulo": "El petróleo explicó el 47% del superávit de octubre y ya supera a la harina de soja en el año",
-      "resumen": "Las exportaciones de combustibles y energía sumaron US$1.734 millones en octubre (+93,9%) y aportaron US$1.600 millones al superávit, el 47% del saldo de US$3.394 millones. El petróleo crudo exportó US$1.169 millones, más del doble que un año antes, y el maíz US$887 millones (+139,3%). En enero-octubre el crudo suma US$8.923 millones, por encima de la harina y pellets de soja (US$7.891 millones), y las exportaciones totales (US$87.328 millones) ya superan a todo 2025.",
-      "porque": "El superávit depende cada vez más del petróleo: si el crudo sigue bajando, entran menos dólares para pagar importaciones.",
-      "claves": [
-        "el 47% del saldo de US$3.394 millones",
-        "ya superan a todo 2025"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Ámbito",
-          "url": "https://www.ambito.com/energia/boom-energetico-el-petroleo-lidera-las-exportaciones-y-el-sector-aporto-el-47-del-superavit-comercial-octubre-n6347477",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Informativa",
-      "impacto": "Si trabajás con energía o agro, son los sectores que más empujan las exportaciones este año.",
-      "agregado": "2026-11-20T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-20",
-      "categoria": "Comercio exterior",
-      "titulo": "Las compras por courier crecieron 53%: US$1.064 millones en diez meses",
-      "resumen": "Según datos del INDEC, las compras vía courier sumaron US$1.064 millones entre enero y octubre de 2026, 53,2% más que en el mismo período de 2025; solo en octubre fueron US$104 millones (+12,2%). El régimen permite hasta cinco envíos por persona por año, de hasta US$3.000 y 50 kilos cada uno, con no más de tres unidades iguales y para uso personal. Los primeros US$400 FOB de cada envío no pagan derechos ni tasa de estadística, pero sí IVA.",
-      "porque": "El courier se volvió un canal masivo, pero es para uso personal: si comprás para revender, necesitás importar como importador registrado.",
-      "claves": [
-        "US$1.064 millones entre enero y octubre",
-        "hasta cinco envíos por persona por año",
-        "Los primeros US$400 FOB de cada envío no pagan derechos ni tasa de estadística"
-      ],
-      "fuentes": [
-        {
-          "nombre": "BAE Negocios",
-          "url": "https://www.baenegocios.com/economia/aumentaron-un-53-las-compras-via-courier-cuantas-se-pueden-hacer-al-ano-y-cual-es-el-limite-de-dinero/",
-          "oficial": false
-        }
-      ],
-      "sector": "Régimen Courier / PyMEs",
-      "urgencia": "Informativa",
-      "impacto": "Antes de comprar, revisá cuántos envíos te quedan en el servicio \"Envíos Postales Internacionales\" de ARCA.",
-      "agregado": "2026-11-20T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-20",
-      "categoria": "Comercio exterior",
-      "titulo": "Tesla lanza hoy en Argentina el Model 3 y el Model Y, importados de China, desde US$41.590",
-      "resumen": "Tesla empezó a vender en Argentina el Model 3 y el Model Y, importados de China por venta directa, con cinco versiones entre US$41.590 y US$54.590. Las primeras entregas están previstas para marzo y abril de 2027. Según la nota, las primeras unidades entran con arancel de importación de 0% dentro del cupo anual de 50.000 vehículos electrificados sin arancel extrazona. El lanzamiento oficial es hoy en La Boca.",
-      "porque": "Es un caso concreto de cómo un cupo arancelario cambia el negocio: sin el 0% de arancel, estos precios no serían posibles.",
-      "claves": [
-        "entre US$41.590 y US$54.590",
-        "marzo y abril de 2027",
-        "cupo anual de 50.000 vehículos electrificados"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Urgente24",
-          "url": "https://urgente24.com/zona-/tesla-activa-sus-autos-argentina-y-javier-milei-va-al-lanzamiento-n637183",
-          "oficial": false
-        }
-      ],
-      "sector": "ARCA / Aduana",
-      "urgencia": "Informativa",
-      "impacto": "Si importás autos o autopartes, seguí cómo se reparte el cupo de electrificados: define quién entra sin arancel.",
-      "agregado": "2026-11-20T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-20",
-      "categoria": "Exportación",
-      "titulo": "Carne a la UE: Economía unifica los requisitos para el cupo de 20.000 toneladas sin arancel",
-      "resumen": "Por la Resolución 2003/2026 del Ministerio de Economía, se unifican las exigencias para el cupo anual de 20.000 toneladas de cortes enfriados y congelados con arancel cero hacia la Unión Europea, y se derogan las resoluciones 1466/2011 y 145/2014. Los registros se integran con el SIF, la identificación electrónica individual del ganado y el Sigsa del SENASA. La hacienda apta para la UE se faena primero, se valida la letra \"W\" en medias reses y las cajas deben ir cerradas con fajas de seguridad, número de tropa y la sigla \"SC-W\".",
-      "porque": "Es la puerta de entrada de la carne argentina sin arancel a Europa: un error de trazabilidad o rotulado deja la carga fuera del cupo.",
-      "claves": [
-        "Resolución 2003/2026",
-        "cupo anual de 20.000 toneladas",
-        "la sigla \"SC-W\""
-      ],
-      "fuentes": [
-        {
-          "nombre": "Urgente24",
-          "url": "https://urgente24.com/dinero/carne-exportacion-cumplir-europa-caputo-actualizo-requisitos-clave-n637175",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Alta",
-      "impacto": "Si exportás carne a la UE dentro del cupo, revisá trazabilidad, faena y rotulado con los nuevos requisitos.",
-      "agregado": "2026-11-20T10:05:00-03:00"
-    },
-    {
-      "fecha": "2026-11-20",
-      "categoria": "Exportación",
-      "titulo": "Exportar más caro no es exportar más: 8 de cada 10 dólares nuevos de octubre vinieron por precios",
-      "resumen": "Según un análisis de El Economista sobre los datos del INDEC, en octubre los precios de exportación subieron 19,7% y las cantidades solo 5,6%. De unos US$2.100 millones adicionales, US$1.656 millones se explican por precios y US$442 millones por volumen. Las importaciones cayeron 17,3% en cantidades; las piezas para bienes de capital bajaron 27,7% en cantidades.",
-      "porque": "Si el récord depende de precios (sobre todo petróleo), puede darse vuelta rápido si bajan las cotizaciones; la caída de importaciones de piezas también anticipa menos producción.",
-      "claves": [
-        "los precios de exportación subieron 19,7% y las cantidades solo 5,6%",
-        "puede darse vuelta rápido si bajan las cotizaciones"
-      ],
-      "fuentes": [
-        {
-          "nombre": "El Economista",
-          "url": "https://eleconomista.com.ar/economia/exportar-mas-caro-exportar-mas-n99801",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Informativa",
-      "impacto": "Para entender tu mercado, separá precio de volumen: vender lo mismo más caro no es crecer.",
-      "agregado": "2026-11-20T10:05:00-03:00"
-    },
-    {
-      "fecha": "2026-11-20",
-      "categoria": "Mundo",
-      "titulo": "APEC: Trump y Xi no tocaron aranceles y la tregua comercial sigue venciendo el 10 de enero",
-      "resumen": "En la cumbre de APEC en Shenzhen (18 y 19 de noviembre), Trump y Xi acordaron redactar un plan de acción para una relación de \"estabilidad estratégica\", sin contenido ni plazo. No se anunciaron cambios de aranceles: la tregua de Busan vence el 10 de enero de 2027. Hasta esa fecha siguen suspendidos el arancel adicional chino de 24% a bienes de EE.UU. (el 10% se mantiene), los controles chinos a tierras raras y las tasas portuarias a buques vinculados a EE.UU.",
-      "porque": "Si la tregua no se renueva el 10 de enero, vuelven aranceles y tasas portuarias entre las dos mayores economías, y eso mueve fletes y precios de lo que Argentina importa de China.",
-      "claves": [
-        "la tregua de Busan vence el 10 de enero de 2027",
-        "No se anunciaron cambios de aranceles"
-      ],
-      "fuentes": [
-        {
-          "nombre": "China Briefing",
-          "url": "https://www.china-briefing.com/news/apec-2026-in-shenzhen-what-the-leaders-meeting-and-trump-xi-talks-mean-for-business/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Media",
-      "impacto": "Si importás de China para el verano, planificá embarques sabiendo que el 10 de enero puede cambiar el escenario.",
-      "agregado": "2026-11-20T10:05:00-03:00"
-    },
-    {
-      "fecha": "2026-11-20",
-      "categoria": "Mundo",
-      "titulo": "El petróleo va a su tercera semana de baja: Brent en US$90,33 porque Ormuz volvió a niveles cercanos a la preguerra",
-      "resumen": "El Brent caía 1,79% a US$90,33 y se encaminaba a una baja semanal de 6%; el WTI bajaba a US$81,59. Es la tercera semana seguida de caída: el tránsito por Ormuz volvió a niveles cercanos a los de antes de la guerra y crecen las expectativas de exceso de oferta, aunque siguen los incidentes (dos petroleros chocaron con minas). La OPEP+ se reúne el 29 de noviembre.",
-      "porque": "Petróleo más barato debería ir bajando los recargos por combustible en los fletes, pero también achica el ingreso de dólares por exportaciones de crudo argentino.",
-      "claves": [
-        "tercera semana seguida de caída",
-        "Ormuz volvió a niveles cercanos a los de antes de la guerra",
-        "bajando los recargos por combustible en los fletes"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Reuters (vía Yahoo Finance)",
-          "url": "https://finance.yahoo.com/news/oil-prices-edge-higher-houthi-020004794.html",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Pedile a tu forwarder que actualice el BAF: con el crudo en baja, el recargo debería bajar.",
-      "agregado": "2026-11-20T10:05:00-03:00"
     }
   ]
 }
