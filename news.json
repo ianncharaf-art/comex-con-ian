@@ -3,6 +3,57 @@
   "items": [
     {
       "fecha": "2026-11-30",
+      "categoria": "Dólar",
+      "titulo": "El BCRA hizo su mayor compra del mes y cerró noviembre con más de USD 500 millones; el mayorista terminó en $1.610",
+      "resumen": "El Banco Central compró USD 112 millones este lunes, la mayor compra desde el 15 de octubre, y adquirió USD 517 millones en noviembre, el segundo monto más bajo del año. El tipo de cambio mayorista cerró en $1.610, cinco pesos por encima del viernes. Las reservas brutas finalizaron noviembre en USD 47.436 millones, tras una caída de USD 1.262 millones por movimientos de fin de mes.",
+      "porque": "El mayorista es la referencia para liquidar importaciones y exportaciones: cerró el mes en su nivel más alto.",
+      "claves": [
+        "El tipo de cambio mayorista cerró en $1.610",
+        "adquirió USD 517 millones en noviembre, el segundo monto más bajo del año",
+        "finalizaron noviembre en USD 47.436 millones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/30/el-banco-central-concreto-la-mayor-compra-de-dolares-del-mes-y-sumo-mas-de-usd-500-millones-en-noviembre/",
+          "oficial": false
+        },
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/finanzas/el-bcra-acelero-las-compras-dolares-pero-cerro-noviembre-el-segundo-peor-saldo-del-ano-n6350957",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Media",
+      "impacto": "Si tenés pagos al exterior o cobros de exportación pendientes, el mayorista arranca diciembre en $1.610. Conviene recalcular costos con ese valor.",
+      "agregado": "2026-11-30T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-11-30",
+      "categoria": "Mundo",
+      "titulo": "IEA: depender menos del estrecho de Ormuz costaría USD 40.000 millones y sumaría USD 2 a cada barril de Medio Oriente",
+      "resumen": "Según el World Energy Outlook 2026 de la Agencia Internacional de Energía, construir y ampliar oleoductos alternativos a Ormuz costaría unos USD 40.000 millones y agregaría USD 2 al costo de cada barril exportado desde Medio Oriente. La IEA proyecta que las exportaciones por el estrecho caerían a 8,5 millones de barriles diarios en 2030 y a menos de 2 millones en 2035, y advierte que las rutas alternativas enfrentan los mismos riesgos geopolíticos.",
+      "porque": "Un petróleo estructuralmente más caro encarece fletes, combustibles y plásticos, y eso se traslada al costo de traer o mandar mercadería desde Argentina.",
+      "claves": [
+        "costaría unos USD 40.000 millones",
+        "agregaría USD 2 al costo de cada barril exportado desde Medio Oriente",
+        "encarece fletes, combustibles y plásticos"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Fortune",
+          "url": "https://fortune.com/2026/11/30/cost-of-strait-of-hormuz-alternatives-40-billion-dollars/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "No cambia nada mañana, pero confirma que el sobrecosto del petróleo por Ormuz va a durar años. Tenelo en cuenta al proyectar fletes de 2027.",
+      "agregado": "2026-11-30T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-11-30",
       "categoria": "Exportación",
       "titulo": "La carne argentina va hacia su mejor año exportador en más de 100 años: USD 4.160 millones en 10 meses",
       "resumen": "Según un análisis de Rosgan con datos de INDEC y el consorcio ABC, en octubre se exportaron 92.884 toneladas equivalente peso carcasa, la segunda cifra mensual más alta desde que hay registros confiables. En los primeros 10 meses los ingresos llegaron a USD 4.160 millones, un 38% más que en igual período de 2025, con un valor promedio de USD 6.810 por tonelada en octubre. El acumulado de 12 meses suma 907.000 toneladas y podría superar el récord de 981.000 toneladas de 1924.",
