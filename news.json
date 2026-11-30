@@ -3,6 +3,52 @@
   "items": [
     {
       "fecha": "2026-11-30",
+      "categoria": "Exportación",
+      "titulo": "La carne argentina va hacia su mejor año exportador en más de 100 años: USD 4.160 millones en 10 meses",
+      "resumen": "Según un análisis de Rosgan con datos de INDEC y el consorcio ABC, en octubre se exportaron 92.884 toneladas equivalente peso carcasa, la segunda cifra mensual más alta desde que hay registros confiables. En los primeros 10 meses los ingresos llegaron a USD 4.160 millones, un 38% más que en igual período de 2025, con un valor promedio de USD 6.810 por tonelada en octubre. El acumulado de 12 meses suma 907.000 toneladas y podría superar el récord de 981.000 toneladas de 1924.",
+      "porque": "Muestra que el precio y la demanda externa de la carne están en máximos: es un rubro donde exportar hoy deja más dólares por tonelada que hace un año.",
+      "claves": [
+        "USD 4.160 millones, un 38% más que en igual período de 2025",
+        "USD 6.810 por tonelada",
+        "podría superar el récord de 981.000 toneladas de 1924"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/30/la-carne-argentina-se-encamina-a-su-mejor-ano-de-exportaciones-en-mas-de-100-anos/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Si exportás o abastecés a frigoríficos, el precio por tonelada está en récord. Para el resto es una señal de qué rubros traen dólares al país.",
+      "agregado": "2026-11-30T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-11-30",
+      "categoria": "Dólar",
+      "titulo": "Dólar: noviembre cierra con suba de 4,3% del mayorista, brecha en 10% y reservas en USD 48.733 millones",
+      "resumen": "El dólar mayorista quedó próximo a $1.600 y la suba de noviembre alcanza 4,3%. La brecha con el contado con liquidación se redujo al 10%, desde un máximo del 14%, y las reservas brutas quedaron en USD 48.733 millones, un piso desde el 2 de octubre. El tipo de cambio real multilateral mejoró unos dos puntos, pero la devaluación del real neutralizó la mejora: el índice bilateral con Brasil bajó de 86,5 a 77,2 puntos entre el 23 de octubre y el 26 de noviembre.",
+      "porque": "Con el real más barato, los productos de Brasil son más competitivos frente a los argentinos aunque el dólar haya subido acá.",
+      "claves": [
+        "la suba de noviembre alcanza 4,3%",
+        "La brecha con el contado con liquidación se redujo al 10%",
+        "el índice bilateral con Brasil bajó de 86,5 a 77,2 puntos"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/30/salto-del-dolar-hubo-una-mejora-acotada-de-la-competitividad-cambiaria-y-la-brecha-quedo-en-10-por-ciento/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Media",
+      "impacto": "Si importás de Brasil, hoy te sale relativamente más barato; si exportás a Brasil, perdiste competitividad en el último mes.",
+      "agregado": "2026-11-30T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-11-30",
       "categoria": "Mundo",
       "titulo": "El petróleo cierra noviembre con una caída de cerca del 19%, la primera baja mensual desde junio",
       "resumen": "El Brent subía 0,97% a US$96,37 y el WTI 0,99% a US$83,90 el lunes a la mañana, pero ambos van a cerrar noviembre con una caída de cerca del 19%, la primera baja mensual desde junio. Pese a los ataques en Ormuz y a instalaciones sauditas, los productores del Golfo exportaron cerca de 15 millones de barriles diarios en septiembre y octubre, según Kpler. El domingo la OPEP+ no logró acordar su política de producción para 2027 por la disputa con Irak sobre la evaluación de capacidad.",
