@@ -3,6 +3,52 @@
   "items": [
     {
       "fecha": "2026-12-01",
+      "categoria": "Dólar",
+      "titulo": "El BCRA arrancó diciembre sin comprar dólares; el mayorista cerró en $1.617, máximo del año",
+      "resumen": "El Banco Central no compró divisas el martes. El dólar mayorista cerró en $1.617, con una suba de siete pesos o 0,43%, un máximo de 2026. Las reservas se incrementaron en US$1.937 millones durante el día y pasaron de US$47.436 millones a US$49.373 millones. En noviembre el BCRA cerró con compras por US$517 millones y en el año acumula US$16.495 millones.",
+      "porque": "El mayorista es la referencia para pagar importaciones y liquidar exportaciones, y sigue marcando récords nominales.",
+      "claves": [
+        "El dólar mayorista cerró en $1.617",
+        "un máximo de 2026",
+        "pasaron de US$47.436 millones a US$49.373 millones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Agencia Noticias Argentinas",
+          "url": "https://noticiasargentinas.com/economia/el-banco-central-inicio-diciembre-sin-compra-de-divisas_a6b0f24b4030b36cd43a7dbc9",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Media",
+      "impacto": "Si tenés que girar pagos al exterior, el tipo de cambio mayorista sigue subiendo de a poco. Calculá tus costos con $1.617 o más.",
+      "agregado": "2026-12-01T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-01",
+      "categoria": "Mundo",
+      "titulo": "EE.UU. propone un arancel extra de 15% a la Unión Europea y pone en jaque el acuerdo comercial; el acero ya paga hasta 50%",
+      "resumen": "Un año después del acuerdo de Turnberry, Estados Unidos quiere imponer un arancel extra de 15% a productos de la Unión Europea, con la posibilidad de subirlo a 20% si las negociaciones no avanzan, mientras el acero y el aluminio ya pagan hasta 50%. La UE mantiene suspendido su paquete de contramedidas de €93.000 millones. Según Eurofer, las exportaciones de acero europeo a EE.UU. cayeron 34% tras los aranceles más altos.",
+      "porque": "Si EE.UU. y la UE escalan la guerra comercial, parte del acero y de los productos europeos que no entren a EE.UU. puede buscar otros mercados, como el Mercosur, con precios más bajos.",
+      "claves": [
+        "un arancel extra de 15% a productos de la Unión Europea",
+        "con la posibilidad de subirlo a 20%",
+        "puede buscar otros mercados, como el Mercosur"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Si importás acero o maquinaria europea, puede aparecer oferta más barata si se cierra el mercado de EE.UU. Seguí la negociación antes de cerrar compras grandes.",
+      "agregado": "2026-12-01T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-01",
       "categoria": "Exportación",
       "titulo": "Impulsadas por el litio, las exportaciones químicas y petroquímicas suben 52% y superan los US$4.700 millones",
       "resumen": "Según la Cámara de la Industria Química y Petroquímica, las exportaciones del sector crecieron un 52% interanual entre enero y septiembre de 2026, hasta US$4.725 millones. Los derivados del litio pasaron de US$833 millones a US$1.988 millones, un salto del 139%. El déficit comercial del sector bajó de US$4.310 millones a US$2.890 millones, y la Cámara proyecta exportaciones por US$6.299 millones en todo 2026.",
