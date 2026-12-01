@@ -3,6 +3,74 @@
   "items": [
     {
       "fecha": "2026-12-01",
+      "categoria": "Exportación",
+      "titulo": "Impulsadas por el litio, las exportaciones químicas y petroquímicas suben 52% y superan los US$4.700 millones",
+      "resumen": "Según la Cámara de la Industria Química y Petroquímica, las exportaciones del sector crecieron un 52% interanual entre enero y septiembre de 2026, hasta US$4.725 millones. Los derivados del litio pasaron de US$833 millones a US$1.988 millones, un salto del 139%. El déficit comercial del sector bajó de US$4.310 millones a US$2.890 millones, y la Cámara proyecta exportaciones por US$6.299 millones en todo 2026.",
+      "porque": "El litio se está volviendo uno de los motores de exportación del país y reduce la necesidad de dólares del sector químico.",
+      "claves": [
+        "crecieron un 52% interanual entre enero y septiembre de 2026, hasta US$4.725 millones",
+        "un salto del 139%",
+        "El déficit comercial del sector bajó de US$4.310 millones a US$2.890 millones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/energia/impulsadas-el-litio-las-exportaciones-la-industria-quimica-y-petroquimica-superaron-los-us4700-millones-n6351187",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Si importás insumos químicos, el sector sigue siendo deficitario pero cada vez menos. Para quien estudia comex, el litio es el caso del año.",
+      "agregado": "2026-12-01T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-01",
+      "categoria": "Comercio exterior",
+      "titulo": "CIRA: la importación pasó del ciclo de los inventarios al del surtido, con más variedad y la logística todavía muy cara",
+      "resumen": "Fernando Furci, gerente general de la Cámara de Importadores de la República Argentina, dijo que la importación ya no responde al ciclo de los inventarios sino a una hipótesis del surtido: donde antes en una góndola había tres o cuatro variedades importadas, hoy hay 15 o 20, con cantidades similares. Señaló que la logística internacional sigue muy cara e ineficiente y que con cuatro o cinco cambios básicos en un documento una lata de atún podría bajar entre un 6 y un 7%. La agenda pendiente incluye impuestos, infraestructura y desburocratización.",
+      "porque": "Indica que la oportunidad para importar está en sumar variedad y no en volumen, y que el papeleo todavía encarece el producto final.",
+      "claves": [
+        "donde antes en una góndola había tres o cuatro variedades importadas, hoy hay 15 o 20",
+        "la logística internacional sigue muy cara e ineficiente",
+        "podría bajar entre un 6 y un 7%"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae Movant",
+          "url": "https://www.infobae.com/movant/2026/12/01/del-ciclo-de-los-inventarios-al-del-surtido-la-importacion-argentina-entra-en-su-agenda-pendiente/",
+          "oficial": false
+        }
+      ],
+      "sector": "ARCA / Aduana",
+      "urgencia": "Informativa",
+      "impacto": "Si estás por importar, pensá en nichos y variedades que todavía no están en góndola. Revisá también los costos de documentación, que pesan en el precio final.",
+      "agregado": "2026-12-01T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-01",
+      "categoria": "Exportación",
+      "titulo": "Trigo: las ventas al exterior registradas en noviembre llegan a 3,8 millones de toneladas, casi cuatro veces más que hace un año",
+      "resumen": "Según Austral Agroperspectivas, las declaraciones juradas de venta al exterior de trigo registraron en noviembre 3,8 millones de toneladas, casi cuatro veces más que en el mismo mes del año anterior. La cosecha avanzó sobre el 24,9% de las 6,47 millones de hectáreas sembradas, con un rendimiento promedio de 29,1 quintales por hectárea, 6,8 quintales menos que la campaña previa. Ya se comprometió el 28% de la producción esperada, frente al 22% del ciclo anterior.",
+      "porque": "Más ventas anticipadas de trigo significan más dólares de exportación en el verano y más demanda de camiones y puertos.",
+      "claves": [
+        "registraron en noviembre 3,8 millones de toneladas, casi cuatro veces más",
+        "Ya se comprometió el 28% de la producción esperada"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Prensa Mercosur (El Ágora)",
+          "url": "https://prensamercosur.org/2026/12/01/trigo-las-exportaciones-anticipan-un-mercado-con-mas-demanda/",
+          "oficial": false
+        }
+      ],
+      "sector": "Logística y Fletes",
+      "urgencia": "Informativa",
+      "impacto": "Si usás camiones o puertos del interior en diciembre y enero, esperá más competencia por capacidad con la cosecha fina.",
+      "agregado": "2026-12-01T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-01",
       "categoria": "Mundo",
       "titulo": "El petróleo arranca diciembre en alza: el Brent sube a US$92,21 por nuevos ataques a buques en Ormuz",
       "resumen": "El petróleo subía más de US$1 por barril el martes porque los ataques a buques en el estrecho de Ormuz compensaron señales de mejor oferta, con dos petroleros que explotaron al chocar con minas en la ruta sur. El Brent subía US$1,77, un 2%, a US$92,21 por barril a las 07:30 GMT, y el WTI ganaba US$1,73, un 2,1%, a US$84,13. Ambos cerraron noviembre con pérdidas mensuales.",
