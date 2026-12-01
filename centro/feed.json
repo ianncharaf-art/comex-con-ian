@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T12:14:12+00:00",
+ "actualizado": "2026-12-01T12:14:25+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -459,6 +459,24 @@
    "noticia": "Brent US$96,37 y WTI US$83,90 el 30/11, pero ambos cierran noviembre con una caída de cerca del 19%, la primera baja mensual desde junio; la OPEP+ no acordó su producción para 2027.",
    "para": "Graciela",
    "titulo": "El petróleo bajó casi 20% en noviembre. ¿Te bajaron el flete?"
+  },
+  "guion-2026-11-30-2": {
+   "fecha": "2026-11-30",
+   "fuente": "https://www.infobae.com/economia/2026/11/30/la-carne-argentina-se-encamina-a-su-mejor-ano-de-exportaciones-en-mas-de-100-anos/",
+   "guion": "GANCHO: \"La carne argentina va a su mejor año en más de 100 años.\"\n\n1. \"En diez meses entraron 4.160 millones de dólares por carne: 38% más que el año pasado.\" (en pantalla: US$4.160 M · +38%)\n2. \"En octubre la tonelada se pagó en promedio 6.810 dólares.\" (en pantalla: US$6.810 por tonelada)\n3. \"En 12 meses van 907.000 toneladas; el récord es de 1924, con 981.000.\" (en pantalla: récord de 1924 en la mira)\n\nMI LECTURA: cuando el mundo paga caro y quiere más, exportar ese rubro deja más dólares por tonelada que nunca; vale la pena entender cómo funciona esa cadena.\n\nCIERRE: \"¿Creés que este año rompemos el récord de 1924? Comentá.\"\n\nFUENTE para el caption: Infobae con datos de Rosgan, 30/11/2026.",
+   "kind": "guion",
+   "noticia": "Rosgan (INDEC/ABC): en octubre se exportaron 92.884 t peso carcasa; enero-octubre USD 4.160 M (+38%); promedio USD 6.810/t en octubre; 907.000 t en 12 meses, cerca del récord de 981.000 t de 1924.",
+   "para": "Tomi",
+   "titulo": "La carne argentina va a su mejor año en más de 100 años."
+  },
+  "guion-2026-11-30-3": {
+   "fecha": "2026-11-30",
+   "fuente": "https://www.infobae.com/economia/2026/11/30/salto-del-dolar-hubo-una-mejora-acotada-de-la-competitividad-cambiaria-y-la-brecha-quedo-en-10-por-ciento/",
+   "guion": "GANCHO: \"El dólar subió 4,3% en noviembre, pero Brasil se abarató más.\"\n\n1. \"El mayorista terminó el mes cerca de 1.600, con una suba de 4,3%.\" (en pantalla: noviembre +4,3%)\n2. \"La brecha con el contado con liqui bajó al 10%, desde un máximo de 14%.\" (en pantalla: brecha 14% → 10%)\n3. \"Pero el real se devaluó más: el índice con Brasil cayó de 86,5 a 77,2 en un mes.\" (en pantalla: Brasil 86,5 → 77,2)\n\nMI LECTURA: si competís con productos brasileños, este mes ellos ganaron precio aunque acá subió el dólar; revisá tu lista contra la de ellos.\n\nCIERRE: \"¿Competís con algo que viene de Brasil? Guardalo.\"\n\nFUENTE para el caption: Infobae, 30/11/2026.",
+   "kind": "guion",
+   "noticia": "Noviembre: mayorista +4,3% cerca de $1.600; brecha con CCL bajó al 10% desde 14%; reservas USD 48.733 M; tipo de cambio real bilateral con Brasil bajó de 86,5 a 77,2 entre el 23/10 y el 26/11.",
+   "para": "Graciela",
+   "titulo": "El dólar subió 4,3% en noviembre, pero Brasil se abarató más."
   },
   "sem-2026-10-26": {
    "carruseles": [
