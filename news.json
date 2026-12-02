@@ -3,6 +3,75 @@
   "items": [
     {
       "fecha": "2026-12-02",
+      "categoria": "Acuerdos",
+      "titulo": "El Gobierno envió al Senado el acuerdo comercial con EE.UU.: aranceles preferenciales para 1.675 productos",
+      "resumen": "El Gobierno envió al Senado la Ley de Fortalecimiento de la Alianza Estratégica República Argentina-Estados Unidos. Estados Unidos otorga arancel de Nación Más Favorecida a 1.675 posiciones argentinas, y la Argentina eliminará aranceles en 221 ítems y los reducirá al 2% en 20 posiciones, principalmente autopartes. También acepta como regla general las autorizaciones, certificaciones e inspecciones de la FDA. Entre enero y septiembre las exportaciones de bienes a EE.UU. alcanzaron USD 7.571 millones, un 35% más. El oficialismo busca tratarla en sesiones extraordinarias.",
+      "porque": "Si se aprueba, cambia el arancel para importar desde EE.UU. ciertos productos y abre acceso preferencial a 1.675 productos argentinos en su segundo mercado de destino.",
+      "claves": [
+        "arancel de Nación Más Favorecida a 1.675 posiciones argentinas",
+        "eliminará aranceles en 221 ítems y los reducirá al 2% en 20 posiciones, principalmente autopartes",
+        "acepta como regla general las autorizaciones, certificaciones e inspecciones de la FDA"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/02/el-gobierno-envio-al-senado-la-ley-de-comercio-reciproco-entre-la-argentina-y-los-estados-unidos/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Media",
+      "impacto": "Si importás autopartes o productos de EE.UU., revisá si tu posición está en la lista de 221 ítems. Si exportás a EE.UU., chequeá si entrás en las 1.675 posiciones.",
+      "agregado": "2026-12-02T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-02",
+      "categoria": "Comercio exterior",
+      "titulo": "Pymes industriales: la actividad cae 4,7% en octubre y ajustan su logística con menos stock y más proveedores",
+      "resumen": "Según el Índice de Producción Industrial Pyme de CAME, la actividad manufacturera registró una caída interanual del 4,7% en octubre de 2026 y acumuló una contracción del 6,7% en diez meses. Químicos y plásticos tuvieron la mayor caída, del 11,8%, y la capacidad instalada promedio fue del 56,1%. Las pymes reducen inventarios, reponen con menos frecuencia y diversifican proveedores; el 48,7% proyecta crecer en 2027.",
+      "porque": "Menos stock y más proveedores significa compras más chicas y frecuentes: cambia cómo se arma un pedido de importación para una pyme.",
+      "claves": [
+        "una caída interanual del 4,7% en octubre de 2026",
+        "la capacidad instalada promedio fue del 56,1%",
+        "Las pymes reducen inventarios, reponen con menos frecuencia y diversifican proveedores"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae Movant",
+          "url": "https://www.infobae.com/movant/2026/12/02/las-pymes-industriales-argentinas-ajustan-sus-estrategias-logisticas-ante-la-caida-de-la-demanda/",
+          "oficial": false
+        }
+      ],
+      "sector": "Régimen Courier / PyMEs",
+      "urgencia": "Informativa",
+      "impacto": "Si le vendés o importás para pymes, esperá pedidos más chicos y frecuentes. Consolidar carga o usar courier puede tener más sentido que un contenedor completo.",
+      "agregado": "2026-12-02T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-02",
+      "categoria": "Exportación",
+      "titulo": "Forestoindustria: el pino aserrado exporta 26% más y el sector pide cinco prioridades para 2027",
+      "resumen": "Según el Consejo Foresto-Industrial Argentino, las exportaciones de madera aserrada de pino aumentaron un 26% interanual en volumen entre enero y octubre, y el complejo celulósico-papelero incrementó sus exportaciones un 32%, unas 49.000 toneladas adicionales. En el mercado interno, el 65% de las pymes registró caída de ventas. Para 2027 el sector pide alivio tributario, competitividad logística y energética, renovar la Ley 25.080, impulsar la construcción con madera y corregir asimetrías arancelarias.",
+      "porque": "Muestra un rubro que compensa con exportación la caída del mercado interno, y que pide mejor logística para competir afuera.",
+      "claves": [
+        "aumentaron un 26% interanual en volumen",
+        "el complejo celulósico-papelero incrementó sus exportaciones un 32%",
+        "el 65% de las pymes registró caída de ventas"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae Chacra",
+          "url": "https://www.infobae.com/revista-chacra/2026/12/02/la-forestoindustria-argentina-busca-dar-el-salto-inversiones-exportaciones-y-cinco-prioridades-para-crecer-en-2027/",
+          "oficial": false
+        }
+      ],
+      "sector": "Logística y Fletes",
+      "urgencia": "Informativa",
+      "impacto": "Si buscás un rubro para exportar, la madera y el papel están creciendo afuera. El cuello de botella sigue siendo la logística.",
+      "agregado": "2026-12-02T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-02",
       "categoria": "Mundo",
       "titulo": "Ormuz: tres petroleros chocan con minas y el Brent sube más de US$4 en un día, hasta US$95",
       "resumen": "El petróleo siguió subiendo el miércoles después de ganar más de US$4 por barril en la sesión anterior, luego de que tres petroleros chocaran con minas al intentar salir del estrecho de Ormuz, según la Guardia Revolucionaria de Irán. El Brent subía a US$95,08 por barril y el WTI a US$86,74 a las 04:14 GMT. Analistas atribuyen el alza a la prima de riesgo geopolítico más que a un deterioro real de la oferta.",
