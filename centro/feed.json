@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T12:14:25+00:00",
+ "actualizado": "2026-12-02T12:14:35+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -477,6 +477,24 @@
    "noticia": "Noviembre: mayorista +4,3% cerca de $1.600; brecha con CCL bajó al 10% desde 14%; reservas USD 48.733 M; tipo de cambio real bilateral con Brasil bajó de 86,5 a 77,2 entre el 23/10 y el 26/11.",
    "para": "Graciela",
    "titulo": "El dólar subió 4,3% en noviembre, pero Brasil se abarató más."
+  },
+  "guion-2026-12-01-1": {
+   "fecha": "2026-12-01",
+   "fuente": "https://www.infobae.com/movant/2026/12/01/del-ciclo-de-los-inventarios-al-del-surtido-la-importacion-argentina-entra-en-su-agenda-pendiente/",
+   "guion": "GANCHO: \"Si querés importar, la oportunidad ya no está en traer mucho de una sola cosa.\"\n\n1. \"Lo dice la Cámara de Importadores: pasamos del ciclo de los inventarios al del surtido.\" (en pantalla: inventario → surtido)\n2. \"Donde antes en una góndola había 3 o 4 variedades importadas, hoy hay 15 o 20.\" (en pantalla: 3-4 → 15-20 variedades)\n3. \"Y la logística sigue cara: con 4 o 5 cambios en un papel, una lata de atún podría bajar entre 6 y 7%.\" (en pantalla: -6/7% con menos papeleo)\n\nMI LECTURA: para el que arranca, sumar variedad en poca cantidad puede ser mejor negocio que apostar todo a un solo producto.\n\nCIERRE: \"¿Vos traerías poco de muchas cosas o mucho de una? Comentá.\"\n\nFUENTE para el caption: Infobae Movant, 1/12/2026.",
+   "kind": "guion",
+   "noticia": "Fernando Furci (CIRA): la importación pasó del ciclo de los inventarios al del surtido; donde había 3 o 4 variedades importadas en góndola hoy hay 15 o 20; con 4 o 5 cambios en un documento una lata de atún podría bajar 6-7%.",
+   "para": "Tomi",
+   "titulo": "Si querés importar, la oportunidad ya no está en traer mucho de una sola cosa."
+  },
+  "guion-2026-12-01-2": {
+   "fecha": "2026-12-01",
+   "fuente": "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust",
+   "guion": "GANCHO: \"Estados Unidos y Europa se pelean por el acero, y eso puede llegar acá.\"\n\n1. \"Estados Unidos quiere un arancel extra de 15% a todo lo europeo, y hasta 20% si no se ponen de acuerdo.\" (en pantalla: +15% a +20%)\n2. \"El acero y el aluminio europeos ya pagan hasta 50%.\" (en pantalla: acero hasta 50%)\n3. \"Las exportaciones de acero europeo a Estados Unidos cayeron 34%.\" (en pantalla: -34%)\n4. \"Europa tiene listas contramedidas por 93.000 millones de euros, por ahora suspendidas.\" (en pantalla: €93.000 M en pausa)\n\nMI LECTURA: el acero que no entra en Estados Unidos busca otro comprador; si usás insumos de acero, puede aparecer oferta europea más barata.\n\nCIERRE: \"¿Comprás insumos de acero o aluminio? Guardalo.\"\n\nFUENTE para el caption: Euronews, 1/12/2026.",
+   "kind": "guion",
+   "noticia": "EE.UU. propone un arancel extra de 15% a la UE (hasta 20% si no avanzan las negociaciones); acero y aluminio ya pagan hasta 50%; la UE tiene suspendidas contramedidas por €93.000 M; exportaciones de acero europeo a EE.UU. -34% (Eurofer).",
+   "para": "Graciela",
+   "titulo": "Estados Unidos y Europa se pelean por el acero, y eso puede llegar acá."
   },
   "sem-2026-10-26": {
    "carruseles": [
