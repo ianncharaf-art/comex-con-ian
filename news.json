@@ -3,6 +3,34 @@
   "items": [
     {
       "fecha": "2026-12-02",
+      "categoria": "Dólar",
+      "titulo": "El mayorista corta tres subas y cierra en $1.615; el BCRA volvió a comprar US$38 millones",
+      "resumen": "El dólar mayorista registró su primera caída de la semana y retrocedió $2, hasta cerrar en $1.615. El Banco Central adquirió US$38 millones y elevó a US$16.523 millones el saldo acumulado durante 2026. Las reservas brutas disminuyeron US$570 millones, hasta US$48.803 millones. En el año el mayorista avanza 10,8%, muy por debajo de la inflación acumulada de 26,3% hasta octubre, y el billete en el Banco Nación subió a $1.645.",
+      "porque": "Que el dólar suba menos que la inflación encarece en dólares los costos locales: importar se vuelve relativamente más barato y exportar menos rentable.",
+      "claves": [
+        "hasta cerrar en $1.615",
+        "En el año el mayorista avanza 10,8%, muy por debajo de la inflación acumulada de 26,3% hasta octubre",
+        "importar se vuelve relativamente más barato y exportar menos rentable"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/finanzas/el-bcra-retomo-las-compras-ritmo-moderado-y-ya-acumulo-mas-us16500-millones-el-ano-n6351882",
+          "oficial": false
+        },
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/02/el-dolar-oficial-subio-por-tercer-dia-consecutivo-y-marco-un-nuevo-maximo/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Media",
+      "impacto": "Si comparás producir acá contra importar, la brecha entre dólar e inflación sigue favoreciendo la importación. Si exportás, tus costos en dólares siguen subiendo.",
+      "agregado": "2026-12-02T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-02",
       "categoria": "Acuerdos",
       "titulo": "El Gobierno envió al Senado el acuerdo comercial con EE.UU.: aranceles preferenciales para 1.675 productos",
       "resumen": "El Gobierno envió al Senado la Ley de Fortalecimiento de la Alianza Estratégica República Argentina-Estados Unidos. Estados Unidos otorga arancel de Nación Más Favorecida a 1.675 posiciones argentinas, y la Argentina eliminará aranceles en 221 ítems y los reducirá al 2% en 20 posiciones, principalmente autopartes. También acepta como regla general las autorizaciones, certificaciones e inspecciones de la FDA. Entre enero y septiembre las exportaciones de bienes a EE.UU. alcanzaron USD 7.571 millones, un 35% más. El oficialismo busca tratarla en sesiones extraordinarias.",
