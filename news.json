@@ -3,6 +3,51 @@
   "items": [
     {
       "fecha": "2026-12-03",
+      "categoria": "Mundo",
+      "titulo": "Bolivia: tercer día de paro de transportistas por el precio del diésel, con cortes en rutas troncales",
+      "resumen": "Los transportistas bolivianos cumplieron el tercer día de huelga indefinida contra el Decreto Supremo 5716, que eliminó la subvención al diésel y lo vinculó al mercado internacional. El litro, fijado en 17,95 bolivianos, llegó a 20,57 bolivianos a fines de noviembre. La ABC reportó seis puntos de interrupción en cuatro departamentos y luego cinco bloqueos en Santa Cruz y Oruro. El Gobierno reduce el cálculo del precio a siete días y convoca a negociar el viernes, aunque ratificó que no modificará el decreto.",
+      "porque": "Bolivia es paso de cargas terrestres hacia Perú, Chile y Brasil: los bloqueos pueden demorar camiones argentinos que usan esas rutas.",
+      "claves": [
+        "tercer día de huelga indefinida",
+        "cinco bloqueos en Santa Cruz y Oruro",
+        "los bloqueos pueden demorar camiones argentinos que usan esas rutas"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae Movant",
+          "url": "https://www.infobae.com/movant/2026/12/03/paro-de-transportistas-por-el-diesel-en-bolivia-complica-la-logistica-en-las-rutas-del-pais/",
+          "oficial": false
+        }
+      ],
+      "sector": "Logística y Fletes",
+      "urgencia": "Media",
+      "impacto": "Si tenés carga terrestre que cruza Bolivia esta semana, consultá a tu transportista por demoras o rutas alternativas.",
+      "agregado": "2026-12-03T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Acuerdos",
+      "titulo": "Arrancó la Cumbre del Mercosur en Montevideo: el viernes Argentina asume la presidencia del bloque",
+      "resumen": "La Cumbre del Mercosur comenzó en Montevideo con la reunión de ministros de Economía y presidentes de bancos centrales, seguida por el Consejo Mercado Común con los cancilleres. El viernes se realiza la Cumbre de Presidentes, donde Yamandú Orsi le pasará la presidencia pro tempore del bloque a Javier Milei. Uruguay centró su gestión en la puesta en marcha del acuerdo comercial con la Unión Europea.",
+      "porque": "Con Argentina al frente del Mercosur, la agenda de los próximos seis meses puede incluir flexibilizar el arancel externo común y avanzar con el acuerdo con la UE.",
+      "claves": [
+        "Yamandú Orsi le pasará la presidencia pro tempore del bloque a Javier Milei",
+        "la puesta en marcha del acuerdo comercial con la Unión Europea"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Subrayado",
+          "url": "https://www.subrayado.com.uy/comenzo-la-cumbre-del-mercosur-montevideo-la-reunion-cancilleres-y-ministros-economia-n1025123",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Si importás o exportás dentro del Mercosur o con Europa, seguí lo que se anuncie el viernes. Puede cambiar aranceles en 2027.",
+      "agregado": "2026-12-03T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-03",
       "categoria": "ARCA · Aduana",
       "titulo": "Economía cambia el régimen de exportaciones agrícolas: nuevos plazos para registrar DJVE ante ARCA desde el viernes",
       "resumen": "La Resolución 2101/2026 del Ministerio de Economía modificó el régimen de declaraciones juradas de venta al exterior (DJVE) de productos agrícolas y entra en vigencia el viernes. La DJVE deberá presentarse hasta las 11 horas del día hábil siguiente al cierre de la venta, por el Sistema Informático Malvina de ARCA, el KIT MARÍA o la VUCEA. Rige un plazo general de 360 días para embarcar y un régimen DJVE-30 de 30 días corridos; los períodos de embarque son de 30 días para granel y 90 días para bolsas, bultos o contenedores. Las retenciones se pagan dentro de los cinco días hábiles por al menos el 90% de lo declarado (Anexo II) o 15 días tras el cumplido de embarque (Anexo I). Alcanza trigo, cebada, maíz, sorgo, soja, aceites, harinas y pellets, entre otros.",
