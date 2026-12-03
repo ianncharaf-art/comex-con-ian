@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T12:14:35+00:00",
+ "actualizado": "2026-12-03T12:15:47+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -495,6 +495,24 @@
    "noticia": "EE.UU. propone un arancel extra de 15% a la UE (hasta 20% si no avanzan las negociaciones); acero y aluminio ya pagan hasta 50%; la UE tiene suspendidas contramedidas por €93.000 M; exportaciones de acero europeo a EE.UU. -34% (Eurofer).",
    "para": "Graciela",
    "titulo": "Estados Unidos y Europa se pelean por el acero, y eso puede llegar acá."
+  },
+  "guion-2026-12-02-1": {
+   "fecha": "2026-12-02",
+   "fuente": "https://www.infobae.com/politica/2026/12/02/el-gobierno-envio-al-senado-la-ley-de-comercio-reciproco-entre-la-argentina-y-los-estados-unidos/",
+   "guion": "GANCHO (2 s): \"Si importás de Estados Unidos, esto te puede cambiar el costo.\"\n\n1. El Gobierno mandó al Senado el acuerdo comercial con EE.UU. Todavía no está aprobado. (TODAVÍA NO ES LEY)\n2. Argentina eliminaría aranceles en 221 ítems y bajaría al 2% otras 20 posiciones, sobre todo autopartes. (221 ÍTEMS A 0%)\n3. Para el otro lado: EE.UU. da arancel de Nación Más Favorecida a 1.675 posiciones argentinas. (1.675 PRODUCTOS)\n4. Y Argentina aceptaría como regla las certificaciones e inspecciones de la FDA. (FDA = VALE ACÁ)\n\nMI LECTURA: no cambies nada hoy; buscá tu posición arancelaria en la lista y esperá que se apruebe antes de hacer números.\n\nCIERRE: \"¿Tu producto está en la lista? Guardalo y fijate con tu despachante.\"\n\nFUENTE (caption): Infobae, 02/12/2026.",
+   "kind": "guion",
+   "noticia": "El Gobierno envió al Senado el acuerdo con EE.UU.: arancel NMF para 1.675 posiciones argentinas; Argentina elimina aranceles en 221 ítems y baja al 2% 20 posiciones (autopartes). Exportaciones a EE.UU. ene-sep: USD 7.571 M, +35%.",
+   "para": "Graciela",
+   "titulo": "221 productos de EE.UU. podrían entrar sin arancel. ¿Está el tuyo?"
+  },
+  "guion-2026-12-02-2": {
+   "fecha": "2026-12-02",
+   "fuente": "https://www.infobae.com/movant/2026/12/02/las-pymes-industriales-argentinas-ajustan-sus-estrategias-logisticas-ante-la-caida-de-la-demanda/",
+   "guion": "GANCHO (2 s): \"Las fábricas chicas están comprando distinto. Y eso te sirve si arrancás.\"\n\n1. La actividad de las pymes industriales cayó 4,7% en octubre contra el año pasado. (-4,7% EN OCTUBRE)\n2. Usan en promedio el 56,1% de su capacidad. Casi la mitad de la fábrica parada. (56,1% DE CAPACIDAD)\n3. ¿Qué hacen? Menos stock, compran más seguido y suman proveedores. (MENOS STOCK, MÁS PROVEEDORES)\n4. Pero el 48,7% espera crecer en 2027. (48,7% ESPERA CRECER)\n\nMI LECTURA: si querés importar, no pienses en un contenedor entero; pedidos chicos, carga consolidada o courier y probar con poco.\n\nCIERRE: \"¿Arrancarías con un pedido chico o esperarías a juntar para uno grande? Te leo.\"\n\nFUENTE (caption): CAME vía Infobae Movant, 02/12/2026.",
+   "kind": "guion",
+   "noticia": "CAME: la actividad pyme industrial cayó 4,7% interanual en octubre, 6,7% en diez meses, capacidad instalada 56,1%; reducen inventarios, reponen con menos frecuencia y diversifican proveedores; 48,7% proyecta crecer en 2027.",
+   "para": "Tomi",
+   "titulo": "Las pymes compran menos y más seguido. Para el que arranca, es una ventaja."
   },
   "sem-2026-10-26": {
    "carruseles": [
