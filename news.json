@@ -3,6 +3,57 @@
   "items": [
     {
       "fecha": "2026-12-03",
+      "categoria": "Dólar",
+      "titulo": "El mayorista marca nuevo máximo de $1.618 y el BCRA suma US$99 millones en diciembre",
+      "resumen": "El dólar mayorista cerró en $1.618, tres pesos arriba y en un nuevo máximo nominal, y el del Banco Nación subió a $1.645. El BCRA adquirió US$61 millones y acumuló compras por US$99 millones en las primeras tres ruedas de diciembre. Las reservas aumentaron US$363 millones hasta US$49.166 millones, en parte por la suba del oro. En el año el mayorista acumula 11,1%, frente a una inflación de 26,3% hasta octubre.",
+      "porque": "El mayorista es la referencia para pagar importaciones y liquidar exportaciones, y sigue subiendo de a poco.",
+      "claves": [
+        "El dólar mayorista cerró en $1.618",
+        "acumuló compras por US$99 millones en las primeras tres ruedas de diciembre",
+        "En el año el mayorista acumula 11,1%, frente a una inflación de 26,3% hasta octubre"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us100-millones-el-mes-y-las-reservas-volvieron-superar-los-us49000-millones-n6352342",
+          "oficial": false
+        },
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/03/el-dolar-retomo-la-suba-y-marco-su-nivel-mas-alto-de-2026/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Media",
+      "impacto": "Si tenés pagos al exterior en diciembre, el mayorista sigue en máximos nominales. Calculá con $1.618 o un poco más.",
+      "agregado": "2026-12-03T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Mundo",
+      "titulo": "Demandan a EE.UU. por US$31.000 millones en reembolsos de aranceles globales ya declarados ilegales",
+      "resumen": "Liberty Justice Center presentó una demanda colectiva contra el gobierno de Estados Unidos en nombre de importadoras que pagaron los aranceles de la Sección 122 durante cinco meses de este año, y reclama reembolsos de hasta US$31.000 millones. El Tribunal de Comercio Internacional ya había declarado ilegales esos aranceles en mayo, pero solo devolvió lo pagado a las tres importadoras que demandaron; la administración Trump apeló.",
+      "porque": "Muestra que los aranceles de EE.UU. siguen en disputa judicial: lo que hoy se paga puede cambiar, y eso afecta a quien exporta a ese mercado.",
+      "claves": [
+        "reclama reembolsos de hasta US$31.000 millones",
+        "ya había declarado ilegales esos aranceles en mayo",
+        "los aranceles de EE.UU. siguen en disputa judicial"
+      ],
+      "fuentes": [
+        {
+          "nombre": "GV Wire (Reuters)",
+          "url": "https://gvwire.com/2026/12/03/lawsuit-seeks-31-billion-in-refunds-from-us-for-expired-global-tariffs/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Si exportás a EE.UU. a través de un importador, preguntale si pagó esos aranceles: podría reclamar el reembolso si la apelación falla.",
+      "agregado": "2026-12-03T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-03",
       "categoria": "Mundo",
       "titulo": "Bolivia: tercer día de paro de transportistas por el precio del diésel, con cortes en rutas troncales",
       "resumen": "Los transportistas bolivianos cumplieron el tercer día de huelga indefinida contra el Decreto Supremo 5716, que eliminó la subvención al diésel y lo vinculó al mercado internacional. El litro, fijado en 17,95 bolivianos, llegó a 20,57 bolivianos a fines de noviembre. La ABC reportó seis puntos de interrupción en cuatro departamentos y luego cinco bloqueos en Santa Cruz y Oruro. El Gobierno reduce el cálculo del precio a siete días y convoca a negociar el viernes, aunque ratificó que no modificará el decreto.",
