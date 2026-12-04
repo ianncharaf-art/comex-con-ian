@@ -3,6 +3,73 @@
   "items": [
     {
       "fecha": "2026-12-04",
+      "categoria": "Acuerdos",
+      "titulo": "Milei asume la presidencia del Mercosur y pide más libertad para negociar acuerdos",
+      "resumen": "En la cumbre de Montevideo, Argentina asume la Presidencia Pro Tempore del Mercosur para el primer semestre de 2027. Llega impulsando más autonomía de los Estados miembros para negociar acuerdos comerciales y abrir nuevos mercados. Brasil advirtió que, si Argentina y Uruguay negocian por fuera del bloque, se reserva el derecho de hacer lo mismo.",
+      "porque": "Quien importa o exporta puede ver nuevos acuerdos bilaterales con aranceles más bajos, pero también más tensión con Brasil, el principal socio comercial.",
+      "claves": [
+        "primer semestre de 2027",
+        "más autonomía de los Estados miembros para negociar acuerdos comerciales"
+      ],
+      "fuentes": [
+        {
+          "nombre": "LM Neuquén",
+          "url": "https://www.lmneuquen.com/pais/cumbre-del-mercosur-2026-milei-asume-la-presidencia-del-bloque-y-reclama-mas-flexibilidad-comercial-n1263740",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Media",
+      "impacto": "Si salen acuerdos por fuera del bloque, cambian aranceles y orígenes convenientes para importar. Conviene seguir qué mercados se negocian en 2027.",
+      "agregado": "2026-12-04T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-04",
+      "categoria": "Dólar",
+      "titulo": "Dólar mayorista en $1.618 y tercera semana seguida de suba",
+      "resumen": "El viernes por la mañana el dólar mayorista opera en $1.618, con una suba semanal de $13, la tercera al hilo. El BCRA compró u$s61 millones el jueves y acumula u$s99 millones en las primeras tres ruedas de diciembre. El mercado de futuros espera un mayorista de $1.639 a fin de mes.",
+      "porque": "El tipo de cambio define el costo en pesos de cada importación y lo que recibe quien exporta.",
+      "claves": [
+        "opera en $1.618",
+        "la tercera al hilo",
+        "$1.639 a fin de mes"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/finanzas/el-dolar-oficial-se-encamina-cerrar-su-tercera-semana-al-alza-medio-indicios-intervencion-n6352490",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Media",
+      "impacto": "Si tenés que pagar importaciones este mes, el mercado ya descuenta un dólar algo más alto. Conviene planificar cuándo comprar divisas.",
+      "agregado": "2026-12-04T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-04",
+      "categoria": "Mundo",
+      "titulo": "La ONU advierte que la crisis del transporte marítimo en Medio Oriente puede generar más conflictos",
+      "resumen": "António Guterres advirtió ante el Consejo de Seguridad que las disrupciones prolongadas del transporte marítimo en Medio Oriente pueden alimentar la inestabilidad global. La OMI confirmó 150 ataques a buques comerciales este año en la región, con al menos 26 marinos civiles muertos, y unos 40 buques abandonados en el Golfo Pérsico desde marzo.",
+      "porque": "Mientras Ormuz y las rutas de la región sigan en riesgo, los fletes, seguros y el petróleo se mantienen caros para quien importa desde Asia.",
+      "claves": [
+        "150 ataques a buques comerciales",
+        "los fletes, seguros y el petróleo se mantienen caros"
+      ],
+      "fuentes": [
+        {
+          "nombre": "The National",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/04/hormuz-shipping-iran-un/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Contexto para presupuestar fletes desde Asia con margen extra por recargos de guerra y seguro.",
+      "agregado": "2026-12-04T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-04",
       "categoria": "Mundo",
       "titulo": "El petróleo baja por más oferta de EE.UU. aunque Ormuz sigue operando a la mitad de su nivel previo a la guerra",
       "resumen": "El Brent bajaba 0,49% a US$92,48 por barril y el WTI 0,26% a US$84,14 el viernes, y el Brent encamina una caída semanal de más de 3%. Los inventarios comerciales de crudo de EE.UU. subieron 3,3 millones de barriles, a 422,2 millones, y la AIE señala que la oferta global superó a la demanda en octubre. Los tránsitos por Ormuz promediaron 9 millones de barriles diarios, el 53% del nivel previo a la guerra.",
