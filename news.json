@@ -3,6 +3,52 @@
   "items": [
     {
       "fecha": "2026-12-04",
+      "categoria": "Dólar",
+      "titulo": "Mayorista cierra en récord de $1.621 y el BCRA compra u$s241 millones en la semana",
+      "resumen": "El dólar mayorista cerró en $1.621, un nuevo máximo histórico nominal. El BCRA compró u$s30 millones el viernes y sumó compras netas por u$s241 millones en la semana; en diciembre lleva u$s129 millones. Las reservas brutas subieron u$s85 millones, hasta u$s49.251 millones, y el saldo comprador de 2026 llega a u$s16.614 millones.",
+      "porque": "El tipo de cambio define el costo en pesos de cada importación y lo que recibe quien exporta.",
+      "claves": [
+        "cerró en $1.621, un nuevo máximo histórico nominal",
+        "compras netas por u$s241 millones en la semana",
+        "hasta u$s49.251 millones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us250-millones-la-semana-el-monto-mas-importante-octubre-n6352799",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Media",
+      "impacto": "Con el mayorista en máximos nominales, conviene recalcular en pesos los costos de importaciones pendientes de pago.",
+      "agregado": "2026-12-04T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-04",
+      "categoria": "Acuerdos",
+      "titulo": "Mercosur: Milei rechaza vetos a acuerdos propios y Lula amenaza con negociar por su cuenta",
+      "resumen": "En la cumbre de Montevideo, Milei calificó al Mercosur de vetusto y advirtió que Argentina no acepta que un socio vete los acuerdos que decida negociar. Lula respondió que esos acuerdos violan la letra y el espíritu de la unión aduanera y que, si la tendencia sigue, Brasil abandonará la regla de negociación conjunta. Por fuera de la cumbre, la Cancillería firmó términos de referencia para un acuerdo de libre comercio con Emiratos Árabes Unidos.",
+      "porque": "Si cada socio negocia por su lado, el Arancel Externo Común pierde peso y pueden aparecer aranceles distintos según el origen de la mercadería.",
+      "claves": [
+        "Brasil abandonará la regla de negociación conjunta",
+        "acuerdo de libre comercio con Emiratos Árabes Unidos",
+        "el Arancel Externo Común pierde peso"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/04/tension-en-el-mercosur-milei-advirtio-que-no-tolerara-vetos-a-los-acuerdos-individuales-y-lula-anuncio-que-brasil-negociara-por-su-cuenta-con-otros-paises/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Media",
+      "impacto": "Quien comercia con Brasil o importa desde fuera del bloque tiene que seguir de cerca si cambian las reglas del AEC en 2027.",
+      "agregado": "2026-12-04T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-04",
       "categoria": "Acuerdos",
       "titulo": "Milei asume la presidencia del Mercosur y pide más libertad para negociar acuerdos",
       "resumen": "En la cumbre de Montevideo, Argentina asume la Presidencia Pro Tempore del Mercosur para el primer semestre de 2027. Llega impulsando más autonomía de los Estados miembros para negociar acuerdos comerciales y abrir nuevos mercados. Brasil advirtió que, si Argentina y Uruguay negocian por fuera del bloque, se reserva el derecho de hacer lo mismo.",
