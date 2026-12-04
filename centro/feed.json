@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T12:15:47+00:00",
+ "actualizado": "2026-12-04T12:14:11+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -513,6 +513,24 @@
    "noticia": "CAME: la actividad pyme industrial cayó 4,7% interanual en octubre, 6,7% en diez meses, capacidad instalada 56,1%; reducen inventarios, reponen con menos frecuencia y diversifican proveedores; 48,7% proyecta crecer en 2027.",
    "para": "Tomi",
    "titulo": "Las pymes compran menos y más seguido. Para el que arranca, es una ventaja."
+  },
+  "guion-2026-12-03-1": {
+   "fecha": "2026-12-03",
+   "fuente": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us100-millones-el-mes-y-las-reservas-volvieron-superar-los-us49000-millones-n6352342",
+   "guion": "GANCHO (2 s): \"El dólar está en máximo. Pero igual está barato. Te explico por qué.\"\n\n1. El mayorista cerró en $1.618, un nuevo máximo nominal. En el Nación, $1.645. ($1.618 MAYORISTA)\n2. Pero en el año subió 11,1%, y la inflación hasta octubre fue 26,3%. (DÓLAR 11,1% / PRECIOS 26,3%)\n3. O sea: en pesos, lo importado se abarató comparado con lo de acá. (IMPORTAR, RELATIVAMENTE MÁS BARATO)\n4. El que exporta lo sufre: cobra en dólares y paga costos que subieron más. (EXPORTAR, MENOS MARGEN)\n\nMI LECTURA: si importás, revisá contra quién competís en góndola; si exportás, mirá tus costos en pesos antes que el tipo de cambio.\n\nCIERRE: \"¿Ya lo estás notando en tus ventas o en tus costos? Contame.\"\n\nFUENTE (caption): Ámbito, 03/12/2026.",
+   "kind": "guion",
+   "noticia": "Mayorista en $1.618 (máximo nominal), Banco Nación $1.645; BCRA compró US$99 M en 3 ruedas de diciembre; reservas US$49.166 M; en el año el mayorista sube 11,1% vs. inflación 26,3% a octubre.",
+   "para": "Graciela",
+   "titulo": "El dólar subió 11,1% en el año. La inflación, 26,3%. Ojo con tus precios."
+  },
+  "guion-2026-12-03-2": {
+   "fecha": "2026-12-03",
+   "fuente": "https://gvwire.com/2026/12/03/lawsuit-seeks-31-billion-in-refunds-from-us-for-expired-global-tariffs/",
+   "guion": "GANCHO (2 s): \"Imaginate pagar un impuesto y que después te digan que era ilegal.\"\n\n1. En EE.UU. cobraron unos aranceles (Sección 122) durante cinco meses de este año. (5 MESES PAGANDO)\n2. En mayo un tribunal los declaró ilegales. (ILEGALES)\n3. Pero solo les devolvieron la plata a las tres importadoras que habían demandado. (SOLO 3 COBRARON)\n4. Ahora una demanda colectiva reclama hasta US$31.000 millones para el resto, y el gobierno apeló. (US$31.000 M EN JUEGO)\n\nMI LECTURA: en comercio exterior las reglas cambian rápido, y el que guarda cada papel y pregunta es el que después puede reclamar.\n\nCIERRE: \"¿Vos guardás todos los comprobantes de lo que pagás? Guardalo.\"\n\nFUENTE (caption): Reuters vía GV Wire, 03/12/2026.",
+   "kind": "guion",
+   "noticia": "Liberty Justice Center presentó una demanda colectiva contra EE.UU. por importadoras que pagaron los aranceles de la Sección 122 durante cinco meses; reclama hasta US$31.000 M. El Tribunal de Comercio Internacional los declaró ilegales en mayo, pero solo devolvió a las tres que demandaron; el gobierno apeló.",
+   "para": "Tomi",
+   "titulo": "Pagaron aranceles que después fueron ilegales. Ahora reclaman US$31.000 millones."
   },
   "sem-2026-10-26": {
    "carruseles": [
