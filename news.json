@@ -1,6 +1,28 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "items": [
+    {
+      "fecha": "2026-12-04",
+      "categoria": "Mundo",
+      "titulo": "El petróleo baja por más oferta de EE.UU. aunque Ormuz sigue operando a la mitad de su nivel previo a la guerra",
+      "resumen": "El Brent bajaba 0,49% a US$92,48 por barril y el WTI 0,26% a US$84,14 el viernes, y el Brent encamina una caída semanal de más de 3%. Los inventarios comerciales de crudo de EE.UU. subieron 3,3 millones de barriles, a 422,2 millones, y la AIE señala que la oferta global superó a la demanda en octubre. Los tránsitos por Ormuz promediaron 9 millones de barriles diarios, el 53% del nivel previo a la guerra.",
+      "porque": "Más oferta de EE.UU. ayuda a frenar la suba del combustible, pero con Ormuz a la mitad de su capacidad el costo de los fletes sigue expuesto a cualquier ataque nuevo.",
+      "claves": [
+        "el Brent encamina una caída semanal de más de 3%",
+        "Los tránsitos por Ormuz promediaron 9 millones de barriles diarios, el 53% del nivel previo a la guerra"
+      ],
+      "fuentes": [
+        {
+          "nombre": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "El petróleo se mueve en una banda de US$92 a US$95. Si cotizás fletes, el recargo por combustible no debería cambiar mucho esta semana.",
+      "agregado": "2026-12-04T07:58:00-03:00"
+    },
     {
       "fecha": "2026-12-03",
       "categoria": "Dólar",
@@ -890,139 +912,6 @@
       "urgencia": "Informativa",
       "impacto": "Si exportás alimentos, mirá qué complejos crecen (maíz, carne, trigo, girasol, porcino): son los mercados donde hay más demanda hoy.",
       "agregado": "2026-11-25T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-24",
-      "categoria": "Mundo",
-      "titulo": "Petróleo: el Brent baja a US$91 pese a nuevos ataques en Ormuz, que opera al 49% de lo normal",
-      "resumen": "El Brent cayó 0,4% a US$91,04 por barril y el WTI 0,5% a US$81,66, presionados por la mayor oferta y mercados de combustibles más débiles, según Angel One. La operadora UKMTO informó tres buques más alcanzados por proyectiles al cruzar Ormuz y la agencia Fars dijo que otro petrolero chocó con una mina el martes. Según ANZ, el tránsito por el estrecho está al 49% de lo normal.",
-      "porque": "Aunque el exceso de oferta frena el precio, el riesgo en Ormuz sigue alto: el Brent arriba de US$90 mantiene caros el combustible marítimo y los fletes que pagan los importadores argentinos.",
-      "claves": [
-        "el tránsito por el estrecho está al 49% de lo normal",
-        "el Brent arriba de US$90 mantiene caros el combustible marítimo y los fletes"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Angel One",
-          "url": "https://www.angelone.in/news/commodities/crude-oil-prices-fall-today-as-hormuz-attacks-mount-supply-concerns-and-weak-fuel-markets-weigh-november-25-2026",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Si cotizás fletes, el recargo por combustible (BAF) va a seguir alto mientras el Brent se mantenga arriba de US$90.",
-      "agregado": "2026-11-25T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-24",
-      "categoria": "Dólar",
-      "titulo": "Dólar mayorista en récord de $1.593 y el BCRA no compró por segunda rueda: reservas -US$618 millones",
-      "resumen": "El dólar mayorista cerró en $1.593, con un salto de $13 en el día y un máximo de $1.595. El Banco Central no compró dólares por segunda rueda consecutiva: en noviembre lleva US$344 millones y en 2026, US$16.312 millones. Las reservas cayeron US$618 millones, a US$48.744 millones, su menor nivel en más de un mes; la baja del oro explica unos US$230 millones. Según Ámbito, los pedidos de cobertura y los pagos al exterior absorbieron los ingresos disponibles.",
-      "porque": "Un mayorista en récord y un BCRA que deja de comprar encarecen en pesos cada pago de importación y suben la demanda de cobertura.",
-      "claves": [
-        "El dólar mayorista cerró en $1.593",
-        "no compró dólares por segunda rueda consecutiva",
-        "Las reservas cayeron US$618 millones"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Ámbito",
-          "url": "https://www.ambito.com/finanzas/el-bcra-no-compro-dolares-segunda-rueda-fila-y-las-reservas-cayeron-al-menor-nivel-mas-un-mes-n6348885",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Media",
-      "impacto": "Si tenés pagos al exterior en los próximos días, revisá el tipo de cambio con el que presupuestaste: el mayorista subió $36,50 la semana pasada y siguió subiendo hoy.",
-      "agregado": "2026-11-24T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-24",
-      "categoria": "Mundo",
-      "titulo": "EE.UU. prepara nuevos aranceles por sección 301 a 16 socios, entre ellos China, la UE y México",
-      "resumen": "Según Reuters, el gobierno de EE.UU. podría anunciar este martes o miércoles los resultados de su investigación por sección 301 sobre exceso de capacidad industrial, con nuevos aranceles a una amplia gama de productos que se sumarían a los ya vigentes. Los 16 socios investigados son China, la UE, India, Japón, Corea del Sur, México, Vietnam, Taiwán, Tailandia, Malasia, Indonesia, Suiza, Noruega, Singapur, Bangladesh y Camboya. Todavía no se conocen las tasas ni las exenciones. Argentina y Brasil no figuran en la lista.",
-      "porque": "Si EE.UU. le sube el arancel a grandes exportadores asiáticos y europeos, parte de esa mercadería puede buscar otros mercados como Argentina a precios más bajos, y los productos argentinos ganan margen frente a esos competidores en EE.UU.",
-      "claves": [
-        "Argentina y Brasil no figuran en la lista",
-        "parte de esa mercadería puede buscar otros mercados como Argentina a precios más bajos"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Reuters vía TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/world/2026-11-24-trump-administration-to-unveil-new-tariffs-on-imports/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Si importás de Asia, atento a ofertas más baratas si esos proveedores pierden mercado en EE.UU.; si exportás a EE.UU., podés ganar competitividad.",
-      "agregado": "2026-11-24T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-24",
-      "categoria": "Exportación",
-      "titulo": "Minería: exportaciones récord de US$7.455 millones hasta octubre, 52,5% más que en 2025",
-      "resumen": "Según el informe mensual de la Dirección Nacional de Promoción y Economía Minera con datos de Aduana, las exportaciones mineras sumaron US$7.455 millones entre enero y octubre de 2026, un 52,5% más que un año antes y un 23% por encima de todo 2025. En octubre fueron US$660 millones, con una baja interanual de 1,2%. El oro aportó US$4.407 millones y la plata US$869 millones; el litio sumó US$1.858 millones (+162,2%) y ya es el 24,9% del total minero. El 82% de lo acumulado fue a China, Suiza, Estados Unidos y Canadá.",
-      "porque": "La minería ya explica el 8,6% de todo lo que exporta el país y el litio es el producto que más crece: es uno de los sectores que más dólares suma al mercado.",
-      "claves": [
-        "el litio sumó US$1.858 millones (+162,2%)",
-        "La minería ya explica el 8,6% de todo lo que exporta el país"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Diario Río Negro",
-          "url": "https://www.rionegro.com.ar/energia/record-para-las-exportaciones-mineras-argentina-acumulo-us-7-455-millones-en-los-primeros-diez-meses-del-ano-4810662/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Informativa",
-      "impacto": "Si estudiás comex, es un buen caso para ver cómo cambia la canasta exportadora: oro, plata y litio ya pesan casi tanto como algunos complejos del agro.",
-      "agregado": "2026-11-24T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-24",
-      "categoria": "Mundo",
-      "titulo": "Ormuz: el tráfico de buques cayó más de 40% en noviembre y más de 25 petroleros fueron atacados en una semana",
-      "resumen": "Según datos de Marine Traffic citados por Al Jazeera, 226 buques entraron o salieron del Golfo entre el 1 y el 7 de noviembre, contra solo 125 entre el 17 y el 23: una caída de más del 40%. En las últimas 24 horas cruzaron el estrecho 28 buques con unos 4,18 millones de barriles, cuando antes de la guerra pasaban entre 125 y 140 por día. Más de 25 petroleros fueron alcanzados en la última semana, y la marina iraní dijo el martes que dos chocaron con minas y se incendiaron. El Brent cotizaba a US$88,35 por barril.",
-      "porque": "Con un estrecho que mueve una fracción de lo normal, el petróleo y el combustible marítimo quedan expuestos a saltos bruscos que se trasladan a los fletes y a los insumos derivados del petróleo que importa Argentina.",
-      "claves": [
-        "una caída de más del 40%",
-        "Más de 25 petroleros fueron alcanzados en la última semana"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Media",
-      "impacto": "Si importás plásticos, químicos o fertilizantes, seguí el Brent: es lo primero que se mueve si Ormuz se complica más.",
-      "agregado": "2026-11-24T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-24",
-      "categoria": "Mundo",
-      "titulo": "La UE e India firmarían su TLC en diciembre y podría regir a mediados de 2027",
-      "resumen": "El embajador de la Unión Europea en India, Jean-Eric Paquet, dijo el lunes que la expectativa es firmar el acuerdo de libre comercio en diciembre y que podría entrar en vigor hacia mediados de 2027, después del consentimiento del Parlamento Europeo, que se espera para la primavera europea. Según el Ministerio de Comercio indio, al entrar en vigor bajarán a cero los aranceles sobre cerca de US$33.000 millones de exportaciones indias de sectores intensivos en mano de obra. El comercio de bienes entre ambos fue de 118.000 millones de euros en 2025.",
-      "porque": "Es el tercer gran acuerdo de la UE en pocas semanas (después de Indonesia): mientras el Mercosur-UE sigue pendiente, otros proveedores consiguen arancel cero en Europa y compiten con productos argentinos.",
-      "claves": [
-        "podría entrar en vigor hacia mediados de 2027",
-        "mientras el Mercosur-UE sigue pendiente, otros proveedores consiguen arancel cero en Europa"
-      ],
-      "fuentes": [
-        {
-          "nombre": "India Shipping News",
-          "url": "https://indiashippingnews.com/export-import/eu-india-fta-likely-to-be-signed-in-december-may-come-into-force-by-mid-2027-eu-ambassador/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Si exportás a Europa, anotá qué países van a entrar con arancel cero en 2027 y en qué productos te pueden competir.",
-      "agregado": "2026-11-24T07:58:00-03:00"
     }
   ]
 }
