@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T11:33:36+00:00",
+ "actualizado": "2026-12-05T12:14:05+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -514,6 +514,15 @@
    "para": "Tomi",
    "titulo": "Las pymes compran menos y más seguido. Para el que arranca, es una ventaja."
   },
+  "guion-2026-12-02-3": {
+   "fecha": "2026-12-02",
+   "fuente": "https://www.infobae.com/revista-chacra/2026/12/02/la-forestoindustria-argentina-busca-dar-el-salto-inversiones-exportaciones-y-cinco-prioridades-para-crecer-en-2027/",
+   "guion": "GANCHO (2 s): \"Adentro venden menos. Afuera, 26% más. Mirá este rubro.\"\n\n1. La madera de pino que exporta Argentina creció 26% en volumen de enero a octubre. (+26% AFUERA)\n2. Papel y celulosa, todavía más: 32%, unas 49.000 toneladas extra. (+32% PAPEL)\n3. Pero acá adentro, el 65% de las pymes del sector vendió menos. (65% VENDIÓ MENOS ACÁ)\n4. Para 2027 piden menos impuestos, mejor logística y energía, entre otras cosas. (LO QUE PIDEN)\n\nMI LECTURA: cuando el mercado de acá se frena, exportar deja de ser algo de grandes y pasa a ser una salida; vale mirar qué rubros están creciendo afuera.\n\nCIERRE: \"¿Sabías que Argentina exportaba madera? Guardalo.\"\n\nFUENTE (caption): Consejo Foresto-Industrial Argentino vía Infobae, 02/12/2026.",
+   "kind": "guion",
+   "noticia": "Consejo Foresto-Industrial Argentino: exportaciones de madera aserrada de pino +26% interanual en volumen (ene-oct) y celulosa-papel +32% (unas 49.000 t más); en el mercado interno el 65% de las pymes vendió menos; para 2027 piden alivio tributario, logística, energía, renovar la Ley 25.080, construcción con madera y corregir asimetrías arancelarias.",
+   "para": "Tomi",
+   "titulo": "Exportar madera argentina creció 26%. Y casi nadie habla de esto."
+  },
   "guion-2026-12-03-1": {
    "fecha": "2026-12-03",
    "fuente": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us100-millones-el-mes-y-las-reservas-volvieron-superar-los-us49000-millones-n6352342",
@@ -531,6 +540,15 @@
    "noticia": "Liberty Justice Center presentó una demanda colectiva contra EE.UU. por importadoras que pagaron los aranceles de la Sección 122 durante cinco meses; reclama hasta US$31.000 M. El Tribunal de Comercio Internacional los declaró ilegales en mayo, pero solo devolvió a las tres que demandaron; el gobierno apeló.",
    "para": "Tomi",
    "titulo": "Pagaron aranceles que después fueron ilegales. Ahora reclaman US$31.000 millones."
+  },
+  "guion-2026-12-03-3": {
+   "fecha": "2026-12-03",
+   "fuente": "https://www.infobae.com/movant/2026/12/03/paro-de-transportistas-por-el-diesel-en-bolivia-complica-la-logistica-en-las-rutas-del-pais/",
+   "guion": "GANCHO (2 s): \"Tu carga puede quedar parada por algo que pasa en otro país.\"\n\n1. En Bolivia los camioneros van por el tercer día de paro. (PARO EN BOLIVIA)\n2. ¿Por qué? Sacaron la ayuda al diésel: el litro pasó de 17,95 a 20,57 bolivianos. (DIÉSEL MÁS CARO)\n3. Hubo cortes en cuatro departamentos y después cinco bloqueos en Santa Cruz y Oruro. (RUTAS CORTADAS)\n4. Pero el Gobierno dijo que no cambia el decreto, así que puede seguir. (SIN ARREGLO A LA VISTA)\n\nMI LECTURA: si tu mercadería viaja en camión por la región, preguntale a tu transportista por dónde va y qué plan B tiene antes de prometer fechas.\n\nCIERRE: \"¿Alguna vez te frenó la carga algo que no tenía nada que ver con vos? Contame.\"\n\nFUENTE (caption): Infobae Movant, 03/12/2026.",
+   "kind": "guion",
+   "noticia": "Bolivia: tercer día de paro de transportistas contra el Decreto 5716 que quitó la subvención al diésel (de 17,95 a 20,57 bolivianos el litro); seis cortes en cuatro departamentos y luego cinco bloqueos en Santa Cruz y Oruro; el Gobierno no modificará el decreto.",
+   "para": "Graciela",
+   "titulo": "Un paro en Bolivia puede frenar tu camión. Y vos ni sabías que pasaba por ahí."
   },
   "sem-2026-10-26": {
    "carruseles": [
