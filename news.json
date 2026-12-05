@@ -3,6 +3,29 @@
   "items": [
     {
       "fecha": "2026-12-05",
+      "categoria": "Dólar",
+      "titulo": "REM del BCRA: el mercado espera un mayorista de $1.616 en diciembre y exportaciones récord de USD 105.000 millones",
+      "resumen": "El Relevamiento de Expectativas de Mercado de noviembre del BCRA estima que el dólar mayorista promediará $1.616 en diciembre y $1.644,90 en enero de 2027. La inflación cerraría 2026 en 31,1%, con 1,9% en diciembre. Para 2026 prevé exportaciones por USD 105.000 millones, importaciones por USD 75.009 millones y un saldo comercial de USD 29.991 millones.",
+      "porque": "Las proyecciones del REM sirven para presupuestar en pesos las importaciones de los próximos meses.",
+      "claves": [
+        "promediará $1.616 en diciembre y $1.644,90 en enero de 2027",
+        "exportaciones por USD 105.000 millones",
+        "presupuestar en pesos las importaciones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/05/a-cuanto-cerraran-el-dolar-y-la-inflacion-en-2026-segun-los-principales-analistas-del-pais/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Informativa",
+      "impacto": "Usá el dólar esperado de enero como referencia para cotizar y fijar precios de mercadería que llega en las próximas semanas.",
+      "agregado": "2026-12-05T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-05",
       "categoria": "Mundo",
       "titulo": "Dos petroleros se incendian cerca de Fujairah, la salida alternativa a Ormuz",
       "resumen": "Un petrolero de bandera panameña se incendió el viernes a nueve millas náuticas al este de Fujairah (Emiratos) y tres tripulantes resultaron heridos; el sábado otro buque fue alcanzado por un proyectil no identificado y el fuego ya fue extinguido. Por separado, la Guardia Revolucionaria iraní informó la explosión de un petrolero al este de Ormuz y advirtió que las exportaciones de petróleo de la región seguirán suspendidas hasta que se levante el bloqueo naval de EE.UU.",
