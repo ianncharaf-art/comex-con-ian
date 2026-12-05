@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T12:14:11+00:00",
+ "actualizado": "2026-12-05T11:33:36+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -1843,6 +1843,224 @@
      "para": "Tomi",
      "pilar": "Práctico: qué pedir y qué mirar",
      "titulo": "Si vas a importar cosméticos o productos de cuidado personal, fijate en esto."
+    }
+   ]
+  },
+  "sem-2026-12-07": {
+   "carruseles": [
+    {
+     "caption": "Argentina preside el Mercosur y arrancó la pelea por negociar acuerdos por separado. Te lo resumo en 8 slides. Fuente: Infobae y LM Neuquén. Más noticias, link en mi bio.",
+     "destacada": "Noticias",
+     "pilar": "Noticias y tendencias del rubro",
+     "slides": [
+      "Portada: vos con un mapa de Sudamérica en el celu + \"¿Se *rompe* el Mercosur?\"",
+      "Argentina asumió la *presidencia del Mercosur* para el primer semestre de 2027.",
+      "Milei: Argentina *no acepta vetos* a los acuerdos que negocie por su cuenta.",
+      "Lula: eso viola la *unión aduanera*. Si sigue, Brasil también *negocia solo*.",
+      "Mientras, Cancillería firmó términos de referencia para un acuerdo con *Emiratos Árabes Unidos*.",
+      "Hoy *no cambia nada* en tus aranceles. Es una discusión, no una norma.",
+      "Si comerciás con la región, *seguilo de cerca*: define con quién vas a importar más barato.",
+      "Las noticias de comex del día en mi web. *Link en mi bio* para entrar y registrarte."
+     ],
+     "titulo": "Mercosur: qué cambia si cada país negocia solo"
+    },
+    {
+     "caption": "¿Te pasó que te cotizaron barato y después aparecieron cargos? Guardalo para la próxima cotización. Link en mi bio.",
+     "destacada": "¿Cuánto cuesta?",
+     "pilar": "Comercio exterior simple",
+     "slides": [
+      "Portada: vos mirando una cotización impresa + \"El flete *barato* que salió *caro*\"",
+      "El número lindo de la cotización *no siempre es el total*.",
+      "1. Origen: preguntá qué gastos hay *antes de que salga* el barco o avión.",
+      "2. Flete: el viaje en sí, y si tiene *recargos* (por ejemplo, combustible).",
+      "3. Destino: los gastos *cuando llega* acá: puerto, depósito, manipuleo.",
+      "4. Vigencia: *hasta cuándo* vale ese precio.",
+      "Pedí todo *por escrito* y compará *totales*, no partes.",
+      "Más guías para arrancar en mi web. *Link en mi bio* para entrar y registrarte."
+     ],
+     "titulo": "Cómo pedir una cotización de flete sin sorpresas"
+    },
+    {
+     "caption": "Le sumás 50% al costo y no ganás 50%. Es un ejemplo, pero la cuenta es la misma para cualquier producto. Guardalo. Link en mi bio.",
+     "destacada": "Glosario",
+     "pilar": "Comercio exterior simple",
+     "slides": [
+      "Portada: vos con una calculadora + \"Le sumaste 50%. ¿Ganás *50%*?\"",
+      "Ejemplo: te cuesta *100* y lo vendés a *150*.",
+      "1. Markup: lo que le *sumás al costo*. Acá, *50%*.",
+      "2. Margen: lo que *te queda sobre la venta*. Acá, 50 de 150 = *33%*.",
+      "Las comisiones y algunos impuestos se cobran sobre *los 150*, no sobre los 100.",
+      "Por eso, si calculás con el markup, *creés que ganás más* de lo que ganás.",
+      "Antes de poner precio, mirá el *margen*, no el markup.",
+      "El glosario completo de comex está en mi web. *Link en mi bio* para entrar."
+     ],
+     "titulo": "Markup no es margen: la cuenta que confunde a todos"
+    }
+   ],
+   "desde": "2026-12-07",
+   "foco": "Plata y cuidados para el que arranca: cotizar el flete completo, margen real, permisos y proveedores nuevos, más el Mercosur como noticia de la semana",
+   "hasta": "2026-12-13",
+   "kind": "semana",
+   "perfil": [
+    {
+     "detalle": "Subí a la destacada Glosario una historia por término de esta semana: markup, margen y gastos en destino. Así el que llega al perfil encuentra respuestas sin buscar en los videos.",
+     "titulo": "Destacada Glosario con 3 términos nuevos"
+    },
+    {
+     "detalle": "Sumá a la bio algo como \"Cada semana respondo una pregunta de comex\": le da a la gente un motivo para comentar y volver.",
+     "titulo": "Una línea en la bio para la serie de preguntas"
+    }
+   ],
+   "stories": [
+    {
+     "detalle": "\"¿Argentina debería poder negociar acuerdos sola, sin el Mercosur?\" Sí / No / No sé. Antes del extra de noticias.",
+     "titulo": "Lunes: encuesta Mercosur"
+    },
+    {
+     "detalle": "Mostrá 2 o 3 clips cortos de tu día armando pedidos (sin mostrar la fábrica). Sirve de adelanto del video \"Un día conmigo\".",
+     "titulo": "Martes: detrás de escena"
+    },
+    {
+     "detalle": "\"¿Cuánto creés que deja un accesorio para mascotas importado?\" Slider, antes del video de las 19:00.",
+     "titulo": "Miércoles: slider mascotas"
+    },
+    {
+     "detalle": "\"¿Qué producto querés traer y no sabés si necesita permiso?\" Las respuestas alimentan el video del domingo de \"Me preguntaron\".",
+     "titulo": "Jueves: caja de preguntas"
+    },
+    {
+     "detalle": "\"Compro a 100 y vendo a 150. ¿Cuánto gano sobre la venta?\" 50% / 33% / 25%. Después mostrás la respuesta (33%).",
+     "titulo": "Viernes: quiz de margen"
+    },
+    {
+     "detalle": "Encuesta \"¿Arrancarías con socio o solo?\" y contá en una historia por qué emprendés con amigos en Boppa.",
+     "titulo": "Sábado: socio o solo"
+    },
+    {
+     "detalle": "Mostrá 2 o 3 preguntas que llegaron a la caja del jueves y que voten cuál respondés en el video de las 19:00.",
+     "titulo": "Domingo: elegí la pregunta"
+    }
+   ],
+   "videos": [
+    {
+     "dia": "Lun 7/12",
+     "fecha": "2026-12-07",
+     "guion": "GANCHO (2 s): \"Argentina agarra el Mercosur y ya se peleó con Brasil.\"\n\n1. En la cumbre de Montevideo, Argentina asumió la presidencia del Mercosur para el primer semestre de 2027. (ARGENTINA PRESIDE)\n2. Milei dijo que no acepta que un socio le vete los acuerdos que quiera negociar. (SIN VETOS)\n3. Lula respondió que eso viola la unión aduanera y que, si sigue, Brasil también negocia por su cuenta. (BRASIL: YO TAMBIÉN)\n4. Y por fuera de la cumbre, la Cancillería firmó términos de referencia para un acuerdo con Emiratos Árabes Unidos. (EMIRATOS)\n\nMI LECTURA: si importás o exportás dentro del Mercosur, todavía no cambia nada, pero vale seguirlo porque define con quién vas a poder comerciar más barato.\n\nCIERRE: \"¿Mercosur juntos o cada uno por su lado? Te leo.\"\n\nCAPTION: Argentina asume la presidencia del Mercosur y se abre la discusión de los acuerdos por separado. Fuente: Infobae y LM Neuquén, 04/12/2026. #comex #mercosur #importar",
+     "para": "Graciela",
+     "pilar": "Noticias y tendencias del rubro",
+     "titulo": "Extra noticia: Argentina preside el Mercosur y choca con Brasil por los acuerdos"
+    },
+    {
+     "dia": "Lun 7/12",
+     "fecha": "2026-12-07",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Cómo no te caguen · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «EL FLETE BARATO QUE SALIÓ CARO»\n\n[0-3 s · GANCHO] Te cotizaron un flete barato y después aparecieron cargos que nadie te avisó.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Pedí la cotización con todo escrito: lo de origen, lo de destino y los gastos locales. Compará el total, no el número más lindo.\nEN PANTALLA: Vos a cámara, texto grande. Si podés, una captura o un objeto que ilustre.\n\n[CIERRE] ¿Les apareció alguna vez un cargo sorpresa?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nTe cotizaron un flete barato y después aparecieron cargos que nadie te avisó.\n\n¿Les apareció alguna vez un cargo sorpresa?\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "titulo": "Te cotizaron un flete barato y después aparecieron cargos que nadie te avisó."
+    },
+    {
+     "dia": "Lun 7/12",
+     "fecha": "2026-12-07",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Error que cuesta plata · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «+50% NO ES GANAR 50%»\n\n[0-3 s · GANCHO] Si le sumás cincuenta por ciento a tu costo, no ganás cincuenta por ciento.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Te cuesta 100, lo vendés a 150: tu ganancia sobre la venta es 33%. Y las comisiones se cobran sobre los 150. Parece lo mismo, pero no lo es.\nEN PANTALLA: Vos a cámara + la cuenta en pantalla (números grandes).\n\n[CIERRE] ¿Sabían esta diferencia?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nSi le sumás cincuenta por ciento a tu costo, no ganás cincuenta por ciento.\n\n¿Sabían esta diferencia?\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "titulo": "Si le sumás cincuenta por ciento a tu costo, no ganás cincuenta por ciento."
+    },
+    {
+     "dia": "Mar 8/12",
+     "fecha": "2026-12-08",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Mi día a día · Cierre: seguime\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «UN DÍA CONMIGO»\n\n[0-3 s · GANCHO] Un día conmigo trabajando en importaciones, sin filtro.\n\n[3-25 s · LO QUE TENÉS QUE SABER] [Clips rápidos de tu día]. Lo que más me gusta: [lo tuyo]. Lo que menos: [lo tuyo].\nEN PANTALLA: Clips rápidos tuyos o vos a cámara.\n\n[CIERRE] Seguime si querés ver cómo es de verdad. ¿Qué querés que muestre?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nUn día conmigo trabajando en importaciones, sin filtro.\n\nSeguime si querés ver cómo es de verdad. ¿Qué querés que muestre?\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Mi día a día",
+     "titulo": "Un día conmigo trabajando en importaciones, sin filtro."
+    },
+    {
+     "dia": "Mié 9/12",
+     "fecha": "2026-12-09",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Opinión · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «¿BARATO O CARO PARA ARRANCAR?»\n\n[0-3 s · GANCHO] ¿Arrancarías con un producto barato o con uno caro?\n\n[3-25 s · LO QUE TENÉS QUE SABER] El barato se vende más fácil pero deja poco por unidad. El caro deja más pero cuesta más venderlo y si sale mal perdés más. No hay respuesta única.\nEN PANTALLA: Vos a cámara, directo, como charlando.\n\n[CIERRE] ¿Cuál elegirían para su primera vez?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\n¿Arrancarías con un producto barato o con uno caro?\n\n¿Cuál elegirían para su primera vez?\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Opinión",
+     "titulo": "¿Arrancarías con un producto barato o con uno caro?"
+    },
+    {
+     "dia": "Mié 9/12",
+     "fecha": "2026-12-09",
+     "guion": "VIDEO RÁPIDO · 20-30 s · ¿Cuánto deja? · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «¿CUÁNTO DEJA?»\n\n[0-3 s · GANCHO] Busqué accesorios para mascotas afuera y en Mercado Libre. Te muestro cuánto queda de verdad.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Afuera sale [precio en Alibaba]. Acá se vende a [precio en Mercado Libre]. Le sumo flete, impuestos y comisión en la calculadora y queda [resultado]. Es un rubro que crece y la gente gasta, pero hay que elegir bien el producto.\nEN PANTALLA: Pantalla dividida: Alibaba / Mercado Libre / calculadora de la web.\n\n[CIERRE] ¿Lo traerías o no?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nBusqué accesorios para mascotas afuera y en Mercado Libre. Te muestro cuánto queda de verdad.\n\n¿Lo traerías o no?\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "¿Cuánto deja?",
+     "titulo": "Busqué accesorios para mascotas afuera y en Mercado Libre. Te muestro cuánto queda de verdad."
+    },
+    {
+     "dia": "Jue 10/12",
+     "fecha": "2026-12-10",
+     "guion": "GANCHO (2 s): \"150 barcos atacados en un año. Y eso lo terminás pagando vos.\"\n\n1. La OMI confirmó 150 ataques a buques comerciales este año en Medio Oriente. (150 ATAQUES)\n2. Al menos 26 marinos civiles murieron y unos 40 barcos quedaron abandonados en el Golfo Pérsico desde marzo. (26 MARINOS / 40 BARCOS)\n3. El jefe de la ONU advirtió que esto puede generar más conflictos en el mundo. (LA ONU AVISA)\n4. Por Ormuz pasa la mitad del petróleo que pasaba antes de la guerra: 53%. (53% DEL TRÁNSITO)\n\nMI LECTURA: cuando el mar se complica, el flete y los tiempos se vuelven menos previsibles; si arrancás, pedí cotizaciones con vigencia y no cierres a ciegas.\n\nCIERRE: \"¿Sabías que una guerra lejos te puede cambiar el precio de lo que comprás? Guardalo.\"\n\nCAPTION: Lo que pasa en Medio Oriente también llega a tu flete. Fuente: The National, 04/12/2026. #comex #flete #importar",
+     "para": "Tomi",
+     "pilar": "Noticias y tendencias del rubro",
+     "titulo": "Extra noticia: 150 ataques a barcos este año en Medio Oriente"
+    },
+    {
+     "dia": "Jue 10/12",
+     "fecha": "2026-12-10",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Práctico: qué pedir y qué mirar · Cierre: escribime\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «¿TOCA COMIDA? PERMISO»\n\n[0-3 s · GANCHO] Si tu producto toca comida, como vasos, tuppers o utensilios, frená un segundo.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Los productos en contacto con alimentos suelen necesitar un permiso para venderse acá. Si no lo tenés en cuenta, te puede demorar la carga o impedirte vender. Preguntale a tu despachante.\nEN PANTALLA: Vos a cámara + lista en pantalla que aparece de a un punto.\n\n[CIERRE] ¿Tenés un producto así y no sabés si necesita permiso? Escribime y lo averiguamos.\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nSi tu producto toca comida, como vasos, tuppers o utensilios, frená un segundo.\n\n¿Tenés un producto así y no sabés si necesita permiso? Escribime y lo averiguamos.\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Práctico: qué pedir y qué mirar",
+     "titulo": "Si tu producto toca comida, como vasos, tuppers o utensilios, frená un segundo."
+    },
+    {
+     "dia": "Jue 10/12",
+     "fecha": "2026-12-10",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Cómo no te caguen · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «LOGO DE MARCA = CARGA PERDIDA»\n\n[0-3 s · GANCHO] Traer algo con el logo de una marca famosa sin permiso te puede hacer perder toda la carga.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Las marcas cuidan su nombre y la mercadería se puede retener. Perdés la plata del producto, del flete y te metés en un lío. No vale la pena.\nEN PANTALLA: Vos a cámara, texto grande. Si podés, una captura o un objeto que ilustre.\n\n[CIERRE] ¿Viste a alguien vendiendo réplicas como negocio?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nTraer algo con el logo de una marca famosa sin permiso te puede hacer perder toda la carga.\n\n¿Viste a alguien vendiendo réplicas como negocio?\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "titulo": "Traer algo con el logo de una marca famosa sin permiso te puede hacer perder toda la carga."
+    },
+    {
+     "dia": "Vie 11/12",
+     "fecha": "2026-12-11",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Error que cuesta plata · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «5 DE CADA 100 VUELVEN»\n\n[0-3 s · GANCHO] Si de cada cien que vendés te devuelven cinco, tu ganancia ya no es la que calculaste.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Cada devolución es un envío de ida y vuelta y a veces un producto que no podés volver a vender. Sumalo a tu costo antes de poner precio.\nEN PANTALLA: Vos a cámara + la cuenta en pantalla (números grandes).\n\n[CIERRE] ¿Cuántas devoluciones tienen?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nSi de cada cien que vendés te devuelven cinco, tu ganancia ya no es la que calculaste.\n\n¿Cuántas devoluciones tienen?\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "titulo": "Si de cada cien que vendés te devuelven cinco, tu ganancia ya no es la que calculaste."
+    },
+    {
+     "dia": "Vie 11/12",
+     "fecha": "2026-12-11",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Opinión · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «¿SOCIO O SOLO?»\n\n[0-3 s · GANCHO] ¿Arrancar un negocio solo o con un socio?\n\n[3-25 s · LO QUE TENÉS QUE SABER] Con socio tenés más plata y alguien con quien repartir el laburo. Solo decidís rápido y no discutís. Lo importante es dejar todo por escrito desde el día uno.\nEN PANTALLA: Vos a cámara, directo, como charlando.\n\n[CIERRE] ¿Socio o solo? Comenten.\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\n¿Arrancar un negocio solo o con un socio?\n\n¿Socio o solo? Comenten.\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Opinión",
+     "titulo": "¿Arrancar un negocio solo o con un socio?"
+    },
+    {
+     "dia": "Sáb 12/12",
+     "fecha": "2026-12-12",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Cómo no te caguen · Cierre: escribime\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «PAGASTE Y DESAPARECIÓ»\n\n[0-3 s · GANCHO] Pagaste la seña y el proveedor dejó de contestar.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Antes de pagar: mirá hace cuánto existe, pedí referencias, hacé una videollamada y arrancá con un pedido chico. Con un proveedor nuevo, nunca vayas con todo de entrada.\nEN PANTALLA: Vos a cámara, texto grande. Si podés, una captura o un objeto que ilustre.\n\n[CIERRE] Si estás por pagarle a un proveedor nuevo y tenés dudas, mandame un mensaje y lo revisamos juntos.\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nPagaste la seña y el proveedor dejó de contestar.\n\nSi estás por pagarle a un proveedor nuevo y tenés dudas, mandame un mensaje y lo revisamos juntos.\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "titulo": "Pagaste la seña y el proveedor dejó de contestar."
+    },
+    {
+     "dia": "Sáb 12/12",
+     "fecha": "2026-12-12",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Error que cuesta plata · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «TU TIEMPO TAMBIÉN CUESTA»\n\n[0-3 s · GANCHO] Hiciste la cuenta y ganás. Pero no contaste las horas que le ponés.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Buscar proveedor, publicar, contestar mensajes, embalar. Si eso no tiene valor, tu ganancia está inflada. Ponele un precio a tu hora.\nEN PANTALLA: Vos a cámara + la cuenta en pantalla (números grandes).\n\n[CIERRE] ¿Cuentan sus horas en el costo?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nHiciste la cuenta y ganás. Pero no contaste las horas que le ponés.\n\n¿Cuentan sus horas en el costo?\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "titulo": "Hiciste la cuenta y ganás. Pero no contaste las horas que le ponés."
+    },
+    {
+     "dia": "Dom 13/12",
+     "fecha": "2026-12-13",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Práctico: qué pedir y qué mirar · Cierre: escribime\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «¿JUGUETES? MIRÁ ESTO»\n\n[0-3 s · GANCHO] Si vas a importar juguetes, hay un tema que casi nadie mira antes.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Los juguetes necesitan cumplir normas de seguridad y certificarse para venderse acá. Eso lleva tiempo y plata. Sumalo a tu cuenta antes de pedir el primer contenedor.\nEN PANTALLA: Vos a cámara + lista en pantalla que aparece de a un punto.\n\n[CIERRE] Si querés traer juguetes y no sabés por dónde empezar, mandame un mensaje.\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nSi vas a importar juguetes, hay un tema que casi nadie mira antes.\n\nSi querés traer juguetes y no sabés por dónde empezar, mandame un mensaje.\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Práctico: qué pedir y qué mirar",
+     "titulo": "Si vas a importar juguetes, hay un tema que casi nadie mira antes."
+    },
+    {
+     "dia": "Dom 13/12",
+     "fecha": "2026-12-13",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Mi día a día · Cierre: seguime\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «ME PREGUNTARON ESTO»\n\n[0-3 s · GANCHO] Me preguntaron \"[comentario real]\" y te respondo en treinta segundos.\n\n[3-25 s · LO QUE TENÉS QUE SABER] [Respuesta simple]. Si alguien que sabe más ve algo para corregir, que lo comente.\nEN PANTALLA: Clips rápidos tuyos o vos a cámara.\n\n[CIERRE] Seguime: cada semana respondo una pregunta. Dejá la tuya.\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nMe preguntaron \"[comentario real]\" y te respondo en treinta segundos.\n\nSeguime: cada semana respondo una pregunta. Dejá la tuya.\n\n#importar #emprender #negocios #comex #argentina",
+     "para": "Tomi",
+     "pilar": "Mi día a día",
+     "titulo": "Me preguntaron \"[comentario real]\" y te respondo en treinta segundos."
     }
    ]
   }
