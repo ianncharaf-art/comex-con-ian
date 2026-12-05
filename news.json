@@ -1,6 +1,33 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "items": [
+    {
+      "fecha": "2026-12-05",
+      "categoria": "Mundo",
+      "titulo": "Dos petroleros se incendian cerca de Fujairah, la salida alternativa a Ormuz",
+      "resumen": "Un petrolero de bandera panameña se incendió el viernes a nueve millas náuticas al este de Fujairah (Emiratos) y tres tripulantes resultaron heridos; el sábado otro buque fue alcanzado por un proyectil no identificado y el fuego ya fue extinguido. Por separado, la Guardia Revolucionaria iraní informó la explosión de un petrolero al este de Ormuz y advirtió que las exportaciones de petróleo de la región seguirán suspendidas hasta que se levante el bloqueo naval de EE.UU.",
+      "porque": "Fujairah era la salida alternativa a Ormuz: si también se vuelve riesgosa, suben otra vez el petróleo, los seguros y los fletes desde Asia y Medio Oriente.",
+      "claves": [
+        "nueve millas náuticas al este de Fujairah",
+        "suben otra vez el petróleo, los seguros y los fletes"
+      ],
+      "fuentes": [
+        {
+          "nombre": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/world/tankers-ablaze-near-uae-after-attacks/story",
+          "oficial": false
+        },
+        {
+          "nombre": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-carrying-out-ship-ship-transfer-crude-explodes-hormuz-irgc-says",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Si importás desde Asia, contá con recargos de guerra y seguro que pueden seguir subiendo en diciembre.",
+      "agregado": "2026-12-05T11:58:00-03:00"
+    },
     {
       "fecha": "2026-12-04",
       "categoria": "Dólar",
@@ -911,120 +938,6 @@
       "urgencia": "Media",
       "impacto": "Si cotizás fletes o importás con flete a pagar, el petróleo arriba de US$90 sostiene recargos por combustible: pedí cotizaciones con validez corta.",
       "agregado": "2026-11-26T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-25",
-      "categoria": "Dólar",
-      "titulo": "Dólar mayorista en nuevo récord de $1.604 y el BCRA suma tres ruedas sin comprar",
-      "resumen": "El dólar mayorista cerró en $1.604, con una suba de $11 y su séptima alza consecutiva; tocó un máximo de $1.614,50. El Banco Central no compró dólares por tercera rueda seguida: en noviembre acumula US$344 millones. Las reservas subieron US$4 millones, a US$48.748 millones. Según Ámbito, la mayor demanda de cobertura, los pagos al exterior y los vencimientos financieros redujeron el excedente de divisas. En futuros se operaron US$2.917 millones, más de cuatro veces el volumen de contado.",
-      "porque": "Siete subas seguidas del mayorista encarecen día a día los pagos de importación, y el volumen en futuros muestra que las empresas se están cubriendo ante más suba.",
-      "claves": [
-        "El dólar mayorista cerró en $1.604",
-        "su séptima alza consecutiva",
-        "El Banco Central no compró dólares por tercera rueda seguida"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Ámbito",
-          "url": "https://www.ambito.com/finanzas/en-medio-la-tension-cambiaria-el-bcra-dejo-las-compras-pausa-tecera-rueda-consecutiva-n6349347",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Media",
-      "impacto": "Si tenés que pagar importaciones en las próximas semanas, evaluá con tu banco cubrirte con futuros: es lo que está haciendo buena parte del mercado.",
-      "agregado": "2026-11-25T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-25",
-      "categoria": "Exportación",
-      "titulo": "Maíz: las exportaciones argentinas crecen 41% hasta octubre mientras las de Brasil caen 24%",
-      "resumen": "Las exportaciones argentinas de maíz crecieron 41% interanual entre enero y octubre, mientras las de Brasil cayeron 24% en el mismo período, según el analista Dante Romano, del Centro de Agronegocios y Alimentos de la Universidad Austral. La siembra de maíz temprano avanza en el 39,8% de las 8,4 millones de hectáreas proyectadas. La baja de los precios internacionales moderó las ventas locales.",
-      "porque": "Argentina le gana mercado a Brasil en maíz, uno de los complejos que más dólares aporta; con precios internacionales en baja, el volumen es lo que sostiene el ingreso de divisas.",
-      "claves": [
-        "crecieron 41% interanual entre enero y octubre",
-        "mientras las de Brasil cayeron 24%"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Radio Rafaela",
-          "url": "https://radiorafaela.com.ar/nuestro-campo/argentina-arraso-en-el-mercado-mundial-de-maiz-con-un-crecimiento-del-41-en-sus-exportaciones",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Informativa",
-      "impacto": "Buen ejemplo para estudiar cómo dos competidores del Mercosur se disputan el mismo mercado mundial de granos.",
-      "agregado": "2026-11-25T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-25",
-      "categoria": "Mundo",
-      "titulo": "EE.UU. propone aranceles de hasta 35% a 14 economías por sobrecapacidad industrial; Argentina no está en la lista",
-      "resumen": "La oficina comercial de EE.UU. (USTR) determinó que 14 economías tienen prácticas sancionables por sección 301 y propuso aranceles adicionales: hasta 35% para Vietnam (20% si firma un acuerdo), hasta 25% para India (17% con acuerdo), hasta 20% para China y Singapur, hasta 18% para Bangladesh, Camboya, Indonesia, Malasia y Tailandia, y 15% para la Unión Europea, Japón, Corea, Suiza y Taiwán. México y Noruega quedaron afuera por ahora. Los comentarios escritos y pedidos de audiencia vencen el 5 de enero de 2027 y las audiencias empiezan el 25 de enero de 2027. Argentina no figura entre los países alcanzados.",
-      "porque": "Si EE.UU. encarece lo que llega de Asia y Europa, esos proveedores van a buscar otros mercados con precios más bajos, y los productos argentinos ganan competitividad relativa para vender en EE.UU.",
-      "claves": [
-        "hasta 35% para Vietnam",
-        "Los comentarios escritos y pedidos de audiencia vencen el 5 de enero de 2027",
-        "Argentina no figura entre los países alcanzados"
-      ],
-      "fuentes": [
-        {
-          "nombre": "USTR (oficial)",
-          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
-          "oficial": true
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Media",
-      "impacto": "Si importás de Asia, puede haber más oferta y mejores precios de proveedores que pierdan mercado en EE.UU.; si exportás a EE.UU., tus competidores asiáticos podrían pagar más arancel que vos.",
-      "vence": "2027-01-05",
-      "agregado": "2026-11-25T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-25",
-      "categoria": "Acuerdos",
-      "titulo": "Mercosur: Argentina renueva por un año aranceles bajos para importar aceite de palma, un medicamento y un insumo del caucho",
-      "resumen": "El Boletín Oficial publicó la incorporación de las Directivas 204/2026, 205/2026 y 210/2026 de la Comisión de Comercio del Mercosur, que renuevan rebajas arancelarias por razones de abastecimiento durante 365 días: un acelerador de vulcanización (NCM 3812.10.00) con alícuota de 2% y cupo de 120 toneladas; un medicamento con abemaciclib (NCM 3004.90.69) con 0% y cupo de 110.000 unidades; y aceite de palma de grado alimenticio (NCM 1511.90.00) con 2% y cupo de 1.134 toneladas.",
-      "porque": "Son cupos con arancel reducido: quien importa esas posiciones puede pagar 0% o 2% en lugar del arancel externo común mientras haya cupo disponible.",
-      "claves": [
-        "renuevan rebajas arancelarias por razones de abastecimiento durante 365 días",
-        "aceite de palma de grado alimenticio (NCM 1511.90.00) con 2% y cupo de 1.134 toneladas"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Economis",
-          "url": "https://economis.com.ar/argentina-renovo-beneficios-arancelarios-para-importar/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Media",
-      "impacto": "Si importás alguna de esas tres posiciones NCM, consultá con tu despachante cómo acceder al cupo antes de que se agote.",
-      "agregado": "2026-11-25T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-25",
-      "categoria": "Exportación",
-      "titulo": "Agroindustria: exportaciones de US$47.802 millones hasta octubre, 14,2% más que en 2025",
-      "resumen": "Según el informe mensual del Consejo Agroindustrial Argentino (CAA), con asistencia técnica de la Bolsa de Cereales, las exportaciones agroindustriales sumaron US$47.802 millones entre enero y octubre de 2026, un 14,2% más que un año antes (US$5.926 millones adicionales). En octubre fueron US$5.460 millones, 21,3% más. Lideraron el maíz (US$7.766,3 millones, +31,2%), la carne y cuero vacuno (US$4.674,3 millones, +34,3%), el trigo (+33,2%) y el girasol (+77,7%); el porcino fue el que más creció (+91,8%). La soja quedó casi igual (-0,5%) y el complejo sucroalcoholero cayó 38,9%. El tipo de cambio real multilateral bajó 2% respecto de septiembre.",
-      "porque": "El agro sigue siendo la principal fuente de dólares, pero con un tipo de cambio real que se aprecia la competitividad de los exportadores depende cada vez más del precio internacional.",
-      "claves": [
-        "US$47.802 millones entre enero y octubre de 2026, un 14,2% más",
-        "el porcino fue el que más creció (+91,8%)",
-        "El tipo de cambio real multilateral bajó 2% respecto de septiembre"
-      ],
-      "fuentes": [
-        {
-          "nombre": "deCampoNoticias (informe CAA)",
-          "url": "https://www.decamponoticias.com/exportaciones-agroindustriales-en-2026/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Informativa",
-      "impacto": "Si exportás alimentos, mirá qué complejos crecen (maíz, carne, trigo, girasol, porcino): son los mercados donde hay más demanda hoy.",
-      "agregado": "2026-11-25T07:58:00-03:00"
     }
   ]
 }
