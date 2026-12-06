@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T12:14:05+00:00",
+ "actualizado": "2026-12-06T12:14:09+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -549,6 +549,24 @@
    "noticia": "Bolivia: tercer día de paro de transportistas contra el Decreto 5716 que quitó la subvención al diésel (de 17,95 a 20,57 bolivianos el litro); seis cortes en cuatro departamentos y luego cinco bloqueos en Santa Cruz y Oruro; el Gobierno no modificará el decreto.",
    "para": "Graciela",
    "titulo": "Un paro en Bolivia puede frenar tu camión. Y vos ni sabías que pasaba por ahí."
+  },
+  "guion-2026-12-03-4": {
+   "fecha": "2026-12-03",
+   "fuente": "https://www.elonce.com/economia/modificaron-el-regimen-de-exportaciones-agricolas-ante-arca.htm",
+   "guion": "GANCHO (2 s): \"Cerraste una venta de granos hoy. Mañana a las 11 ya tenés que haberla declarado.\"\n\n1. Economía cambió el régimen de la DJVE, la declaración de venta al exterior de productos agrícolas. (CAMBIA LA DJVE)\n2. Hay que presentarla hasta las 11 horas del día hábil siguiente al cierre de la venta. (HASTA LAS 11 DEL DÍA SIGUIENTE)\n3. Para embarcar: 30 días si es a granel y 90 días si va en bolsas o contenedores. (30 GRANEL / 90 CONTENEDOR)\n4. Y las retenciones, en algunos casos, se pagan dentro de los cinco días hábiles por al menos el 90% de lo declarado. (5 DÍAS HÁBILES)\n\nMI LECTURA: alcanza a trigo, maíz, soja, aceites y harinas, entre otros; si exportás algo de eso, sentate con tu despachante antes de la próxima venta.\n\nCIERRE: \"¿Exportás algo del campo? Guardalo y mandáselo a tu despachante.\"\n\nFUENTE (caption): Resolución 2101/2026 vía Elonce, 03/12/2026.",
+   "kind": "guion",
+   "noticia": "Resolución 2101/2026 de Economía (vigente desde el viernes): DJVE hasta las 11 h del día hábil siguiente al cierre de la venta; plazo general de 360 días para embarcar y DJVE-30 de 30 días; embarque 30 días granel y 90 días bolsas/contenedores; retenciones en 5 días hábiles por al menos el 90% (Anexo II) o 15 días tras el cumplido de embarque (Anexo I).",
+   "para": "Graciela",
+   "titulo": "Si exportás granos, desde el viernes cambian los plazos. Y son cortos."
+  },
+  "guion-2026-12-05-1": {
+   "fecha": "2026-12-05",
+   "fuente": "https://www.infobae.com/economia/2026/12/05/a-cuanto-cerraran-el-dolar-y-la-inflacion-en-2026-segun-los-principales-analistas-del-pais/",
+   "guion": "GANCHO (2 s): \"105.000 millones de dólares. Eso es lo que Argentina le vendería al mundo este año.\"\n\n1. Los analistas que consulta el Banco Central esperan exportaciones récord por USD 105.000 millones en 2026. (USD 105.000 M AFUERA)\n2. Y importaciones por USD 75.009 millones. (USD 75.009 M ADENTRO)\n3. O sea, entra más de lo que sale: un saldo de casi USD 30.000 millones. (SALDO A FAVOR)\n4. Para el dólar mayorista esperan $1.616 promedio en diciembre y $1.644,90 en enero. (DÓLAR ESPERADO)\n\nMI LECTURA: es una expectativa, no una promesa, pero muestra que el comercio exterior mueve mucha más plata de la que la mayoría se imagina.\n\nCIERRE: \"¿Te imaginabas que era tanta plata? Guardalo.\"\n\nFUENTE (caption): REM del BCRA vía Infobae, 05/12/2026.",
+   "kind": "guion",
+   "noticia": "REM del BCRA (nov): mayorista promedio $1.616 en diciembre y $1.644,90 en enero 2027; inflación 2026 31,1% (1,9% en diciembre); exportaciones 2026 USD 105.000 M, importaciones USD 75.009 M, saldo USD 29.991 M.",
+   "para": "Tomi",
+   "titulo": "Argentina va a exportar USD 105.000 millones este año, según los analistas."
   },
   "sem-2026-10-26": {
    "carruseles": [
