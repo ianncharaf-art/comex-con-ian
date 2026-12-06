@@ -3,6 +3,51 @@
   "items": [
     {
       "fecha": "2026-12-06",
+      "categoria": "Comercio exterior",
+      "titulo": "Textiles: la actividad cae 18,6% y la importación de indumentaria marca récord",
+      "resumen": "Según la Fundación ProTejer, la actividad textil cayó 18,6% interanual entre enero y septiembre de 2026, con un uso de la capacidad instalada del 41%. Entre enero y octubre, las importaciones de indumentaria subieron 39% en toneladas y alcanzaron un máximo histórico, mientras las exportaciones de la cadena crecieron 36% hasta US$476 millones, casi todo por materias primas.",
+      "porque": "Muestra cuánto creció la competencia importada en ropa: quien importa indumentaria compite en un mercado cada vez más lleno, y quien fabrica acá pierde volumen.",
+      "claves": [
+        "subieron 39% en toneladas y alcanzaron un máximo histórico",
+        "un mercado cada vez más lleno"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/economia/la-industria-textil-cayo-186-el-ano-y-las-importaciones-indumentaria-alcanzaron-un-record-historico-n6353112",
+          "oficial": false
+        }
+      ],
+      "sector": "Régimen Courier / PyMEs",
+      "urgencia": "Informativa",
+      "impacto": "Si importás ropa, el margen depende cada vez más de diferenciarte, porque el volumen importado ya es récord.",
+      "agregado": "2026-12-06T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-06",
+      "categoria": "Exportación",
+      "titulo": "Pesca: exportaciones récord de USD 2.081 millones, pero los costos suben más que el dólar",
+      "resumen": "Las exportaciones pesqueras crecieron 14,9% entre enero y octubre de 2026, hasta USD 2.081 millones, impulsadas por el langostino entero (USD 535,5 millones, +60,5%). Según la cámara Capeca, entre mayo de 2024 y octubre de 2026 el gasoil subió 174% y el salario de marinero 151%, contra 72% del dólar mayorista. El sector reclama que es el único primario sin baja de retenciones.",
+      "porque": "Es un ejemplo claro de exportar más y ganar menos: cuando los costos en pesos suben más que el dólar, la competitividad se achica.",
+      "claves": [
+        "hasta USD 2.081 millones",
+        "el gasoil subió 174%",
+        "exportar más y ganar menos"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/06/luces-y-sombras-de-la-pesca-record-de-exportaciones-aumento-de-costos-perdida-de-competitividad-y-acecho-de-la-flota-china/",
+          "oficial": false
+        }
+      ],
+      "sector": "Logística y Fletes",
+      "urgencia": "Informativa",
+      "impacto": "Si exportás, compará la suba de tus costos en pesos con la del dólar antes de fijar precios para 2027.",
+      "agregado": "2026-12-06T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-06",
       "categoria": "Acuerdos",
       "titulo": "UE-Mercosur: en cinco meses de acuerdo, las compras europeas al bloque suben 27,3%",
       "resumen": "Entre mayo y septiembre de 2026, según Eurostat, las importaciones de la UE desde Argentina, Brasil, Paraguay y Uruguay crecieron 27,3% hasta 29.500 millones de euros, y sus exportaciones al bloque subieron 8,5% hasta 24.900 millones. La UE pasó a un déficit de 4.600 millones de euros. Las exportaciones agroindustriales argentinas de mayo a agosto sumaron USD 1.920 millones, y los productos con reducción arancelaria crecieron 44%.",
@@ -44,6 +89,28 @@
       "urgencia": "Informativa",
       "impacto": "Si exportás con insumos importados, planificá el stock de esos insumos con los plazos de aduana y flete incluidos.",
       "agregado": "2026-12-06T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-05",
+      "categoria": "Mundo",
+      "titulo": "Irán dice que cinco petroleros se incendiaron en Ormuz mientras transferían crudo",
+      "resumen": "La fuerza naval de la Guardia Revolucionaria iraní afirmó que cinco petroleros que usaban una ruta no autorizada en Ormuz fueron alcanzados por explosiones e incendios mientras hacían transferencias de crudo de barco a barco. No hay confirmación independiente del número de buques; el mismo sábado, otro buque fue alcanzado por un proyectil cerca de Fujairah, sin heridos.",
+      "porque": "Cada nuevo ataque en Ormuz sostiene altos el petróleo, el seguro de guerra y los fletes que paga quien importa desde Asia.",
+      "claves": [
+        "cinco petroleros",
+        "el seguro de guerra y los fletes"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Contexto para presupuestar fletes desde Asia con margen por recargos de guerra.",
+      "agregado": "2026-12-06T19:58:00-03:00"
     },
     {
       "fecha": "2026-12-05",
