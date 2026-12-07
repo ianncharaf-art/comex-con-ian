@@ -3,6 +3,28 @@
   "items": [
     {
       "fecha": "2026-12-07",
+      "categoria": "Dólar",
+      "titulo": "Dólar: el mayorista cierra el lunes en $1.621 y el CCL sube a $1.761",
+      "resumen": "El dólar mayorista cerró el lunes 7 de diciembre en $1.621, el mismo nivel récord del viernes. En el Banco Nación cerró a $1.595 para la compra y $1.645 para la venta. El MEP cerró en $1.657,95 y el contado con liquidación en $1.761,41, con una brecha de 8,7% frente al oficial.",
+      "porque": "El tipo de cambio define el costo en pesos de cada importación y lo que recibe quien exporta.",
+      "claves": [
+        "cerró el lunes 7 de diciembre en $1.621",
+        "una brecha de 8,7%"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-lunes-7-diciembre-n6353411",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Informativa",
+      "impacto": "El mayorista se mantiene en máximos: usalo como referencia para cotizar importaciones esta semana.",
+      "agregado": "2026-12-07T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-07",
       "categoria": "Mundo",
       "titulo": "El petróleo sube más de 1% por los ataques a petroleros en el Golfo y un dron sobre Riad",
       "resumen": "El lunes a primera hora, el Brent subía 1,3% a US$92,86 por barril y el WTI 1,2% a US$84,18, por el temor a demoras tras minas y ataques a petroleros en el golfo Pérsico y el impacto de un dron de los hutíes en Riad. Las exportaciones del Golfo están en torno al 80% del nivel previo a la guerra y Aramco recortó por tercer mes el precio de su crudo para Asia.",
