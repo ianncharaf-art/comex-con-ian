@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T12:14:09+00:00",
+ "actualizado": "2026-12-07T12:14:12+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -567,6 +567,24 @@
    "noticia": "REM del BCRA (nov): mayorista promedio $1.616 en diciembre y $1.644,90 en enero 2027; inflación 2026 31,1% (1,9% en diciembre); exportaciones 2026 USD 105.000 M, importaciones USD 75.009 M, saldo USD 29.991 M.",
    "para": "Tomi",
    "titulo": "Argentina va a exportar USD 105.000 millones este año, según los analistas."
+  },
+  "guion-2026-12-06-1": {
+   "fecha": "2026-12-06",
+   "fuente": "https://www.ambito.com/economia/la-industria-textil-cayo-186-el-ano-y-las-importaciones-indumentaria-alcanzaron-un-record-historico-n6353112",
+   "guion": "GANCHO (2 s): \"La ropa importada rompió récord. Pero eso no quiere decir que sea fácil.\"\n\n1. Entre enero y octubre, la importación de ropa subió 39% en toneladas: máximo histórico. (+39% ROPA IMPORTADA)\n2. Mientras, la industria textil de acá cayó 18,6% y usa solo el 41% de su capacidad. (FÁBRICAS AL 41%)\n3. Las exportaciones del sector crecieron 36%, a US$476 millones, pero casi todo es materia prima. (EXPORTA MATERIA PRIMA)\n4. Por lo tanto: si todos traen ropa, competís contra muchos más que antes. (MÁS COMPETENCIA)\n\nMI LECTURA: que un rubro esté de moda para importar no es una señal para entrar; es una señal para hacer mejor la cuenta y buscar en qué diferenciarte.\n\nCIERRE: \"¿Traerías ropa sabiendo esto o buscarías otro rubro? Te leo.\"\n\nFUENTE (caption): Fundación ProTejer vía Ámbito, 06/12/2026.",
+   "kind": "guion",
+   "noticia": "ProTejer: actividad textil -18,6% interanual ene-sep 2026, capacidad instalada 41%; importación de indumentaria +39% en toneladas ene-oct, máximo histórico; exportaciones de la cadena +36% a US$476 M, casi todo materias primas.",
+   "para": "Tomi",
+   "titulo": "Se importa más ropa que nunca. Y las fábricas de acá usan menos de la mitad."
+  },
+  "guion-2026-12-06-2": {
+   "fecha": "2026-12-06",
+   "fuente": "https://www.escenariomundial.com/2026/12/06/de-un-intercambio-comercial-equilibrado-a-un-deficit-europeo-de-4-600-millones-de-euros-los-primeros-resultados-del-acuerdo-entre-la-ue-y-el-mercosur",
+   "guion": "GANCHO (2 s): \"Bajaron los aranceles con Europa y en cinco meses ya se nota.\"\n\n1. De mayo a septiembre, la Unión Europea le compró al Mercosur 27,3% más: 29.500 millones de euros. (+27,3% EUROPA NOS COMPRA)\n2. Y le vendió 8,5% más: 24.900 millones. (+8,5% NOS VENDE)\n3. Resultado: Europa pasó a tener un déficit de 4.600 millones de euros con el bloque. (EUROPA EN ROJO)\n4. En Argentina, los productos con baja de arancel crecieron 44%. (+44% CON BAJA DE ARANCEL)\n\nMI LECTURA: un acuerdo no te vende el producto, pero si tu posición tiene baja de arancel, es una puerta que antes no estaba; vale chequear si la tuya entra.\n\nCIERRE: \"¿Ya miraste si tu producto tiene baja de arancel con Europa? Guardalo.\"\n\nFUENTE (caption): Eurostat vía Escenario Mundial, 06/12/2026.",
+   "kind": "guion",
+   "noticia": "Eurostat, may-sep 2026: importaciones de la UE desde el Mercosur +27,3% a 29.500 M de euros; exportaciones de la UE al bloque +8,5% a 24.900 M; déficit europeo de 4.600 M de euros. Agroexportaciones argentinas may-ago USD 1.920 M; productos con baja de arancel +44%.",
+   "para": "Graciela",
+   "titulo": "Cinco meses de acuerdo UE-Mercosur: Europa nos compra 27,3% más."
   },
   "sem-2026-10-26": {
    "carruseles": [
