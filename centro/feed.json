@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T12:14:12+00:00",
+ "actualizado": "2026-12-08T12:14:11+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -585,6 +585,24 @@
    "noticia": "Eurostat, may-sep 2026: importaciones de la UE desde el Mercosur +27,3% a 29.500 M de euros; exportaciones de la UE al bloque +8,5% a 24.900 M; déficit europeo de 4.600 M de euros. Agroexportaciones argentinas may-ago USD 1.920 M; productos con baja de arancel +44%.",
    "para": "Graciela",
    "titulo": "Cinco meses de acuerdo UE-Mercosur: Europa nos compra 27,3% más."
+  },
+  "guion-2026-12-06-3": {
+   "kind": "guion",
+   "fecha": "2026-12-06",
+   "para": "Graciela",
+   "titulo": "La pesca exporta récord, pero el gasoil subió 174% y el dólar 72%.",
+   "noticia": "Exportaciones pesqueras ene-oct 2026: USD 2.081 M (+14,9%), langostino entero USD 535,5 M (+60,5%). Según Capeca, entre mayo 2024 y octubre 2026 el gasoil subió 174% y el salario de marinero 151%, contra 72% del mayorista; reclaman ser el único primario sin baja de retenciones.",
+   "fuente": "https://www.infobae.com/economia/2026/12/06/luces-y-sombras-de-la-pesca-record-de-exportaciones-aumento-de-costos-perdida-de-competitividad-y-acecho-de-la-flota-china/",
+   "guion": "GANCHO (2 s): \"Vender récord y ganar menos. Le está pasando a la pesca.\"\n\n1. La pesca exportó USD 2.081 millones de enero a octubre, 14,9% más que el año pasado. (USD 2.081 M RÉCORD)\n2. El langostino entero solo fueron USD 535,5 millones, 60,5% más. (LANGOSTINO +60,5%)\n3. Pero según la cámara del sector, desde mayo de 2024 el gasoil subió 174% y el salario de marinero 151%. (GASOIL +174%)\n4. Y el dólar mayorista, solo 72%. Cobran en dólares y pagan costos que suben más. (DÓLAR +72%)\n\nMI LECTURA: vender más no siempre es ganar más; si exportás, mirá cuánto suben tus costos en pesos contra el dólar, no solo cuánto facturás.\n\nCIERRE: \"¿Te pasa que vendés más y te queda menos? Contame.\"\n\nFUENTE (caption): Capeca vía Infobae, 06/12/2026."
+  },
+  "guion-2026-12-06-4": {
+   "kind": "guion",
+   "fecha": "2026-12-06",
+   "para": "Tomi",
+   "titulo": "Para exportar cuero, primero hay que importar bien.",
+   "noticia": "Una analista de importaciones de curtiembres explica que el sector importa químicos, repuestos de maquinaria y cuchillas especiales, y parte del cuero crudo llega por camión desde Brasil, Paraguay y Uruguay; los cueros argentinos se exportan sobre todo a China y EE.UU. para automotriz, calzado e indumentaria.",
+   "fuente": "https://www.infobae.com/movant/2026/12/06/sin-una-importacion-bien-gestionada-no-hay-cuero-argentino-listo-para-exportar/",
+   "guion": "GANCHO (2 s): \"El cuero argentino que se vende afuera arranca con una importación.\"\n\n1. Las curtiembres traen de afuera químicos, repuestos de máquinas y cuchillas especiales. (IMPORTAN INSUMOS)\n2. Parte del cuero crudo llega en camión desde Brasil, Paraguay y Uruguay. (CUERO CRUDO DE LA REGIÓN)\n3. Después ese cuero se exporta, sobre todo a China y Estados Unidos. (CHINA Y EE.UU.)\n4. Termina en autos, calzado y ropa. Por lo tanto, si la importación falla, la exportación se frena. (SIN IMPO NO HAY EXPO)\n\nMI LECTURA: importar y exportar no son dos mundos separados; muchas veces el que exporta depende de que alguien importe bien, y ahí hay laburo.\n\nCIERRE: \"¿Sabías que para exportar a veces primero tenés que importar? Guardalo.\"\n\nFUENTE (caption): Infobae Movant, 06/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
