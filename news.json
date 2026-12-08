@@ -4,6 +4,29 @@
     {
       "fecha": "2026-12-08",
       "categoria": "Mundo",
+      "titulo": "China exporta 30,2% más en noviembre y su superávit comercial roza el récord",
+      "resumen": "Las exportaciones de China crecieron 30,2% interanual en noviembre y las importaciones 41,8%, la suba más rápida en más de cinco años. El superávit del mes fue de US$117.500 millones y el de los primeros 11 meses llega a US$1,16 billones, cerca del récord del año pasado. Las ventas a la UE subieron 24,6% y a EE.UU. 40,2%.",
+      "porque": "Con China exportando a este ritmo, hay más oferta y más competencia de precios para quien importa desde allá, pero también más demanda de bodega en las rutas desde Asia.",
+      "claves": [
+        "crecieron 30,2% interanual en noviembre",
+        "US$1,16 billones",
+        "más demanda de bodega en las rutas desde Asia"
+      ],
+      "fuentes": [
+        {
+          "nombre": "ABC News (AP)",
+          "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743615",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Si importás desde China, reservá espacio con tiempo: el volumen exportado sigue en máximos.",
+      "agregado": "2026-12-08T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-08",
+      "categoria": "Mundo",
       "titulo": "El petróleo cae por cuarta rueda: pesa más el exceso de oferta que el riesgo en Ormuz",
       "resumen": "El Brent bajó 0,3% a US$89,63 por barril y el WTI 0,4% a US$81,26, mínimos desde fines de noviembre y cuarta caída seguida. La OPEP+ mantendrá sus cuotas de producción en 2027 y Aramco recortó los precios de su crudo para Asia de enero a mínimos de décadas, aun con nuevos reportes de petroleros dañados por minas en Ormuz.",
       "porque": "Un petróleo más barato alivia el recargo por combustible de los fletes, aunque el riesgo de guerra en el Golfo mantiene alto el seguro.",
