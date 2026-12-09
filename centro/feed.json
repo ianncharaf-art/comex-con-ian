@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T12:14:11+00:00",
+ "actualizado": "2026-12-09T12:14:12+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -603,6 +603,24 @@
    "noticia": "Una analista de importaciones de curtiembres explica que el sector importa químicos, repuestos de maquinaria y cuchillas especiales, y parte del cuero crudo llega por camión desde Brasil, Paraguay y Uruguay; los cueros argentinos se exportan sobre todo a China y EE.UU. para automotriz, calzado e indumentaria.",
    "fuente": "https://www.infobae.com/movant/2026/12/06/sin-una-importacion-bien-gestionada-no-hay-cuero-argentino-listo-para-exportar/",
    "guion": "GANCHO (2 s): \"El cuero argentino que se vende afuera arranca con una importación.\"\n\n1. Las curtiembres traen de afuera químicos, repuestos de máquinas y cuchillas especiales. (IMPORTAN INSUMOS)\n2. Parte del cuero crudo llega en camión desde Brasil, Paraguay y Uruguay. (CUERO CRUDO DE LA REGIÓN)\n3. Después ese cuero se exporta, sobre todo a China y Estados Unidos. (CHINA Y EE.UU.)\n4. Termina en autos, calzado y ropa. Por lo tanto, si la importación falla, la exportación se frena. (SIN IMPO NO HAY EXPO)\n\nMI LECTURA: importar y exportar no son dos mundos separados; muchas veces el que exporta depende de que alguien importe bien, y ahí hay laburo.\n\nCIERRE: \"¿Sabías que para exportar a veces primero tenés que importar? Guardalo.\"\n\nFUENTE (caption): Infobae Movant, 06/12/2026."
+  },
+  "guion-2026-12-07-1": {
+   "kind": "guion",
+   "fecha": "2026-12-07",
+   "para": "Graciela",
+   "titulo": "Tres dólares, tres precios: $1.621, $1.657 y $1.761. ¿Con cuál hacés la cuenta?",
+   "noticia": "Lunes 7/12: mayorista $1.621 (mismo récord del viernes); Banco Nación $1.595 compra / $1.645 venta; MEP $1.657,95; CCL $1.761,41, brecha de 8,7% con el oficial.",
+   "fuente": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-lunes-7-diciembre-n6353411",
+   "guion": "GANCHO (2 s): \"Hoy el dólar tiene tres precios. Y si usás el equivocado, tu costo está mal.\"\n\n1. El mayorista cerró en $1.621, igual que el récord del viernes. (MAYORISTA $1.621)\n2. En el Banco Nación, $1.645 para la venta. (NACIÓN $1.645)\n3. El MEP, $1.657,95, y el contado con liquidación, $1.761,41: 8,7% arriba del oficial. (MEP $1.658 / CCL $1.761)\n4. Por lo tanto: según cómo pagues a tu proveedor, el mismo producto te sale distinto. (MISMO PRODUCTO, OTRO COSTO)\n\nMI LECTURA: antes de calcular, preguntate con qué dólar vas a pagar de verdad, porque ese es el que manda en tu costo.\n\nCIERRE: \"¿Con qué dólar hacés tus cuentas? Contame.\"\n\nFUENTE (caption): Ámbito, 07/12/2026."
+  },
+  "guion-2026-12-08-1": {
+   "kind": "guion",
+   "fecha": "2026-12-08",
+   "para": "Tomi",
+   "titulo": "China le vendió al mundo 30,2% más en noviembre. Y le compró 41,8% más.",
+   "noticia": "China, noviembre: exportaciones +30,2% interanual, importaciones +41,8% (la mayor suba en más de cinco años); superávit del mes US$117.500 M y de 11 meses US$1,16 billones, cerca del récord; ventas a la UE +24,6% y a EE.UU. +40,2%.",
+   "fuente": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743615",
+   "guion": "GANCHO (2 s): \"China vendió 30% más en un solo mes. Y no es solo a nosotros.\"\n\n1. En noviembre, las exportaciones de China crecieron 30,2% contra el año pasado. (+30,2% CHINA VENDE)\n2. Y sus compras al mundo, 41,8%: la suba más rápida en más de cinco años. (+41,8% CHINA COMPRA)\n3. A Estados Unidos le vendió 40,2% más y a Europa 24,6% más, aun con aranceles. (EE.UU. +40,2% / UE +24,6%)\n4. En 11 meses le sobran US$1,16 billones: casi su récord. (US$1,16 BILLONES)\n\nMI LECTURA: China sigue siendo la fábrica del mundo, por eso aprender a comprarle bien es de lo más útil que podés aprender si arrancás.\n\nCIERRE: \"¿Le comprarías a China o buscarías otro origen? Te leo.\"\n\nFUENTE (caption): AP vía ABC News, 08/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
