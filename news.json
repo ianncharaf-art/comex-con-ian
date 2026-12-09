@@ -3,6 +3,50 @@
   "items": [
     {
       "fecha": "2026-12-09",
+      "categoria": "Dólar",
+      "titulo": "El dólar vuelve a subir tras el feriado: mayorista en récord de $1.625",
+      "resumen": "El dólar mayorista subió 4 pesos y cerró en $1.625, un nuevo máximo nominal. En el Banco Nación la venta cerró en $1.650, también récord, y el contado con liquidación en $1.759,94. El techo de la banda cambiaria para el miércoles era de $2.001,72.",
+      "porque": "El tipo de cambio define el costo en pesos de cada importación y lo que recibe quien exporta.",
+      "claves": [
+        "cerró en $1.625, un nuevo máximo nominal",
+        "$1.650, también récord"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/09/el-dolar-retomo-la-suba-tras-el-feriado-y-alcanzo-un-nuevo-maximo/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Media",
+      "impacto": "Si tenés pagos al exterior pendientes, el dólar sigue marcando máximos: conviene planificar cuándo comprar divisas.",
+      "agregado": "2026-12-09T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-09",
+      "categoria": "Comercio exterior",
+      "titulo": "Comercio con Brasil: déficit de US$159 millones en noviembre y caen las exportaciones",
+      "resumen": "Según la Cámara Argentina de Comercio y Servicios, en noviembre Argentina exportó a Brasil US$1.094 millones (-0,5%) e importó US$1.252 millones (+3,1%), con un déficit de US$159 millones. Las exportaciones cortaron ocho meses seguidos de suba por menos ventas de autos, crudo y alcoholes. En 11 meses el déficit acumulado es de US$2.115 millones, menos de la mitad que en 2025.",
+      "porque": "Brasil es el principal socio comercial: con la tensión en el Mercosur, cualquier cambio en el intercambio pega directo en autos, alimentos e insumos.",
+      "claves": [
+        "déficit de US$159 millones",
+        "importó US$1.252 millones (+3,1%)"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Aduana News",
+          "url": "https://aduananews.com/argentina-y-brasil-registraron-un-intercambio-de-us-2346-millones-en-noviembre/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Si importás de Brasil (alúmina, verduras, pollo, aluminio), esos rubros son los que más crecieron.",
+      "agregado": "2026-12-09T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-09",
       "categoria": "ARCA · Aduana",
       "titulo": "ARCA deja usar el IVA de exportación aprobado y no cobrado para pagar impuestos de importación",
       "resumen": "Con las resoluciones generales 5932/2026 y 5933/2026, publicadas en el Boletín Oficial, ARCA permite a los exportadores usar devoluciones de IVA de exportación aprobadas pero todavía no pagadas para cancelar los mismos conceptos. Los exportadores de más de USD 2 millones anuales podrán usar beneficios de exportación para pagar percepciones de IVA y Ganancias y el IVA de importación. Las pymes con certificado vigente podrán usar el 100% del crédito; las no pyme, entre 20% y 40% según el mes. Ambos beneficios rigen desde el 11 de enero de 2027.",
