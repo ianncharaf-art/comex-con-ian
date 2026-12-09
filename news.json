@@ -1,6 +1,57 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "items": [
+    {
+      "fecha": "2026-12-09",
+      "categoria": "ARCA · Aduana",
+      "titulo": "ARCA deja usar el IVA de exportación aprobado y no cobrado para pagar impuestos de importación",
+      "resumen": "Con las resoluciones generales 5932/2026 y 5933/2026, publicadas en el Boletín Oficial, ARCA permite a los exportadores usar devoluciones de IVA de exportación aprobadas pero todavía no pagadas para cancelar los mismos conceptos. Los exportadores de más de USD 2 millones anuales podrán usar beneficios de exportación para pagar percepciones de IVA y Ganancias y el IVA de importación. Las pymes con certificado vigente podrán usar el 100% del crédito; las no pyme, entre 20% y 40% según el mes. Ambos beneficios rigen desde el 11 de enero de 2027.",
+      "porque": "Quien importa y exporta puede usar créditos que hoy tiene trabados para pagar los tributos de sus importaciones, sin poner plata nueva.",
+      "claves": [
+        "rigen desde el 11 de enero de 2027",
+        "usar el 100% del crédito",
+        "pagar los tributos de sus importaciones, sin poner plata nueva"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Uno Entre Ríos",
+          "url": "https://www.unoentrerios.com.ar/economia/arca-amplia-herramientas-exportadores-n10296546.html",
+          "oficial": false
+        },
+        {
+          "nombre": "El Litoral",
+          "url": "https://www.ellitoral.com/puerto-negocios/arca-procedimientotributario-recuperodeiva-exportacion-sectorexportador-comercioexterior-resoluciongeneral59322026-iva_0_wWNutVqFRI.html",
+          "oficial": false
+        }
+      ],
+      "sector": "ARCA / Aduana",
+      "urgencia": "Alta",
+      "impacto": "Si exportás, revisá con tu contador qué créditos de IVA tenés aprobados: desde el 11 de enero podés usarlos para pagar tributos de importación.",
+      "vence": "2027-01-11",
+      "agregado": "2026-12-09T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-09",
+      "categoria": "Mundo",
+      "titulo": "Petróleo estable: el riesgo en Ormuz compensa la suba de inventarios en EE.UU.",
+      "resumen": "El miércoles a la mañana el Brent subía 0,1% a US$90,84 por barril y el WTI a US$82,35, después de haber subido 1% el martes. Los inventarios de crudo de EE.UU. crecieron 2,23 millones de barriles según el API, más de lo esperado, mientras un dron hutí impactó una planta de gas en Arabia Saudita y EE.UU. sancionó una red de transporte de petróleo iraní.",
+      "porque": "El precio del petróleo define el recargo por combustible de los fletes que paga quien importa.",
+      "claves": [
+        "US$90,84 por barril",
+        "recargo por combustible"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Arab News (Reuters)",
+          "url": "https://www.arabnews.com/energy/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise-3015746",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Contexto para negociar fletes: el petróleo se mueve en torno a US$90 sin una dirección clara.",
+      "agregado": "2026-12-09T11:58:00-03:00"
+    },
     {
       "fecha": "2026-12-08",
       "categoria": "Mundo",
@@ -886,52 +937,6 @@
       "urgencia": "Informativa",
       "impacto": "Si negociás fletes para diciembre o enero, la baja del crudo es un argumento para pedir recargos por combustible más bajos.",
       "agregado": "2026-11-30T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-29",
-      "categoria": "Mundo",
-      "titulo": "OPEP+ no cambia su producción: mantendría las metas en el primer trimestre de 2027 y posterga la revisión de capacidad",
-      "resumen": "La OPEP+ se reunió el domingo y su comunicado no anunció cambios en los niveles de producción. Según delegados, los miembros acordaron en principio mantener las metas sin cambios en el primer trimestre de 2027. La revisión de la capacidad de cada país se extendió hasta fines de marzo, tras los reclamos de Irak y Kazajistán, y se discutirá en junio. El grupo advirtió que reparar la infraestructura energética dañada es costoso y lleva mucho tiempo. La producción de la OPEP+ subió 2,04 millones de barriles diarios en octubre, a 41,23 millones.",
-      "porque": "Sin más oferta de la OPEP+ y con Ormuz complicado, el petróleo no tiene un freno claro a la baja: los recargos por combustible en fletes pueden seguir altos en el arranque de 2027.",
-      "claves": [
-        "su comunicado no anunció cambios en los niveles de producción",
-        "mantener las metas sin cambios en el primer trimestre de 2027",
-        "los recargos por combustible en fletes pueden seguir altos en el arranque de 2027"
-      ],
-      "fuentes": [
-        {
-          "nombre": "The National",
-          "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Si presupuestás importaciones para el primer trimestre de 2027, no cuentes con una baja del flete por el lado del combustible.",
-      "agregado": "2026-11-29T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-11-29",
-      "categoria": "Exportación",
-      "titulo": "OCDE: Argentina, tercera en el mundo en restricciones a la exportación de granos, detrás de Rusia e India",
-      "resumen": "Un informe de la OCDE basado en la base AMIS del G20 ubica a Argentina entre los tres países que más restringen la exportación de maíz, arroz, soja y trigo, detrás de Rusia e India. Entre julio de 2025 y junio de 2026, cerca del 75% de las medidas vigentes se concentraron en esas tres economías. En Argentina, el 100% de las restricciones son derechos de exportación sobre maíz, soja y trigo. El cronograma oficial de junio de 2026 prevé bajas graduales hasta diciembre de 2028.",
-      "porque": "Los derechos de exportación siguen siendo el principal costo extra para exportar granos: si exportás o asesorás a productores, seguí el cronograma de bajas porque cambia el precio que se puede ofrecer cada año.",
-      "claves": [
-        "detrás de Rusia e India",
-        "el 100% de las restricciones son derechos de exportación sobre maíz, soja y trigo",
-        "prevé bajas graduales hasta diciembre de 2028"
-      ],
-      "fuentes": [
-        {
-          "nombre": "El Día",
-          "url": "https://www.eldia.com/economia-dominical/argentina-podio-en-restricciones-para-las-exportaciones-agricolas-economia-dominical_1795919420",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Informativa",
-      "impacto": "Si estudiás comex o exportás agro, este ranking explica por qué los derechos de exportación pesan tanto en la competitividad argentina.",
-      "agregado": "2026-11-29T07:58:00-03:00"
     }
   ]
 }
