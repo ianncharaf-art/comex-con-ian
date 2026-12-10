@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T12:14:12+00:00",
+ "actualizado": "2026-12-10T12:14:10+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -621,6 +621,24 @@
    "noticia": "China, noviembre: exportaciones +30,2% interanual, importaciones +41,8% (la mayor suba en más de cinco años); superávit del mes US$117.500 M y de 11 meses US$1,16 billones, cerca del récord; ventas a la UE +24,6% y a EE.UU. +40,2%.",
    "fuente": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743615",
    "guion": "GANCHO (2 s): \"China vendió 30% más en un solo mes. Y no es solo a nosotros.\"\n\n1. En noviembre, las exportaciones de China crecieron 30,2% contra el año pasado. (+30,2% CHINA VENDE)\n2. Y sus compras al mundo, 41,8%: la suba más rápida en más de cinco años. (+41,8% CHINA COMPRA)\n3. A Estados Unidos le vendió 40,2% más y a Europa 24,6% más, aun con aranceles. (EE.UU. +40,2% / UE +24,6%)\n4. En 11 meses le sobran US$1,16 billones: casi su récord. (US$1,16 BILLONES)\n\nMI LECTURA: China sigue siendo la fábrica del mundo, por eso aprender a comprarle bien es de lo más útil que podés aprender si arrancás.\n\nCIERRE: \"¿Le comprarías a China o buscarías otro origen? Te leo.\"\n\nFUENTE (caption): AP vía ABC News, 08/12/2026."
+  },
+  "guion-2026-12-09-1": {
+   "kind": "guion",
+   "fecha": "2026-12-09",
+   "para": "Graciela",
+   "titulo": "Si exportás y ARCA te debe IVA, desde enero lo vas a poder usar para pagar.",
+   "noticia": "RG 5932/2026 y 5933/2026 de ARCA: los exportadores pueden usar devoluciones de IVA de exportación aprobadas y no cobradas para cancelar esos conceptos; los de más de USD 2 M anuales, para pagar percepciones de IVA y Ganancias y el IVA de importación. Pymes con certificado, 100% del crédito; no pyme, entre 20% y 40% según el mes. Rige desde el 11/01/2027.",
+   "fuente": "https://www.unoentrerios.com.ar/economia/arca-amplia-herramientas-exportadores-n10296546.html",
+   "guion": "GANCHO (2 s): \"Si exportás, ARCA te debe plata. Y desde enero la vas a poder usar.\"\n\n1. ARCA publicó dos resoluciones nuevas: la 5932 y la 5933 de 2026. (RG 5932 Y 5933)\n2. El IVA de exportación que ya te aprobaron pero todavía no te pagaron, lo vas a poder usar para cancelar impuestos. (IVA APROBADO = PARA PAGAR)\n3. Si exportás más de USD 2 millones al año, también para el IVA de importación y algunas percepciones. (TAMBIÉN IVA DE IMPO)\n4. Las pymes con certificado, el 100%; las que no son pyme, entre 20% y 40% según el mes. Arranca el 11 de enero de 2027. (DESDE EL 11/01/2027)\n\nMI LECTURA: si exportás e importás, esto te puede liberar plata parada; tener el certificado pyme al día vale más de lo que parece.\n\nCIERRE: \"¿Tenés IVA de exportación esperando? Guardalo y mostráselo a tu contador.\"\n\nFUENTE (caption): Boletín Oficial vía Uno Entre Ríos, 09/12/2026."
+  },
+  "guion-2026-12-09-2": {
+   "kind": "guion",
+   "fecha": "2026-12-09",
+   "para": "Tomi",
+   "titulo": "Con Brasil, nuestro vecino, compramos más de lo que vendemos.",
+   "noticia": "CAC, noviembre: exportaciones a Brasil US$1.094 M (-0,5%), importaciones US$1.252 M (+3,1%), déficit US$159 M; las exportaciones cortaron ocho meses de suba por menos autos, crudo y alcoholes; déficit de 11 meses US$2.115 M, menos de la mitad que en 2025.",
+   "fuente": "https://aduananews.com/argentina-y-brasil-registraron-un-intercambio-de-us-2346-millones-en-noviembre/",
+   "guion": "GANCHO (2 s): \"Con Brasil perdemos plata todos los meses. Mirá cuánto.\"\n\n1. En noviembre le vendimos a Brasil US$1.094 millones. (VENDIMOS US$1.094 M)\n2. Y le compramos US$1.252 millones. (COMPRAMOS US$1.252 M)\n3. O sea, un déficit de US$159 millones, y se cortó una racha de ocho meses de exportaciones en suba: menos autos, crudo y alcoholes. (-US$159 M)\n4. Pero ojo: en 11 meses el déficit es de US$2.115 millones, menos de la mitad que en 2025. (MENOS DE LA MITAD QUE 2025)\n\nMI LECTURA: Brasil está al lado y es un mercado enorme; si arrancás, mirá qué le compramos, porque ahí puede haber algo que se pueda hacer o vender desde acá.\n\nCIERRE: \"¿Qué le venderías a Brasil? Te leo.\"\n\nFUENTE (caption): Cámara Argentina de Comercio vía Aduana News, 09/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
