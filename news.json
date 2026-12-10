@@ -2,6 +2,28 @@
   "actualizado": "2026-12-10",
   "items": [
     {
+      "fecha": "2026-12-10",
+      "categoria": "Mundo",
+      "titulo": "Petroleros frenan antes de Fujairah: al menos seis esperan en el golfo de Omán tras los ataques",
+      "resumen": "Al menos seis petroleros que iban a los centros de transbordo de Fujairah y Sohar están detenidos en el golfo de Omán y el mar Arábigo, según datos de seguimiento citados por Bloomberg. Entre el 3 y el 6 de diciembre, cuando se intensificaron los ataques, el fondeadero de Fujairah perdió más de 40 buques, aunque todavía quedan unos 120.",
+      "porque": "Fujairah era la salida alternativa a Ormuz: si los barcos dejan de ir, se complica el suministro de petróleo y suben los costos de flete y seguro en toda la región.",
+      "claves": [
+        "Al menos seis petroleros",
+        "suben los costos de flete y seguro"
+      ],
+      "fuentes": [
+        {
+          "nombre": "gCaptain (Bloomberg)",
+          "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Si importás desde Asia o Medio Oriente, contá con recargos de guerra que pueden seguir altos en diciembre.",
+      "agregado": "2026-12-10T11:58:00-03:00"
+    },
+    {
       "fecha": "2026-12-09",
       "categoria": "Dólar",
       "titulo": "El BCRA hace su mayor compra de diciembre: US$65 millones y reservas en US$49.322 millones",
