@@ -3,6 +3,34 @@
   "items": [
     {
       "fecha": "2026-12-10",
+      "categoria": "Dólar",
+      "titulo": "El dólar mayorista marca otro récord: $1.628 y cuarta suba seguida",
+      "resumen": "El tipo de cambio mayorista de referencia del BCRA cerró a $1.628,09, $3,65 más que el miércoles, y marcó un nuevo récord nominal en su cuarta suba al hilo. En el Banco Nación el dólar cerró a $1.655 para la venta. El blue bajó $5 a $1.670 y el CCL cerró cerca de $1.752,50. El BCRA compró US$99 millones en las primeras tres ruedas de diciembre.",
+      "porque": "Quien paga importaciones o liquida exportaciones lo hace con un mayorista en récord nominal: conviene recalcular costos y precios con el tipo de cambio del día.",
+      "claves": [
+        "cerró a $1.628,09",
+        "En el Banco Nación el dólar cerró a $1.655 para la venta",
+        "El BCRA compró US$99 millones en las primeras tres ruedas de diciembre"
+      ],
+      "fuentes": [
+        {
+          "nombre": "El Argentino Diario",
+          "url": "https://elargentinodiario.com.ar/zona-destacada/10/12/2026/el-dolar-mayorista-marco-otro-record-nominal-y-cerro-a-1-628-en-el-bcra/",
+          "oficial": false
+        },
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/finanzas/el-dolar-blue-anoto-su-tercera-baja-4-ruedas-y-la-brecha-el-oficial-perforo-un-nivel-clave-n6354584",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Media",
+      "impacto": "El costo en pesos de pagar a proveedores del exterior sigue subiendo; revisá cotizaciones y listas de precios con el mayorista de hoy.",
+      "agregado": "2026-12-10T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-10",
       "categoria": "Mundo",
       "titulo": "Petroleros frenan antes de Fujairah: al menos seis esperan en el golfo de Omán tras los ataques",
       "resumen": "Al menos seis petroleros que iban a los centros de transbordo de Fujairah y Sohar están detenidos en el golfo de Omán y el mar Arábigo, según datos de seguimiento citados por Bloomberg. Entre el 3 y el 6 de diciembre, cuando se intensificaron los ataques, el fondeadero de Fujairah perdió más de 40 buques, aunque todavía quedan unos 120.",
