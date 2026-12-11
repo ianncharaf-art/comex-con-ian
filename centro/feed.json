@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T12:14:10+00:00",
+ "actualizado": "2026-12-11T12:14:10+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -639,6 +639,24 @@
    "noticia": "CAC, noviembre: exportaciones a Brasil US$1.094 M (-0,5%), importaciones US$1.252 M (+3,1%), déficit US$159 M; las exportaciones cortaron ocho meses de suba por menos autos, crudo y alcoholes; déficit de 11 meses US$2.115 M, menos de la mitad que en 2025.",
    "fuente": "https://aduananews.com/argentina-y-brasil-registraron-un-intercambio-de-us-2346-millones-en-noviembre/",
    "guion": "GANCHO (2 s): \"Con Brasil perdemos plata todos los meses. Mirá cuánto.\"\n\n1. En noviembre le vendimos a Brasil US$1.094 millones. (VENDIMOS US$1.094 M)\n2. Y le compramos US$1.252 millones. (COMPRAMOS US$1.252 M)\n3. O sea, un déficit de US$159 millones, y se cortó una racha de ocho meses de exportaciones en suba: menos autos, crudo y alcoholes. (-US$159 M)\n4. Pero ojo: en 11 meses el déficit es de US$2.115 millones, menos de la mitad que en 2025. (MENOS DE LA MITAD QUE 2025)\n\nMI LECTURA: Brasil está al lado y es un mercado enorme; si arrancás, mirá qué le compramos, porque ahí puede haber algo que se pueda hacer o vender desde acá.\n\nCIERRE: \"¿Qué le venderías a Brasil? Te leo.\"\n\nFUENTE (caption): Cámara Argentina de Comercio vía Aduana News, 09/12/2026."
+  },
+  "guion-2026-12-10-1": {
+   "kind": "guion",
+   "fecha": "2026-12-10",
+   "para": "Tomi",
+   "titulo": "Hay barcos que prefieren quedarse quietos antes que entrar a cargar.",
+   "noticia": "Al menos seis petroleros que iban a Fujairah y Sohar están detenidos en el golfo de Omán y el mar Arábigo (Bloomberg); entre el 3 y el 6 de diciembre el fondeadero de Fujairah perdió más de 40 buques, aunque quedan unos 120.",
+   "fuente": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/",
+   "guion": "GANCHO (2 s): \"Seis barcos frenados en el mar. Nadie quiere entrar a cargar.\"\n\n1. Al menos seis petroleros que iban a cargar en Fujairah y Sohar se quedaron parados en el golfo de Omán. (6 BARCOS FRENADOS)\n2. ¿Por qué? Por los ataques a buques de los últimos días cerca de Ormuz. (MIEDO A LOS ATAQUES)\n3. Entre el 3 y el 6 de diciembre, de la zona de espera de Fujairah se fueron más de 40 barcos. (-40 BARCOS)\n4. Igual todavía quedan unos 120. El comercio no se corta, pero se vuelve más lento y más caro de asegurar. (QUEDAN 120)\n\nMI LECTURA: lo que pasa con el petróleo termina en el costo del flete, así que cuando cotices, preguntá siempre si hay recargos y cuánto dura el precio.\n\nCIERRE: \"¿Sabías que un barco parado del otro lado del mundo te puede cambiar el flete? Guardalo.\"\n\nFUENTE (caption): Bloomberg vía gCaptain, 10/12/2026."
+  },
+  "guion-2026-12-10-2": {
+   "kind": "guion",
+   "fecha": "2026-12-10",
+   "para": "Graciela",
+   "titulo": "El oficial sube cuatro días seguidos y el blue baja. ¿Qué está pasando?",
+   "noticia": "Mayorista $1.628,09 (+$3,65), récord nominal y cuarta suba seguida; Banco Nación $1.655; blue -$5 a $1.670; CCL cerca de $1.752,50; el BCRA compró US$99 M en las primeras tres ruedas de diciembre.",
+   "fuente": "https://elargentinodiario.com.ar/zona-destacada/10/12/2026/el-dolar-mayorista-marco-otro-record-nominal-y-cerro-a-1-628-en-el-bcra/",
+   "guion": "GANCHO (2 s): \"El dólar oficial ya está casi igual que el blue.\"\n\n1. El mayorista cerró en $1.628,09: cuarta suba seguida y nuevo récord. ($1.628 RÉCORD)\n2. En el Banco Nación, $1.655 para la venta. (NACIÓN $1.655)\n3. Pero el blue bajó $5 y quedó en $1.670: apenas $15 arriba del Nación. (BLUE $1.670)\n4. El contado con liquidación, cerca de $1.752,50. (CCL $1.752)\n\nMI LECTURA: cuando el oficial y el blue se acercan, la cuenta de tu costo se vuelve más previsible; aprovechá para actualizar precios con el dólar de hoy y no con el de hace un mes.\n\nCIERRE: \"¿Cada cuánto actualizás tus precios? Contame.\"\n\nFUENTE (caption): El Argentino Diario, 10/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
