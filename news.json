@@ -1,6 +1,51 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "items": [
+    {
+      "fecha": "2026-12-11",
+      "categoria": "ARCA · Aduana",
+      "titulo": "ARCA adelanta al 23 de diciembre vencimientos de IVA y otros impuestos de fin de año",
+      "resumen": "Con la Resolución General 5934/2026, ARCA fija el 23 de diciembre de 2026 como vencimiento excepcional de obligaciones que vencían el 24 y el 29 de diciembre. Alcanza la DDJJ y el saldo de IVA de noviembre 2026 (régimen general y agropecuario) y el saldo diferido de septiembre de micro y pequeñas empresas para CUIT terminadas en 8 y 9, además de impuestos internos a cigarrillos y el segundo anticipo de combustibles para todas las CUIT.",
+      "porque": "Si tu CUIT termina en 8 o 9, el IVA de noviembre se paga antes: hay que tener la plata y los papeles listos para el 23 de diciembre.",
+      "claves": [
+        "fija el 23 de diciembre de 2026 como vencimiento excepcional",
+        "Si tu CUIT termina en 8 o 9, el IVA de noviembre se paga antes"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Microjuris Al Día Argentina",
+          "url": "https://aldiaargentina.microjuris.com/2026/12/11/legislacion-arca-adelanta-al-23-de-diciembre-vencimientos-impositivos-previstos-para-fines-de-2026/",
+          "oficial": false
+        }
+      ],
+      "sector": "ARCA / Aduana",
+      "urgencia": "Alta",
+      "impacto": "Las empresas con CUIT terminada en 8 o 9 pierden hasta 6 días para presentar y pagar IVA; conviene avisar al contador y prever la caja.",
+      "vence": "2026-12-23",
+      "agregado": "2026-12-11T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-11",
+      "categoria": "Mundo",
+      "titulo": "Carga aérea Asia-Europa: tarifas +30% en tres meses, pero se espera menos demanda en 2027",
+      "resumen": "Según datos de Flexport y Xeneta citados por The Loadstar, las tarifas aéreas subieron 30% entre septiembre y noviembre, mientras la capacidad China-Europa cayó 26% y el volumen 18%. Xeneta estima que la porción del comercio Asia-Europa que va por avión podría bajar de 1,3% a 1,1%, unos 15% menos de volumen aéreo, a medida que la carga vuelve al barco tras la crisis del mar Rojo.",
+      "porque": "Si traés mercadería urgente por avión desde Asia, el flete está caro hoy, pero la vuelta de la carga al barco puede aflojar las tarifas aéreas en 2027.",
+      "claves": [
+        "las tarifas aéreas subieron 30% entre septiembre y noviembre",
+        "la vuelta de la carga al barco puede aflojar las tarifas aéreas en 2027"
+      ],
+      "fuentes": [
+        {
+          "nombre": "The Loadstar",
+          "url": "https://theloadstar.com/demand-the-greatest-threat-to-airlines-serving-asia-europe-in-2027",
+          "oficial": false
+        }
+      ],
+      "sector": "Logística y Fletes",
+      "urgencia": "Informativa",
+      "impacto": "Para cotizar envíos aéreos desde Asia, tomá las tarifas actuales como un pico y compará con marítimo si el plazo lo permite.",
+      "agregado": "2026-12-11T11:58:00-03:00"
+    },
     {
       "fecha": "2026-12-10",
       "categoria": "Dólar",
@@ -792,147 +837,6 @@
       "urgencia": "Media",
       "impacto": "Si tenés cotizaciones de flete por renovar, pedí que te detallen el recargo por combustible. Puede volver a subir en las próximas semanas.",
       "agregado": "2026-12-02T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Dólar",
-      "titulo": "El BCRA arrancó diciembre sin comprar dólares; el mayorista cerró en $1.617, máximo del año",
-      "resumen": "El Banco Central no compró divisas el martes. El dólar mayorista cerró en $1.617, con una suba de siete pesos o 0,43%, un máximo de 2026. Las reservas se incrementaron en US$1.937 millones durante el día y pasaron de US$47.436 millones a US$49.373 millones. En noviembre el BCRA cerró con compras por US$517 millones y en el año acumula US$16.495 millones.",
-      "porque": "El mayorista es la referencia para pagar importaciones y liquidar exportaciones, y sigue marcando récords nominales.",
-      "claves": [
-        "El dólar mayorista cerró en $1.617",
-        "un máximo de 2026",
-        "pasaron de US$47.436 millones a US$49.373 millones"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Agencia Noticias Argentinas",
-          "url": "https://noticiasargentinas.com/economia/el-banco-central-inicio-diciembre-sin-compra-de-divisas_a6b0f24b4030b36cd43a7dbc9",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Media",
-      "impacto": "Si tenés que girar pagos al exterior, el tipo de cambio mayorista sigue subiendo de a poco. Calculá tus costos con $1.617 o más.",
-      "agregado": "2026-12-01T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Mundo",
-      "titulo": "EE.UU. propone un arancel extra de 15% a la Unión Europea y pone en jaque el acuerdo comercial; el acero ya paga hasta 50%",
-      "resumen": "Un año después del acuerdo de Turnberry, Estados Unidos quiere imponer un arancel extra de 15% a productos de la Unión Europea, con la posibilidad de subirlo a 20% si las negociaciones no avanzan, mientras el acero y el aluminio ya pagan hasta 50%. La UE mantiene suspendido su paquete de contramedidas de €93.000 millones. Según Eurofer, las exportaciones de acero europeo a EE.UU. cayeron 34% tras los aranceles más altos.",
-      "porque": "Si EE.UU. y la UE escalan la guerra comercial, parte del acero y de los productos europeos que no entren a EE.UU. puede buscar otros mercados, como el Mercosur, con precios más bajos.",
-      "claves": [
-        "un arancel extra de 15% a productos de la Unión Europea",
-        "con la posibilidad de subirlo a 20%",
-        "puede buscar otros mercados, como el Mercosur"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Euronews",
-          "url": "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Si importás acero o maquinaria europea, puede aparecer oferta más barata si se cierra el mercado de EE.UU. Seguí la negociación antes de cerrar compras grandes.",
-      "agregado": "2026-12-01T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Exportación",
-      "titulo": "Impulsadas por el litio, las exportaciones químicas y petroquímicas suben 52% y superan los US$4.700 millones",
-      "resumen": "Según la Cámara de la Industria Química y Petroquímica, las exportaciones del sector crecieron un 52% interanual entre enero y septiembre de 2026, hasta US$4.725 millones. Los derivados del litio pasaron de US$833 millones a US$1.988 millones, un salto del 139%. El déficit comercial del sector bajó de US$4.310 millones a US$2.890 millones, y la Cámara proyecta exportaciones por US$6.299 millones en todo 2026.",
-      "porque": "El litio se está volviendo uno de los motores de exportación del país y reduce la necesidad de dólares del sector químico.",
-      "claves": [
-        "crecieron un 52% interanual entre enero y septiembre de 2026, hasta US$4.725 millones",
-        "un salto del 139%",
-        "El déficit comercial del sector bajó de US$4.310 millones a US$2.890 millones"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Ámbito",
-          "url": "https://www.ambito.com/energia/impulsadas-el-litio-las-exportaciones-la-industria-quimica-y-petroquimica-superaron-los-us4700-millones-n6351187",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Informativa",
-      "impacto": "Si importás insumos químicos, el sector sigue siendo deficitario pero cada vez menos. Para quien estudia comex, el litio es el caso del año.",
-      "agregado": "2026-12-01T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Comercio exterior",
-      "titulo": "CIRA: la importación pasó del ciclo de los inventarios al del surtido, con más variedad y la logística todavía muy cara",
-      "resumen": "Fernando Furci, gerente general de la Cámara de Importadores de la República Argentina, dijo que la importación ya no responde al ciclo de los inventarios sino a una hipótesis del surtido: donde antes en una góndola había tres o cuatro variedades importadas, hoy hay 15 o 20, con cantidades similares. Señaló que la logística internacional sigue muy cara e ineficiente y que con cuatro o cinco cambios básicos en un documento una lata de atún podría bajar entre un 6 y un 7%. La agenda pendiente incluye impuestos, infraestructura y desburocratización.",
-      "porque": "Indica que la oportunidad para importar está en sumar variedad y no en volumen, y que el papeleo todavía encarece el producto final.",
-      "claves": [
-        "donde antes en una góndola había tres o cuatro variedades importadas, hoy hay 15 o 20",
-        "la logística internacional sigue muy cara e ineficiente",
-        "podría bajar entre un 6 y un 7%"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Infobae Movant",
-          "url": "https://www.infobae.com/movant/2026/12/01/del-ciclo-de-los-inventarios-al-del-surtido-la-importacion-argentina-entra-en-su-agenda-pendiente/",
-          "oficial": false
-        }
-      ],
-      "sector": "ARCA / Aduana",
-      "urgencia": "Informativa",
-      "impacto": "Si estás por importar, pensá en nichos y variedades que todavía no están en góndola. Revisá también los costos de documentación, que pesan en el precio final.",
-      "agregado": "2026-12-01T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Exportación",
-      "titulo": "Trigo: las ventas al exterior registradas en noviembre llegan a 3,8 millones de toneladas, casi cuatro veces más que hace un año",
-      "resumen": "Según Austral Agroperspectivas, las declaraciones juradas de venta al exterior de trigo registraron en noviembre 3,8 millones de toneladas, casi cuatro veces más que en el mismo mes del año anterior. La cosecha avanzó sobre el 24,9% de las 6,47 millones de hectáreas sembradas, con un rendimiento promedio de 29,1 quintales por hectárea, 6,8 quintales menos que la campaña previa. Ya se comprometió el 28% de la producción esperada, frente al 22% del ciclo anterior.",
-      "porque": "Más ventas anticipadas de trigo significan más dólares de exportación en el verano y más demanda de camiones y puertos.",
-      "claves": [
-        "registraron en noviembre 3,8 millones de toneladas, casi cuatro veces más",
-        "Ya se comprometió el 28% de la producción esperada"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Prensa Mercosur (El Ágora)",
-          "url": "https://prensamercosur.org/2026/12/01/trigo-las-exportaciones-anticipan-un-mercado-con-mas-demanda/",
-          "oficial": false
-        }
-      ],
-      "sector": "Logística y Fletes",
-      "urgencia": "Informativa",
-      "impacto": "Si usás camiones o puertos del interior en diciembre y enero, esperá más competencia por capacidad con la cosecha fina.",
-      "agregado": "2026-12-01T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Mundo",
-      "titulo": "El petróleo arranca diciembre en alza: el Brent sube a US$92,21 por nuevos ataques a buques en Ormuz",
-      "resumen": "El petróleo subía más de US$1 por barril el martes porque los ataques a buques en el estrecho de Ormuz compensaron señales de mejor oferta, con dos petroleros que explotaron al chocar con minas en la ruta sur. El Brent subía US$1,77, un 2%, a US$92,21 por barril a las 07:30 GMT, y el WTI ganaba US$1,73, un 2,1%, a US$84,13. Ambos cerraron noviembre con pérdidas mensuales.",
-      "porque": "El petróleo marca el costo del combustible de buques y camiones: un rebote en Ormuz puede frenar la baja de fletes que dejó noviembre.",
-      "claves": [
-        "subía US$1,77, un 2%, a US$92,21 por barril",
-        "puede frenar la baja de fletes que dejó noviembre"
-      ],
-      "fuentes": [
-        {
-          "nombre": "The Star (Reuters)",
-          "url": "https://www.thestar.com.my/business/business-news/2026/12/01/oil-gains-more-than-us1-as-mideast-disruptions-counter-supply-glut-concern",
-          "oficial": false
-        },
-        {
-          "nombre": "RTÉ (Reuters)",
-          "url": "https://www.rte.ie/news/business/2026/1201/1601248-oil-prices/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Si cotizás fletes para enero, el recargo por combustible puede no bajar tanto como sugería noviembre. Conviene pedir cotización con validez corta.",
-      "agregado": "2026-12-01T07:58:00-03:00"
     }
   ]
 }
