@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T12:14:10+00:00",
+ "actualizado": "2026-12-12T11:35:11+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -2187,6 +2187,223 @@
      "para": "Tomi",
      "pilar": "Mi día a día",
      "titulo": "Me preguntaron \"[comentario real]\" y te respondo en treinta segundos."
+    }
+   ]
+  },
+  "sem-2026-12-14": {
+   "kind": "semana",
+   "desde": "2026-12-14",
+   "hasta": "2026-12-20",
+   "foco": "Todo por escrito antes de pagar: medidas, material, empaque y papeles, más una semana cargada de datos (inflación, PBI y comercio exterior)",
+   "videos": [
+    {
+     "dia": "Lun 14/12",
+     "fecha": "2026-12-14",
+     "titulo": "Extra noticia: semana de datos, qué mirar si importás",
+     "para": "Graciela",
+     "pilar": "Noticias y tendencias del rubro",
+     "guion": "GANCHO (2 s): \"Esta semana salen tres números que te pueden cambiar las cuentas.\"\n\n1. El martes 15, a las 16, el INDEC publica la inflación de noviembre. El mercado espera 1,8%, contra 2,2% de octubre. (MARTES: INFLACIÓN)\n2. El miércoles 16 sale el PBI del tercer trimestre. (MIÉRCOLES: PBI)\n3. El viernes 18, el comercio exterior de noviembre: cuánto se exportó e importó. (VIERNES: COMEX)\n4. Y el Gobierno espera que el FMI apruebe una revisión que habilitaría unos US$900 millones. (FMI: US$900 M)\n\nCIERRE: \"¿Cuál de los tres mirás vos? Guardalo.\"\n\nCAPTION: Semana de datos: inflación, PBI y comercio exterior. Fuente: Canal 26, 12/12/2026. #comex #importar"
+    },
+    {
+     "dia": "Lun 14/12",
+     "fecha": "2026-12-14",
+     "titulo": "Busqué herramientas de mano afuera y en Mercado Libre. Te muestro cuánto queda de verdad.",
+     "para": "Tomi",
+     "pilar": "¿Cuánto deja?",
+     "guion": "GANCHO (2 s): \"Busqué herramientas de mano afuera y en Mercado Libre. Te muestro cuánto queda.\"\n\n1. Afuera sale [precio en Alibaba]. (PRECIO AFUERA)\n2. Acá se vende a [precio en Mercado Libre]. (PRECIO ACÁ)\n3. Le sumo flete, impuestos y comisión en la calculadora y queda [resultado]. Duran y no pasan de moda, pero la gente compara mucho la calidad. (LO QUE QUEDA)\n\nCIERRE: \"Seguime: la semana que viene analizo otro. ¿Cuál querés?\"\n\nCAPTION: Herramientas de mano: ¿cuánto deja de verdad? #importar #emprender"
+    },
+    {
+     "dia": "Lun 14/12",
+     "fecha": "2026-12-14",
+     "titulo": "Pediste \"mediano\" y llegó chiquito. Y tenía razón el proveedor: nunca dijiste cuánto.",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "guion": "GANCHO (2 s): \"Pediste mediano y llegó chiquito. Y el proveedor tenía razón.\"\n\n1. Nunca dijiste cuánto es \"mediano\". (¿MEDIANO PARA QUIÉN?)\n2. Medidas en centímetros, peso, material y color: todo por escrito. (TODO EN CM Y POR ESCRITO)\n3. Lo que no está escrito, no lo podés reclamar. (SIN PAPEL NO HAY RECLAMO)\n\nCIERRE: \"¿Qué les llegó distinto a lo que esperaban?\"\n\nCAPTION: Lo que no está escrito, no se reclama. #importar #comex"
+    },
+    {
+     "dia": "Mar 15/12",
+     "fecha": "2026-12-15",
+     "titulo": "Traer almohadas puede salir más caro que traer celulares. Y no es por el precio.",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "guion": "GANCHO (2 s): \"Traer almohadas puede salir más caro que traer celulares.\"\n\n1. El flete se cobra por el espacio que ocupa la caja, no solo por el peso. (ESPACIO, NO SOLO PESO)\n2. Un producto grande y liviano paga mucho flete. (GRANDE + LIVIANO = CARO)\n3. Antes de elegir producto, pedí las medidas de la caja. (MEDÍ LA CAJA)\n\nCIERRE: \"¿Qué producto es puro aire y no conviene traer?\"\n\nCAPTION: El flete también cobra el aire. #importar #flete"
+    },
+    {
+     "dia": "Mié 16/12",
+     "fecha": "2026-12-16",
+     "titulo": "¿Qué conviene más: importar o fabricar en Argentina?",
+     "para": "Tomi",
+     "pilar": "Opinión",
+     "guion": "GANCHO (2 s): \"¿Importar o fabricar acá?\"\n\n1. Importar te da precio y variedad. (IMPORTAR: PRECIO Y VARIEDAD)\n2. Fabricar acá te da control y tiempos más cortos. (FABRICAR: CONTROL Y TIEMPO)\n3. Depende del producto y de cuánto vendés. Yo todavía no tengo la respuesta. (DEPENDE)\n\nCIERRE: \"¿Qué opinan los que fabrican?\"\n\nCAPTION: ¿Importar o fabricar en Argentina? #emprender #comex"
+    },
+    {
+     "dia": "Mié 16/12",
+     "fecha": "2026-12-16",
+     "titulo": "Antes de pagar, pedile estas cuatro cosas al proveedor.",
+     "para": "Tomi",
+     "pilar": "Práctico: qué pedir y qué mirar",
+     "guion": "GANCHO (2 s): \"Antes de pagar, pedile estas cuatro cosas al proveedor.\"\n\n1. Proforma completa: precio, cantidad y condiciones. (1. PROFORMA)\n2. Fotos y video del producto real. (2. FOTOS Y VIDEO)\n3. Medidas, peso y unidades por caja. (3. MEDIDAS)\n4. Fecha de entrega por escrito. Sin esto, no pagues. (4. FECHA)\n\nCIERRE: \"¿Qué más le pedirían?\"\n\nCAPTION: Las 4 cosas antes de pagar. Guardalo. #importar"
+    },
+    {
+     "dia": "Jue 17/12",
+     "fecha": "2026-12-17",
+     "titulo": "Extra noticia: ARCA adelanta al 23 de diciembre vencimientos de IVA",
+     "para": "Graciela",
+     "pilar": "Noticias y tendencias del rubro",
+     "guion": "GANCHO (2 s): \"Si pagás IVA, este año tenés menos días para hacerlo.\"\n\n1. ARCA, con la Resolución General 5934/2026, pasó al 23 de diciembre vencimientos que caían el 24 y el 29. (VENCE EL 23/12)\n2. Incluye la declaración y el saldo de IVA de noviembre. (IVA DE NOVIEMBRE)\n3. Y el saldo diferido de septiembre de micro y pequeñas empresas con CUIT terminada en 8 y 9. (CUIT 8 Y 9)\n\nCIERRE: \"¿Ya lo agendaste? Mandáselo a tu contador.\"\n\nCAPTION: ARCA adelanta vencimientos de fin de año. Fuente: Microjuris, 11/12/2026. #impuestos #comex"
+    },
+    {
+     "dia": "Jue 17/12",
+     "fecha": "2026-12-17",
+     "titulo": "Te cambiaron el material por uno más barato y el precio siguió igual.",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "guion": "GANCHO (2 s): \"Te cambiaron el material por uno más barato y pagaste lo mismo.\"\n\n1. Si no escribiste el material exacto, el proveedor puede usar otro. (¿QUÉ MATERIAL?)\n2. Y no tenés cómo reclamar. (SIN RECLAMO)\n3. Material, grosor y terminación: por escrito y en la orden. (TODO EN LA ORDEN)\n\nCIERRE: \"¿Les pasó con algún producto?\"\n\nCAPTION: El material también se pone por escrito. #importar"
+    },
+    {
+     "dia": "Jue 17/12",
+     "fecha": "2026-12-17",
+     "titulo": "Pediste los ventiladores en diciembre y llegaron en marzo.",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "guion": "GANCHO (2 s): \"Pediste ventiladores en diciembre y llegaron en marzo.\"\n\n1. Fabricar y traer algo tarda meses. (TARDA MESES)\n2. Lo de temporada se compra con mucha anticipación. (COMPRÁ ANTES)\n3. Si llegás tarde, guardás el stock un año. (STOCK PARADO)\n\nCIERRE: \"¿Con cuánta anticipación compra su rubro?\"\n\nCAPTION: Lo de temporada se compra antes. #importar"
+    },
+    {
+     "dia": "Vie 18/12",
+     "fecha": "2026-12-18",
+     "titulo": "Estos son los papeles que tenés que tener antes de que llegue tu mercadería.",
+     "para": "Tomi",
+     "pilar": "Práctico: qué pedir y qué mirar",
+     "guion": "GANCHO (2 s): \"Estos papeles los necesitás antes de que llegue tu carga.\"\n\n1. La factura del proveedor. (FACTURA)\n2. La lista de qué hay en cada caja. (LISTA DE EMPAQUE)\n3. El documento del transporte. (DOC DE TRANSPORTE)\n4. Si viene de un país con acuerdo, el certificado de origen, que te puede bajar impuestos. Si falta uno, pagás días de depósito. (CERTIFICADO DE ORIGEN)\n\nCIERRE: \"¿Les faltó alguna vez un papel?\"\n\nCAPTION: Los papeles antes del barco. Guardalo. #comex"
+    },
+    {
+     "dia": "Vie 18/12",
+     "fecha": "2026-12-18",
+     "titulo": "La pregunta que te tenés que hacer antes de importar no es \"qué traigo\".",
+     "para": "Tomi",
+     "pilar": "Opinión",
+     "guion": "GANCHO (2 s): \"La pregunta antes de importar no es qué traigo.\"\n\n1. Es a quién se lo vendo. (¿A QUIÉN LE VENDO?)\n2. Y por qué te compraría a vos. (¿POR QUÉ A VOS?)\n3. Sin eso claro, cualquier producto es un riesgo. (SIN CLIENTE = RIESGO)\n\nCIERRE: \"¿Ustedes primero tienen el cliente o el producto?\"\n\nCAPTION: Primero el cliente, después el producto. #emprender"
+    },
+    {
+     "dia": "Sáb 19/12",
+     "fecha": "2026-12-19",
+     "titulo": "Busqué bandas elásticas de gym afuera y en Mercado Libre. Te muestro cuánto queda de verdad.",
+     "para": "Tomi",
+     "pilar": "¿Cuánto deja?",
+     "guion": "GANCHO (2 s): \"Busqué bandas de gym afuera y en Mercado Libre.\"\n\n1. Afuera sale [precio en Alibaba]. (PRECIO AFUERA)\n2. Acá se vende a [precio en Mercado Libre]. (PRECIO ACÁ)\n3. Con flete, impuestos y comisión queda [resultado]. Son livianas y fáciles de enviar. (LO QUE QUEDA)\n\nCIERRE: \"¿Lo traerías o no?\"\n\nCAPTION: Bandas de gym: ¿cuánto deja? #importar"
+    },
+    {
+     "dia": "Sáb 19/12",
+     "fecha": "2026-12-19",
+     "titulo": "Pediste caja con tu marca y llegó en una bolsita.",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "guion": "GANCHO (2 s): \"Pediste caja con tu marca y llegó en una bolsita.\"\n\n1. El empaque también se acuerda por escrito. (EMPAQUE POR ESCRITO)\n2. Con foto o diseño aprobado. (DISEÑO APROBADO)\n3. Si no, cada uno entiende lo que quiere, y el empaque cambia cómo vendés. (EL EMPAQUE VENDE)\n\nCIERRE: \"¿Caja con marca o genérica? ¿Qué harían?\"\n\nCAPTION: El empaque también se acuerda. #importar"
+    },
+    {
+     "dia": "Dom 20/12",
+     "fecha": "2026-12-20",
+     "titulo": "Viste un producto viral, lo trajiste y cuando llegó ya lo vendía todo el mundo.",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "guion": "GANCHO (2 s): \"Trajiste el producto viral y llegó cuando ya lo vendían todos.\"\n\n1. Cuando algo se hace viral, muchos lo piden a la vez. (TODOS PIDEN)\n2. Para cuando llega tu carga, el precio se cayó. (PRECIO EN EL PISO)\n3. Lo viral te enseña tendencias, no qué comprar. (TENDENCIA ≠ COMPRA)\n\nCIERRE: \"¿Qué producto viral se llenó de vendedores?\"\n\nCAPTION: Lo viral llega tarde. #importar"
+    },
+    {
+     "dia": "Dom 20/12",
+     "fecha": "2026-12-20",
+     "titulo": "Lo que más me sorprendió de trabajar en importaciones a los 18.",
+     "para": "Tomi",
+     "pilar": "Mi día a día",
+     "guion": "GANCHO (2 s): \"Lo que más me sorprendió de trabajar en importaciones a los 18.\"\n\n1. [Lo tuyo: algo que no esperabas]. (LO QUE NO ESPERABA)\n2. Antes pensaba [x]. (ANTES)\n3. Ahora sé que [y]. (AHORA)\n\nCIERRE: \"¿Qué te sorprendió a vos de tu primer trabajo?\"\n\nCAPTION: Lo que aprendí a los 18. #emprender"
+    }
+   ],
+   "carruseles": [
+    {
+     "titulo": "Lo que tenés que pedir por escrito antes de pagar",
+     "pilar": "Comercio exterior simple",
+     "destacada": "Empezá acá",
+     "slides": [
+      "Portada: vos con una orden de compra impresa + \"Si no está *escrito*, no existe\"",
+      "El proveedor no adivina. *Lo que no escribís*, no lo podés reclamar.",
+      "1. Medidas: en *centímetros*, no \"mediano\".",
+      "2. Material: tipo, *grosor y terminación*.",
+      "3. Empaque: caja, bolsa o *diseño aprobado* con foto.",
+      "4. Entrega: *fecha por escrito* en la proforma.",
+      "5. Pruebas: *fotos y video* del producto real antes de pagar.",
+      "Más guías para arrancar en mi web. *Link en mi bio* para entrar y registrarte."
+     ],
+     "caption": "Medidas, material, empaque y fecha: todo por escrito antes de pagar. Guardalo para tu próximo pedido. Link en mi bio."
+    },
+    {
+     "titulo": "Por qué lo grande y liviano paga más flete",
+     "pilar": "Comercio exterior simple",
+     "destacada": "¿Cuánto cuesta?",
+     "slides": [
+      "Portada: vos abrazando una almohada al lado de una caja chica + \"El flete *cobra el aire*\"",
+      "El flete no se cobra *solo por peso*.",
+      "También cuenta el *espacio que ocupa* la caja.",
+      "Por eso una almohada puede pagar *más flete* que algo chico y pesado.",
+      "Antes de elegir producto, pedí *medidas y peso de la caja*.",
+      "Y pedile al forwarder que te diga *cómo lo va a cobrar*.",
+      "Calculá todo antes de pagar. *Link en mi bio* para entrar y registrarte."
+     ],
+     "caption": "¿Por qué traer almohadas puede salir más caro que traer algo chico? Te lo explico en 7 slides. Link en mi bio."
+    },
+    {
+     "titulo": "Semana de datos: qué sale y por qué te importa",
+     "pilar": "Noticias y tendencias del rubro",
+     "destacada": "Noticias",
+     "slides": [
+      "Portada: vos con un calendario en el celu + \"*Tres números* que te tocan el bolsillo\"",
+      "Martes 15, 16 h: el INDEC publica la *inflación de noviembre*.",
+      "El mercado espera *1,8%*, contra *2,2%* de octubre.",
+      "Miércoles 16: sale el *PBI* del tercer trimestre.",
+      "Viernes 18: el *comercio exterior* de noviembre.",
+      "Además, ARCA adelantó al *23 de diciembre* vencimientos de IVA de fin de año.",
+      "Si importás, estos datos te ayudan a *actualizar precios* con información real.",
+      "Las noticias del día en mi web. *Link en mi bio* para entrar y registrarte."
+     ],
+     "caption": "Semana cargada: inflación, PBI y comercio exterior. Y ojo con el vencimiento de IVA del 23/12. Fuentes: Canal 26 y Microjuris. Link en mi bio."
+    }
+   ],
+   "stories": [
+    {
+     "titulo": "Lunes: encuesta inflación",
+     "detalle": "\"¿Cuánto creés que dio la inflación de noviembre?\" Menos de 2% / Más de 2%. El martes a la noche mostrás el dato real."
+    },
+    {
+     "titulo": "Martes: caja de \"me llegó distinto\"",
+     "detalle": "\"¿Qué te llegó distinto a lo que pediste?\" Las respuestas sirven para el carrusel de lo que hay que pedir por escrito."
+    },
+    {
+     "titulo": "Miércoles: detrás de escena",
+     "detalle": "Mostrá la tanda de grabación del miércoles: cuántos videos y en cuánto tiempo, sin mostrar el depósito entero."
+    },
+    {
+     "titulo": "Jueves: recordatorio IVA",
+     "detalle": "Una historia simple: \"Este año el IVA de noviembre vence el 23/12\" y sticker de cuenta regresiva."
+    },
+    {
+     "titulo": "Viernes: quiz flete",
+     "detalle": "\"¿Qué paga más flete: una caja de almohadas o una caja de herramientas del mismo peso?\" Después explicás por qué."
+    },
+    {
+     "titulo": "Sábado: elegí el próximo producto",
+     "detalle": "\"¿Qué producto querés que analice la semana que viene?\" Caja de preguntas para el ¿Cuánto deja? del 21/12 en adelante."
+    },
+    {
+     "titulo": "Domingo: lo que aprendí",
+     "detalle": "Antes del video de las 19:00, una historia con tu cara: \"Hoy cuento lo que más me sorprendió de trabajar a los 18\"."
+    }
+   ],
+   "perfil": [
+    {
+     "titulo": "Fijá el carrusel de \"todo por escrito\"",
+     "detalle": "Si guarda muchos guardados, fijalo arriba en la grilla: es contenido útil para el que llega nuevo y explica de qué va tu cuenta sin que lo digas."
+    },
+    {
+     "titulo": "Empezá acá, primera destacada",
+     "detalle": "Revisá que la destacada Empezá acá sea la primera de la fila y tenga 3 a 5 historias: quién sos, qué vas a contar y el carrusel de esta semana."
     }
    ]
   }
