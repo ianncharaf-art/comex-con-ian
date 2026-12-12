@@ -4,6 +4,28 @@
     {
       "fecha": "2026-12-12",
       "categoria": "Mundo",
+      "titulo": "Fletes desde Asia: suben hacia Europa, bajan hacia EE.UU. y la puntualidad se derrumba",
+      "resumen": "Según Xeneta, al 10 de diciembre el contenedor de 40 pies desde Lejano Oriente costaba US$4.043 al Norte de Europa (+3,5% semanal) y US$6.246 al Mediterráneo (+1,1%), mientras bajaba a US$6.995 a la Costa Oeste de EE.UU. (-0,6%). Solo el 6,4% de los servicios a Norte de Europa llegó a tiempo en diciembre. Xeneta prevé que hacia mitad de mes el Mediterráneo se acerque a US$7.000 por FEU, un máximo de 2026.",
+      "porque": "Las rutas Asia-Europa y Asia-Sudamérica compiten por los mismos barcos: cuando sube Europa y cae la puntualidad, conviene sumar días de margen a las importaciones desde China.",
+      "claves": [
+        "Solo el 6,4% de los servicios a Norte de Europa llegó a tiempo en diciembre",
+        "conviene sumar días de margen a las importaciones desde China"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Global Trade Magazine (Xeneta)",
+          "url": "https://www.globaltrademag.com/container-rates-diverge-as-service-quality-weakens/",
+          "oficial": false
+        }
+      ],
+      "sector": "Logística y Fletes",
+      "urgencia": "Informativa",
+      "impacto": "Para cargas desde Asia con llegada en enero, planificá con atrasos posibles y pedí cotizaciones con validez corta.",
+      "agregado": "2026-12-12T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-12",
+      "categoria": "Mundo",
       "titulo": "Irán restringirá el paso por Ormuz a buques que toquen puertos israelíes desde el 1 de enero",
       "resumen": "Irán anunció que los buques que visiten puertos israelíes desde el 1 de enero tendrán restricciones de paso por el estrecho de Ormuz por hasta dos años. Además, según la Guardia Revolucionaria, un supertanquero con 2 millones de barriles de crudo se incendió el sábado tras chocar con una mina al sur del estrecho y quedó abandonado. El viernes el Brent había caído 5% a US$85,57.",
       "porque": "Más restricciones y minas en Ormuz pueden volver a subir los seguros y los fletes, justo cuando el petróleo venía bajando.",
