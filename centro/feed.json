@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T12:14:31+00:00",
+ "actualizado": "2026-12-13T12:14:18+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -675,6 +675,24 @@
    "noticia": "La producción de petróleo promedió 981.000 barriles diarios en octubre de 2026, récord histórico; la secretaria de Energía, María Tettamanti, dijo que se pasó de 560.000 a fines de 2023 a 980.000 y que en 2027 se importará la mitad de los barcos de gas que en 2026.",
    "fuente": "https://elargentinodiario.com.ar/zona-destacada/11/12/2026/petroleo-en-record-energia-dice-que-se-llegara-al-millon-de-barriles/",
    "guion": "GANCHO (2 s): \"Argentina casi duplicó su petróleo en tres años.\"\n\n1. En octubre se produjeron 981.000 barriles por día: récord histórico. (981.000 BARRILES/DÍA)\n2. A fines de 2023 eran 560.000. (ANTES: 560.000)\n3. Y Energía dice que en 2027 se va a importar la mitad de los barcos de gas que este año. (MITAD DE BARCOS DE GAS)\n4. Por lo tanto: menos dólares que se van en energía y más que pueden entrar por exportarla. (MENOS IMPO, MÁS EXPO)\n\nMI LECTURA: cuando un país pasa de comprar energía a venderla, cambia todo el comercio exterior, y alrededor de eso se arman muchos negocios nuevos.\n\nCIERRE: \"¿Sabías que Argentina producía tanto petróleo? Guardalo.\"\n\nFUENTE (caption): El Argentino Diario, 11/12/2026."
+  },
+  "guion-2026-12-12-1": {
+   "kind": "guion",
+   "fecha": "2026-12-12",
+   "para": "Graciela",
+   "titulo": "Solo 6,4% de los barcos de Asia a Europa llegaron a tiempo en diciembre.",
+   "noticia": "Xeneta, al 10/12: contenedor de 40 pies desde Lejano Oriente US$4.043 al Norte de Europa (+3,5% semanal), US$6.246 al Mediterráneo (+1,1%) y US$6.995 a la Costa Oeste de EE.UU. (-0,6%); solo 6,4% de los servicios a Norte de Europa llegó a tiempo en diciembre; prevé que el Mediterráneo se acerque a US$7.000 por FEU.",
+   "fuente": "https://www.globaltrademag.com/container-rates-diverge-as-service-quality-weakens/",
+   "guion": "GANCHO (2 s): \"De cada 100 barcos, solo 6 llegaron a horario.\"\n\n1. En diciembre, solo el 6,4% de los servicios de Asia al Norte de Europa llegó a tiempo. (6,4% PUNTUAL)\n2. Y el flete sube: el contenedor de 40 pies a Norte de Europa, US$4.043, 3,5% más en una semana. (US$4.043, +3,5%)\n3. Al Mediterráneo, US$6.246, y esperan que se acerque a US$7.000. (MEDITERRÁNEO: US$6.246)\n4. Hacia la costa oeste de Estados Unidos, en cambio, bajó un poco: US$6.995. (EE.UU.: -0,6%)\n\nMI LECTURA: si importás, la fecha de llegada que te dan es una estimación; dejá margen en tus ventas y no prometas fechas justas.\n\nCIERRE: \"¿Cuánto margen le dejás a la fecha de llegada? Contame.\"\n\nFUENTE (caption): Xeneta vía Global Trade Magazine, 12/12/2026."
+  },
+  "guion-2026-12-12-2": {
+   "kind": "guion",
+   "fecha": "2026-12-12",
+   "para": "Tomi",
+   "titulo": "Argentina nunca exportó tanto como en los últimos 12 meses.",
+   "noticia": "PromArgentina: las exportaciones de bienes marcaron máximos históricos en los últimos doce meses, con más de 19% de crecimiento en valor y 15% en volumen, y récords en todos los sectores.",
+   "fuente": "https://espanol.cgtn.com/2026/12/12/ARTI1797047136455769",
+   "guion": "GANCHO (2 s): \"Argentina rompió su récord de exportaciones. Y no fue un solo sector.\"\n\n1. En los últimos 12 meses, las exportaciones de bienes llegaron a su máximo histórico. (RÉCORD HISTÓRICO)\n2. Crecieron más de 19% en plata. (+19% EN VALOR)\n3. Y 15% en cantidad: no es solo que suban los precios, se vende más. (+15% EN VOLUMEN)\n4. Según la agencia oficial, hubo récords en todos los sectores. (TODOS LOS SECTORES)\n\nMI LECTURA: todos hablamos de importar, pero exportar también es un camino, y cuando el país vende más afuera aparecen oportunidades para el que aprende cómo se hace.\n\nCIERRE: \"¿Exportarías algo argentino? ¿Qué? Te leo.\"\n\nFUENTE (caption): PromArgentina vía CGTN, 12/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
