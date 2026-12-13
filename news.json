@@ -3,6 +3,52 @@
   "items": [
     {
       "fecha": "2026-12-13",
+      "categoria": "Comercio exterior",
+      "titulo": "Economía levanta el antidumping a licuadoras chinas y el calzado sería el próximo",
+      "resumen": "El Ministerio de Economía resolvió no mantener vigentes las medidas antidumping sobre licuadoras, batidoras y procesadoras de China mientras dura el examen, aunque la CNCE advirtió que hay indicios de que el daño podría repetirse. La protección antidumping al calzado chino vence el lunes 14 de diciembre y fuentes empresariales anticipan que no se renovará, algo que todavía debe formalizarse en el Boletín Oficial.",
+      "porque": "Para quien importa pequeños electrodomésticos o calzado de China, desaparece un sobrecosto; para quien fabrica en el país, aumenta la competencia.",
+      "claves": [
+        "no mantener vigentes las medidas antidumping sobre licuadoras, batidoras y procesadoras de China",
+        "La protección antidumping al calzado chino vence el lunes 14 de diciembre",
+        "desaparece un sobrecosto"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Examedia (El Once Digital)",
+          "url": "https://www.examedia.com.ar/portada/post/88415763",
+          "oficial": false
+        }
+      ],
+      "sector": "ARCA / Aduana",
+      "urgencia": "Media",
+      "impacto": "Si importás estos rubros, recalculá el costo sin el derecho antidumping y seguí el Boletín Oficial del 14/12 para confirmar lo del calzado.",
+      "vence": "2026-12-14",
+      "agregado": "2026-12-13T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-13",
+      "categoria": "Comercio exterior",
+      "titulo": "Economistas esperan que la economía crezca entre 1% y 2% en 2027",
+      "resumen": "La mayoría de los economistas consultados proyecta un crecimiento de entre 1% y 2% para 2027, con un promedio de 1,7% entre consultoras, frente al 0,6% que el REM espera para 2026. Proponen reactivar el crédito, recuperar inversión y consumo y tomar medidas para pymes; el riesgo país ronda los 900 puntos.",
+      "porque": "Un 2027 de crecimiento bajo y año electoral significa demanda interna moderada: conviene planificar importaciones con stock prudente.",
+      "claves": [
+        "un crecimiento de entre 1% y 2% para 2027",
+        "conviene planificar importaciones con stock prudente"
+      ],
+      "fuentes": [
+        {
+          "nombre": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/que-previsiones-de-crecimiento-manejan-los-economistas-para-2027-y-que-se-podria-hacer-para-empujar-nid13122026/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Informativa",
+      "impacto": "Sirve para proyectar ventas y compras al exterior del año que viene con expectativas realistas.",
+      "agregado": "2026-12-13T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-13",
       "categoria": "Mundo",
       "titulo": "Irán dice que tres petroleros chocaron con minas en Ormuz; el tráfico sigue 80% abajo",
       "resumen": "La Guardia Revolucionaria de Irán informó el domingo que tres petroleros chocaron con minas navales y se incendiaron en y cerca del estrecho de Ormuz desde la noche del sábado; la información no fue verificada de forma independiente. Según el último informe semanal de UKMTO, entre el 3 y el 9 de diciembre hubo 161 tránsitos verificados y el tráfico comercial sigue unos 80% por debajo del nivel previo a la guerra.",
