@@ -1,6 +1,28 @@
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "items": [
+    {
+      "fecha": "2026-12-13",
+      "categoria": "Mundo",
+      "titulo": "Irán dice que tres petroleros chocaron con minas en Ormuz; el tráfico sigue 80% abajo",
+      "resumen": "La Guardia Revolucionaria de Irán informó el domingo que tres petroleros chocaron con minas navales y se incendiaron en y cerca del estrecho de Ormuz desde la noche del sábado; la información no fue verificada de forma independiente. Según el último informe semanal de UKMTO, entre el 3 y el 9 de diciembre hubo 161 tránsitos verificados y el tráfico comercial sigue unos 80% por debajo del nivel previo a la guerra.",
+      "porque": "Con Ormuz minado y a una fracción de su tráfico, el petróleo y los seguros marítimos pueden volver a subir en cualquier momento, y eso se traslada a los fletes.",
+      "claves": [
+        "tres petroleros chocaron con minas navales",
+        "el tráfico comercial sigue unos 80% por debajo del nivel previo a la guerra"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/region/iran-says-3-oil-tankers-hit-naval-mines-catch-fire-near-strait-of-hormuz-3234435",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "La baja del petróleo de fin de semana es frágil; si vas a cotizar fletes o insumos derivados del petróleo, considerá que el precio puede rebotar.",
+      "agregado": "2026-12-13T07:58:00-03:00"
+    },
     {
       "fecha": "2026-12-12",
       "categoria": "Mundo",
@@ -765,125 +787,6 @@
       "urgencia": "Informativa",
       "impacto": "El petróleo se mueve en una banda de US$92 a US$95. Si cotizás fletes, el recargo por combustible no debería cambiar mucho esta semana.",
       "agregado": "2026-12-04T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-03",
-      "categoria": "Dólar",
-      "titulo": "El mayorista marca nuevo máximo de $1.618 y el BCRA suma US$99 millones en diciembre",
-      "resumen": "El dólar mayorista cerró en $1.618, tres pesos arriba y en un nuevo máximo nominal, y el del Banco Nación subió a $1.645. El BCRA adquirió US$61 millones y acumuló compras por US$99 millones en las primeras tres ruedas de diciembre. Las reservas aumentaron US$363 millones hasta US$49.166 millones, en parte por la suba del oro. En el año el mayorista acumula 11,1%, frente a una inflación de 26,3% hasta octubre.",
-      "porque": "El mayorista es la referencia para pagar importaciones y liquidar exportaciones, y sigue subiendo de a poco.",
-      "claves": [
-        "El dólar mayorista cerró en $1.618",
-        "acumuló compras por US$99 millones en las primeras tres ruedas de diciembre",
-        "En el año el mayorista acumula 11,1%, frente a una inflación de 26,3% hasta octubre"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Ámbito",
-          "url": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us100-millones-el-mes-y-las-reservas-volvieron-superar-los-us49000-millones-n6352342",
-          "oficial": false
-        },
-        {
-          "nombre": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/03/el-dolar-retomo-la-suba-y-marco-su-nivel-mas-alto-de-2026/",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Media",
-      "impacto": "Si tenés pagos al exterior en diciembre, el mayorista sigue en máximos nominales. Calculá con $1.618 o un poco más.",
-      "agregado": "2026-12-03T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-03",
-      "categoria": "Mundo",
-      "titulo": "Demandan a EE.UU. por US$31.000 millones en reembolsos de aranceles globales ya declarados ilegales",
-      "resumen": "Liberty Justice Center presentó una demanda colectiva contra el gobierno de Estados Unidos en nombre de importadoras que pagaron los aranceles de la Sección 122 durante cinco meses de este año, y reclama reembolsos de hasta US$31.000 millones. El Tribunal de Comercio Internacional ya había declarado ilegales esos aranceles en mayo, pero solo devolvió lo pagado a las tres importadoras que demandaron; la administración Trump apeló.",
-      "porque": "Muestra que los aranceles de EE.UU. siguen en disputa judicial: lo que hoy se paga puede cambiar, y eso afecta a quien exporta a ese mercado.",
-      "claves": [
-        "reclama reembolsos de hasta US$31.000 millones",
-        "ya había declarado ilegales esos aranceles en mayo",
-        "los aranceles de EE.UU. siguen en disputa judicial"
-      ],
-      "fuentes": [
-        {
-          "nombre": "GV Wire (Reuters)",
-          "url": "https://gvwire.com/2026/12/03/lawsuit-seeks-31-billion-in-refunds-from-us-for-expired-global-tariffs/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Si exportás a EE.UU. a través de un importador, preguntale si pagó esos aranceles: podría reclamar el reembolso si la apelación falla.",
-      "agregado": "2026-12-03T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-03",
-      "categoria": "Mundo",
-      "titulo": "Bolivia: tercer día de paro de transportistas por el precio del diésel, con cortes en rutas troncales",
-      "resumen": "Los transportistas bolivianos cumplieron el tercer día de huelga indefinida contra el Decreto Supremo 5716, que eliminó la subvención al diésel y lo vinculó al mercado internacional. El litro, fijado en 17,95 bolivianos, llegó a 20,57 bolivianos a fines de noviembre. La ABC reportó seis puntos de interrupción en cuatro departamentos y luego cinco bloqueos en Santa Cruz y Oruro. El Gobierno reduce el cálculo del precio a siete días y convoca a negociar el viernes, aunque ratificó que no modificará el decreto.",
-      "porque": "Bolivia es paso de cargas terrestres hacia Perú, Chile y Brasil: los bloqueos pueden demorar camiones argentinos que usan esas rutas.",
-      "claves": [
-        "tercer día de huelga indefinida",
-        "cinco bloqueos en Santa Cruz y Oruro",
-        "los bloqueos pueden demorar camiones argentinos que usan esas rutas"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Infobae Movant",
-          "url": "https://www.infobae.com/movant/2026/12/03/paro-de-transportistas-por-el-diesel-en-bolivia-complica-la-logistica-en-las-rutas-del-pais/",
-          "oficial": false
-        }
-      ],
-      "sector": "Logística y Fletes",
-      "urgencia": "Media",
-      "impacto": "Si tenés carga terrestre que cruza Bolivia esta semana, consultá a tu transportista por demoras o rutas alternativas.",
-      "agregado": "2026-12-03T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-03",
-      "categoria": "Acuerdos",
-      "titulo": "Arrancó la Cumbre del Mercosur en Montevideo: el viernes Argentina asume la presidencia del bloque",
-      "resumen": "La Cumbre del Mercosur comenzó en Montevideo con la reunión de ministros de Economía y presidentes de bancos centrales, seguida por el Consejo Mercado Común con los cancilleres. El viernes se realiza la Cumbre de Presidentes, donde Yamandú Orsi le pasará la presidencia pro tempore del bloque a Javier Milei. Uruguay centró su gestión en la puesta en marcha del acuerdo comercial con la Unión Europea.",
-      "porque": "Con Argentina al frente del Mercosur, la agenda de los próximos seis meses puede incluir flexibilizar el arancel externo común y avanzar con el acuerdo con la UE.",
-      "claves": [
-        "Yamandú Orsi le pasará la presidencia pro tempore del bloque a Javier Milei",
-        "la puesta en marcha del acuerdo comercial con la Unión Europea"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Subrayado",
-          "url": "https://www.subrayado.com.uy/comenzo-la-cumbre-del-mercosur-montevideo-la-reunion-cancilleres-y-ministros-economia-n1025123",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Informativa",
-      "impacto": "Si importás o exportás dentro del Mercosur o con Europa, seguí lo que se anuncie el viernes. Puede cambiar aranceles en 2027.",
-      "agregado": "2026-12-03T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-03",
-      "categoria": "ARCA · Aduana",
-      "titulo": "Economía cambia el régimen de exportaciones agrícolas: nuevos plazos para registrar DJVE ante ARCA desde el viernes",
-      "resumen": "La Resolución 2101/2026 del Ministerio de Economía modificó el régimen de declaraciones juradas de venta al exterior (DJVE) de productos agrícolas y entra en vigencia el viernes. La DJVE deberá presentarse hasta las 11 horas del día hábil siguiente al cierre de la venta, por el Sistema Informático Malvina de ARCA, el KIT MARÍA o la VUCEA. Rige un plazo general de 360 días para embarcar y un régimen DJVE-30 de 30 días corridos; los períodos de embarque son de 30 días para granel y 90 días para bolsas, bultos o contenedores. Las retenciones se pagan dentro de los cinco días hábiles por al menos el 90% de lo declarado (Anexo II) o 15 días tras el cumplido de embarque (Anexo I). Alcanza trigo, cebada, maíz, sorgo, soja, aceites, harinas y pellets, entre otros.",
-      "porque": "Cambia plazos y procedimientos que obligan a exportadores de granos y subproductos, en línea con la Resolución General 5872/2026 de ARCA.",
-      "claves": [
-        "hasta las 11 horas del día hábil siguiente al cierre de la venta",
-        "30 días para granel y 90 días para bolsas, bultos o contenedores",
-        "dentro de los cinco días hábiles por al menos el 90% de lo declarado"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Elonce",
-          "url": "https://www.elonce.com/economia/modificaron-el-regimen-de-exportaciones-agricolas-ante-arca.htm",
-          "oficial": false
-        }
-      ],
-      "sector": "ARCA / Aduana",
-      "urgencia": "Alta",
-      "impacto": "Si exportás granos o subproductos, desde el viernes cambian los plazos para registrar la DJVE y pagar retenciones. Revisalo con tu despachante antes de la próxima venta.",
-      "agregado": "2026-12-03T07:58:00-03:00"
     }
   ]
 }
