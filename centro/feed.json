@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T12:14:18+00:00",
+ "actualizado": "2026-12-14T12:14:25+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -693,6 +693,24 @@
    "noticia": "PromArgentina: las exportaciones de bienes marcaron máximos históricos en los últimos doce meses, con más de 19% de crecimiento en valor y 15% en volumen, y récords en todos los sectores.",
    "fuente": "https://espanol.cgtn.com/2026/12/12/ARTI1797047136455769",
    "guion": "GANCHO (2 s): \"Argentina rompió su récord de exportaciones. Y no fue un solo sector.\"\n\n1. En los últimos 12 meses, las exportaciones de bienes llegaron a su máximo histórico. (RÉCORD HISTÓRICO)\n2. Crecieron más de 19% en plata. (+19% EN VALOR)\n3. Y 15% en cantidad: no es solo que suban los precios, se vende más. (+15% EN VOLUMEN)\n4. Según la agencia oficial, hubo récords en todos los sectores. (TODOS LOS SECTORES)\n\nMI LECTURA: todos hablamos de importar, pero exportar también es un camino, y cuando el país vende más afuera aparecen oportunidades para el que aprende cómo se hace.\n\nCIERRE: \"¿Exportarías algo argentino? ¿Qué? Te leo.\"\n\nFUENTE (caption): PromArgentina vía CGTN, 12/12/2026."
+  },
+  "guion-2026-12-13-1": {
+   "kind": "guion",
+   "fecha": "2026-12-13",
+   "para": "Graciela",
+   "titulo": "Licuadoras chinas sin antidumping. Y el calzado sería el próximo.",
+   "noticia": "Economía resolvió no mantener vigentes las medidas antidumping sobre licuadoras, batidoras y procesadoras de China mientras dura el examen, aunque la CNCE vio indicios de que el daño podría repetirse; el antidumping al calzado chino vence el 14/12 y se anticipa que no se renovará (falta el Boletín Oficial).",
+   "fuente": "https://www.examedia.com.ar/portada/post/88415763",
+   "guion": "GANCHO (2 s): \"Si importás electrodomésticos chicos, esto te cambia el costo.\"\n\n1. Economía dejó sin efecto el antidumping a licuadoras, batidoras y procesadoras de China. (SIN ANTIDUMPING)\n2. Es mientras dure el examen del caso: no es para siempre. (MIENTRAS DURA EL EXAMEN)\n3. La comisión que analiza esto avisó que hay indicios de que el daño a la industria podría repetirse. (PUEDE VOLVER)\n4. Y el próximo sería el calzado: su medida vence el 14 de diciembre. (CALZADO, EL PRÓXIMO)\n\nMI LECTURA: una medida que se levanta durante un examen puede volver; no armes toda tu cuenta contando con que ese costo desaparece para siempre.\n\nCIERRE: \"¿Tu producto tiene antidumping? Guardalo y preguntale a tu despachante.\"\n\nFUENTE (caption): Examedia, 13/12/2026."
+  },
+  "guion-2026-12-14-1": {
+   "kind": "guion",
+   "fecha": "2026-12-14",
+   "para": "Tomi",
+   "titulo": "Hoy dejan de cobrar un extra a las zapatillas chinas. Te explico qué era.",
+   "noticia": "Vence el 14/12 el antidumping al calzado chino y, según la Cámara de la Industria del Calzado, no se renovará; fijaba un FOB de referencia de US$15,70 por par (un par a US$5 pagaba US$10,70 extra); en 2025 entraron 51,7 M de pares por USD 721 M y el importado tiene 39,2% del mercado.",
+   "fuente": "https://www.examedia.com.ar/portada/post/88419702",
+   "guion": "GANCHO (2 s): \"Un par de zapatillas de US$5 pagaba US$10,70 extra. Hasta hoy.\"\n\n1. Había una medida antidumping para el calzado de China: un precio mínimo de referencia de US$15,70 por par. (MÍNIMO: US$15,70)\n2. Si un par entraba a US$5, pagabas la diferencia: US$10,70 de derecho extra. (US$5 + US$10,70)\n3. Hoy vence y, según la cámara del sector, no se renueva. (HOY VENCE)\n4. Ojo: el importado ya tiene el 39,2% del mercado y en 2025 entraron 51,7 millones de pares. (39,2% YA ES IMPORTADO)\n\nMI LECTURA: que baje un costo no significa que sea negocio; si entran más pares, hay más competencia, así que la cuenta la hacés igual que siempre.\n\nCIERRE: \"¿Traerías calzado ahora o te parece que se va a llenar? Te leo.\"\n\nFUENTE (caption): Examedia, 14/12/2026. Hasta que salga en el Boletín Oficial, chequealo."
   },
   "sem-2026-10-26": {
    "carruseles": [
