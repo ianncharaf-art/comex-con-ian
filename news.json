@@ -3,6 +3,34 @@
   "items": [
     {
       "fecha": "2026-12-14",
+      "categoria": "Dólar",
+      "titulo": "El dólar frena en $1.629, el BCRA no compra por tercera rueda y las reservas llegan a US$49.732 millones",
+      "resumen": "El dólar mayorista cerró sin cambios en $1.629 y cortó la racha alcista, con el menor volumen de contado desde el 18 de noviembre (US$356,9 millones). En el Banco Nación siguió en $1.655. El BCRA no compró dólares por tercera rueda seguida y sus compras de diciembre quedan en US$194 millones, aunque las reservas brutas subieron US$50 millones hasta US$49.732 millones. El riesgo país superó los 960 puntos.",
+      "porque": "Con el BCRA sin comprar y el riesgo país en alza, el mercado de futuros marca $1.638,50 para fin de año: sirve como techo de referencia para pagar importaciones en diciembre.",
+      "claves": [
+        "El dólar mayorista cerró sin cambios en $1.629",
+        "El BCRA no compró dólares por tercera rueda seguida",
+        "el mercado de futuros marca $1.638,50 para fin de año"
+      ],
+      "fuentes": [
+        {
+          "nombre": "BAE Negocios",
+          "url": "https://www.baenegocios.com/finanzas/el-dolar-freno-su-racha-alcista-en-una-rueda-de-bajo-volumen-y-los-bonos-volvieron-a-caer/",
+          "oficial": false
+        },
+        {
+          "nombre": "El Cronista",
+          "url": "https://www.cronista.com/finanzas-mercados/el-bcra-no-compro-dolares-por-tercera-rueda-consecutiva-y-canjeo-bonos-para-despejar-vencimientos/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Media",
+      "impacto": "El tipo de cambio sigue estable cerca de $1.630; para cotizar en pesos, tomá $1.629-$1.639 como rango de referencia hasta fin de mes.",
+      "agregado": "2026-12-14T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-14",
       "categoria": "Comercio exterior",
       "titulo": "Hoy vence el antidumping al calzado chino: deja de regir el valor mínimo de US$15,70 por par",
       "resumen": "Este lunes 14 de diciembre vence la medida antidumping sobre el calzado de China y, según la Cámara de la Industria del Calzado, no se renovará. La medida fijaba un valor FOB de referencia de US$15,70 por par: si un par entraba a US$5, el importador pagaba US$10,70 de derecho adicional. En 2025 entraron 51,7 millones de pares importados por USD 721 millones, y el calzado importado ya tiene el 39,2% del mercado.",
