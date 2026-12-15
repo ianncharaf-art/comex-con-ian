@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T12:14:25+00:00",
+ "actualizado": "2026-12-15T12:14:06+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -703,6 +703,15 @@
    "fuente": "https://www.examedia.com.ar/portada/post/88415763",
    "guion": "GANCHO (2 s): \"Si importás electrodomésticos chicos, esto te cambia el costo.\"\n\n1. Economía dejó sin efecto el antidumping a licuadoras, batidoras y procesadoras de China. (SIN ANTIDUMPING)\n2. Es mientras dure el examen del caso: no es para siempre. (MIENTRAS DURA EL EXAMEN)\n3. La comisión que analiza esto avisó que hay indicios de que el daño a la industria podría repetirse. (PUEDE VOLVER)\n4. Y el próximo sería el calzado: su medida vence el 14 de diciembre. (CALZADO, EL PRÓXIMO)\n\nMI LECTURA: una medida que se levanta durante un examen puede volver; no armes toda tu cuenta contando con que ese costo desaparece para siempre.\n\nCIERRE: \"¿Tu producto tiene antidumping? Guardalo y preguntale a tu despachante.\"\n\nFUENTE (caption): Examedia, 13/12/2026."
   },
+  "guion-2026-12-13-2": {
+   "kind": "guion",
+   "fecha": "2026-12-13",
+   "para": "Tomi",
+   "titulo": "Los economistas dicen que en 2027 la economía crece entre 1% y 2%.",
+   "noticia": "La mayoría de los economistas consultados proyecta un crecimiento de entre 1% y 2% para 2027 (promedio 1,7% entre consultoras), frente al 0,6% que el REM espera para 2026; proponen reactivar el crédito, la inversión y el consumo y medidas para pymes; riesgo país cerca de 900 puntos.",
+   "fuente": "https://www.lanacion.com.ar/economia/que-previsiones-de-crecimiento-manejan-los-economistas-para-2027-y-que-se-podria-hacer-para-empujar-nid13122026/",
+   "guion": "GANCHO (2 s): \"¿2027 va a ser mejor que 2026? Esto dicen los que hacen los números.\"\n\n1. La mayoría de los economistas espera que la economía crezca entre 1% y 2% en 2027. (2027: +1% A +2%)\n2. El promedio de las consultoras: 1,7%. (PROMEDIO 1,7%)\n3. Para 2026, en cambio, el mercado espera apenas 0,6%. (2026: +0,6%)\n4. Lo que piden para empujar: crédito, inversión, consumo y medidas para pymes. (CRÉDITO Y PYMES)\n\nMI LECTURA: crecer 1,7% no es un boom; si arrancás un negocio en 2027, pensalo para un mercado que mejora despacio, sin apostar todo a que la gente va a gastar mucho más.\n\nCIERRE: \"¿Vos qué esperás de 2027 para tu negocio? Te leo.\"\n\nFUENTE (caption): La Nación, 13/12/2026."
+  },
   "guion-2026-12-14-1": {
    "kind": "guion",
    "fecha": "2026-12-14",
@@ -711,6 +720,15 @@
    "noticia": "Vence el 14/12 el antidumping al calzado chino y, según la Cámara de la Industria del Calzado, no se renovará; fijaba un FOB de referencia de US$15,70 por par (un par a US$5 pagaba US$10,70 extra); en 2025 entraron 51,7 M de pares por USD 721 M y el importado tiene 39,2% del mercado.",
    "fuente": "https://www.examedia.com.ar/portada/post/88419702",
    "guion": "GANCHO (2 s): \"Un par de zapatillas de US$5 pagaba US$10,70 extra. Hasta hoy.\"\n\n1. Había una medida antidumping para el calzado de China: un precio mínimo de referencia de US$15,70 por par. (MÍNIMO: US$15,70)\n2. Si un par entraba a US$5, pagabas la diferencia: US$10,70 de derecho extra. (US$5 + US$10,70)\n3. Hoy vence y, según la cámara del sector, no se renueva. (HOY VENCE)\n4. Ojo: el importado ya tiene el 39,2% del mercado y en 2025 entraron 51,7 millones de pares. (39,2% YA ES IMPORTADO)\n\nMI LECTURA: que baje un costo no significa que sea negocio; si entran más pares, hay más competencia, así que la cuenta la hacés igual que siempre.\n\nCIERRE: \"¿Traerías calzado ahora o te parece que se va a llenar? Te leo.\"\n\nFUENTE (caption): Examedia, 14/12/2026. Hasta que salga en el Boletín Oficial, chequealo."
+  },
+  "guion-2026-12-14-2": {
+   "kind": "guion",
+   "fecha": "2026-12-14",
+   "para": "Graciela",
+   "titulo": "El dólar se frenó en $1.629. Y casi nadie operó.",
+   "noticia": "Mayorista sin cambios en $1.629, corta la racha alcista, con el menor volumen de contado desde el 18/11 (US$356,9 M); Banco Nación $1.655; el BCRA no compró por tercera rueda (diciembre US$194 M); reservas US$49.732 M (+US$50 M); riesgo país arriba de 960 puntos.",
+   "fuente": "https://www.baenegocios.com/finanzas/el-dolar-freno-su-racha-alcista-en-una-rueda-de-bajo-volumen-y-los-bonos-volvieron-a-caer/",
+   "guion": "GANCHO (2 s): \"El dólar dejó de subir. Pero ojo con leerlo mal.\"\n\n1. El mayorista cerró igual que el viernes: $1.629. En el Nación, $1.655. ($1.629 QUIETO)\n2. Se operó poquísimo: US$356,9 millones, lo más bajo desde el 18 de noviembre. (POCO VOLUMEN)\n3. El Banco Central no compró dólares por tercera rueda seguida. (BCRA: 3 DÍAS SIN COMPRAR)\n4. Y el riesgo país pasó los 960 puntos. (RIESGO PAÍS +960)\n\nMI LECTURA: un día quieto con poco movimiento no es una tendencia; para tus precios mirá la semana completa, no un solo día.\n\nCIERRE: \"¿Mirás el dólar todos los días o una vez por semana? Contame.\"\n\nFUENTE (caption): BAE Negocios, 14/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
