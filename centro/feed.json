@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T12:14:06+00:00",
+ "actualizado": "2026-12-16T12:14:06+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -729,6 +729,24 @@
    "noticia": "Mayorista sin cambios en $1.629, corta la racha alcista, con el menor volumen de contado desde el 18/11 (US$356,9 M); Banco Nación $1.655; el BCRA no compró por tercera rueda (diciembre US$194 M); reservas US$49.732 M (+US$50 M); riesgo país arriba de 960 puntos.",
    "fuente": "https://www.baenegocios.com/finanzas/el-dolar-freno-su-racha-alcista-en-una-rueda-de-bajo-volumen-y-los-bonos-volvieron-a-caer/",
    "guion": "GANCHO (2 s): \"El dólar dejó de subir. Pero ojo con leerlo mal.\"\n\n1. El mayorista cerró igual que el viernes: $1.629. En el Nación, $1.655. ($1.629 QUIETO)\n2. Se operó poquísimo: US$356,9 millones, lo más bajo desde el 18 de noviembre. (POCO VOLUMEN)\n3. El Banco Central no compró dólares por tercera rueda seguida. (BCRA: 3 DÍAS SIN COMPRAR)\n4. Y el riesgo país pasó los 960 puntos. (RIESGO PAÍS +960)\n\nMI LECTURA: un día quieto con poco movimiento no es una tendencia; para tus precios mirá la semana completa, no un solo día.\n\nCIERRE: \"¿Mirás el dólar todos los días o una vez por semana? Contame.\"\n\nFUENTE (caption): BAE Negocios, 14/12/2026."
+  },
+  "guion-2026-12-15-1": {
+   "kind": "guion",
+   "fecha": "2026-12-15",
+   "para": "Graciela",
+   "titulo": "La inflación de noviembre fue 1,5%. Y el dólar subió menos que los precios.",
+   "noticia": "INDEC: inflación de noviembre 1,5% (octubre 2,2%), la más baja del año; acumulado ene-nov 28,3% e interanual 31,9%; consultoras y REM esperaban entre 1,6% y 1,8%.",
+   "fuente": "https://www.infobae.com/economia/2026/12/15/la-inflacion-en-noviembre-fue-de-15-y-acumulo-319-en-los-ultimos-doce-meses/",
+   "guion": "GANCHO (2 s): \"1,5%. La inflación más baja del año.\"\n\n1. En noviembre los precios subieron 1,5%, contra 2,2% de octubre. (NOVIEMBRE: 1,5%)\n2. El mercado esperaba entre 1,6% y 1,8%: dio menos. (MENOS DE LO ESPERADO)\n3. Pero en lo que va del año los precios ya subieron 28,3%. (2026: 28,3%)\n4. Y en los últimos doce meses, 31,9%. (12 MESES: 31,9%)\n\nMI LECTURA: que la inflación baje no quiere decir que tus costos en pesos dejen de subir; si importás, compará cuánto subieron tus gastos de acá contra el dólar antes de tocar precios.\n\nCIERRE: \"¿Tus costos subieron más o menos que 1,5% este mes? Contame.\"\n\nFUENTE (caption): INDEC vía Infobae, 15/12/2026."
+  },
+  "guion-2026-12-16-1": {
+   "kind": "guion",
+   "fecha": "2026-12-16",
+   "para": "Tomi",
+   "titulo": "Estados Unidos y China van a cooperar en chips. Y la tregua comercial podría seguir.",
+   "noticia": "Trump y Xi acordaron colaborar en semiconductores y estudiar extender la tregua comercial que vence el 10 de enero (sin fecha nueva); hablaron de tierras raras, compras agrícolas y un consejo para el comercio bilateral. En el G20, India se comprometió a comprar al menos US$500.000 M a EE.UU. y Vietnam eliminará aranceles y comprará al menos US$20.000 M.",
+   "fuente": "https://www.democrata.es/en/international/expansion-trump-and-xi-agree-to-cooperate-on-semiconductors-and-study-expanding-the-commercial-truce/",
+   "guion": "GANCHO (2 s): \"Los dos países que más comercian se sentaron a cenar. Y eso te toca.\"\n\n1. Trump y Xi acordaron cooperar en chips. (CHIPS: COOPERAN)\n2. Y van a estudiar extender la tregua comercial que vence el 10 de enero. Todavía no hay fecha nueva. (TREGUA: VENCE 10/01)\n3. Hablaron de tierras raras, compras de productos del campo y un consejo para manejar su comercio. (CAMPO Y TIERRAS RARAS)\n4. En la misma cumbre, India prometió comprarle a EE.UU. al menos US$500.000 millones y Vietnam va a eliminar sus aranceles. (INDIA Y VIETNAM)\n\nMI LECTURA: cuando EE.UU. y China se pelean o se amigan, cambian precios y fletes en todo el mundo; si le comprás a China, seguí esta fecha del 10 de enero.\n\nCIERRE: \"¿Creés que la tregua se extiende o no? Te leo.\"\n\nFUENTE (caption): Bloomberg vía Expansión, 16/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
