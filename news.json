@@ -3,6 +3,33 @@
   "items": [
     {
       "fecha": "2026-12-16",
+      "categoria": "Dólar",
+      "titulo": "El FMI aprueba la tercera revisión y gira US$900 millones a la Argentina",
+      "resumen": "El Directorio del FMI aprobó la tercera revisión del acuerdo con la Argentina y habilitó un desembolso de unos US$900 millones, con lo que el total del programa llega a unos US$16.700 millones. Hubo una dispensa por no cumplir la meta fiscal de mitad de año. Georgieva dijo que la flexibilidad del tipo de cambio debe seguir siendo la primera línea de defensa.",
+      "porque": "Los dólares del FMI ayudan a cubrir el vencimiento de enero y reducen el riesgo de sobresaltos cambiarios en el corto plazo, algo clave para planificar pagos al exterior.",
+      "claves": [
+        "habilitó un desembolso de unos US$900 millones",
+        "reducen el riesgo de sobresaltos cambiarios en el corto plazo"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/15/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-los-usd-900-millones-pendientes/",
+          "oficial": false
+        },
+        {
+          "nombre": "InfoRegión",
+          "url": "https://www.inforegion.com.ar/2026/12/16/tercera-revision-del-fmi-aprobada-desembolso-de-900-millones-de-dolares/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Informativa",
+      "impacto": "Más dólares en el Tesoro dan aire al tipo de cambio hasta enero; menos riesgo de saltos bruscos para quien tiene pagos pendientes.",
+      "agregado": "2026-12-16T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-16",
       "categoria": "Mundo",
       "titulo": "Trump y Xi acuerdan cooperar en chips y estudiar extender la tregua comercial",
       "resumen": "Tras una cena de más de dos horas en Doral, Trump y Xi acordaron colaborar en semiconductores y estudiar extender la tregua comercial que vence el 10 de enero; todavía no hay una nueva fecha. Hablaron de tierras raras, compras agrícolas y un nuevo consejo para gestionar el comercio bilateral. En el G20, India se comprometió a comprar al menos US$500.000 millones a EE.UU. y Vietnam eliminará sus aranceles y comprará al menos US$20.000 millones.",
