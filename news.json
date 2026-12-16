@@ -4,6 +4,57 @@
     {
       "fecha": "2026-12-16",
       "categoria": "Dólar",
+      "titulo": "El BCRA hace su mayor compra en dos meses: US$175 millones; el dólar baja a $1.618",
+      "resumen": "El BCRA compró US$175 millones, su mayor compra desde el 15 de octubre, y suma US$470 millones en diciembre y US$16.951 millones desde enero. Las reservas brutas subieron a US$50.248 millones, el nivel más alto desde el 4 de noviembre. El dólar mayorista bajó $7 a $1.618 y en el Banco Nación cerró a $1.645.",
+      "porque": "Con el BCRA comprando fuerte y el mayorista en baja, quien tiene que pagar importaciones encuentra un dólar algo más barato que la semana pasada.",
+      "claves": [
+        "El BCRA compró US$175 millones",
+        "El dólar mayorista bajó $7 a $1.618",
+        "un dólar algo más barato que la semana pasada"
+      ],
+      "fuentes": [
+        {
+          "nombre": "BAE Negocios",
+          "url": "https://www.baenegocios.com/finanzas/el-dolar-pierde-terreno-y-el-bcra-acelera-la-acumulacion-de-reservas/",
+          "oficial": false
+        },
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/16/el-banco-central-efectuo-la-mayor-compra-de-dolares-en-dos-meses-y-suma-casi-usd-17000-millones-en-2026/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Media",
+      "impacto": "Buen momento relativo para cancelar pagos al exterior: el mayorista retrocedió $11 en tres ruedas.",
+      "agregado": "2026-12-16T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-16",
+      "categoria": "INDEC",
+      "titulo": "El PBI cayó 1,6% en el tercer trimestre y se confirma la recesión técnica; las exportaciones bajaron 3%",
+      "resumen": "El INDEC informó que el PBI cayó 1,6% en el tercer trimestre de 2026 frente al anterior (desestacionalizado) y 1,3% interanual, la segunda caída seguida, lo que confirma la recesión técnica. En el trimestre, las exportaciones cayeron 3% y la inversión 4,1%, mientras el consumo privado subió 0,9%. En la comparación interanual, las exportaciones fueron el único componente de la demanda que creció (+1,2%).",
+      "porque": "Una economía en recesión significa menos demanda interna: quien importa para vender en el mercado local debería ser prudente con el stock.",
+      "claves": [
+        "el PBI cayó 1,6% en el tercer trimestre",
+        "las exportaciones cayeron 3%",
+        "debería ser prudente con el stock"
+      ],
+      "fuentes": [
+        {
+          "nombre": "A24",
+          "url": "https://www.a24.com/economia/el-pbi-cayo-16-el-tercer-trimestre-2026-y-se-confirmo-la-recesion-tecnica-n1626572",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Informativa",
+      "impacto": "Para planificar compras al exterior de los próximos meses, la demanda local viene floja; conviene pedidos más chicos y frecuentes.",
+      "agregado": "2026-12-16T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-16",
+      "categoria": "Dólar",
       "titulo": "El FMI aprueba la tercera revisión y gira US$900 millones a la Argentina",
       "resumen": "El Directorio del FMI aprobó la tercera revisión del acuerdo con la Argentina y habilitó un desembolso de unos US$900 millones, con lo que el total del programa llega a unos US$16.700 millones. Hubo una dispensa por no cumplir la meta fiscal de mitad de año. Georgieva dijo que la flexibilidad del tipo de cambio debe seguir siendo la primera línea de defensa.",
       "porque": "Los dólares del FMI ayudan a cubrir el vencimiento de enero y reducen el riesgo de sobresaltos cambiarios en el corto plazo, algo clave para planificar pagos al exterior.",
