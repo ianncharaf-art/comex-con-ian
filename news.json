@@ -1,6 +1,50 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "items": [
+    {
+      "fecha": "2026-12-17",
+      "categoria": "Mundo",
+      "titulo": "El petróleo sube por segundo día: el Brent llega a US$87,99",
+      "resumen": "El Brent subió US$1,81 (2,1%) hasta US$87,99 el barril y el WTI ganó US$1,56 hasta US$79,90 en las primeras operaciones del jueves en Asia, tras subir cerca de 3% el miércoles desde mínimos de cuatro meses. Ayudó una caída inesperada de 2,1 millones de barriles en los inventarios de crudo de EE.UU.",
+      "porque": "El precio del crudo se traslada a fletes marítimos y aéreos, combustible y costos logísticos: si el Brent sigue subiendo, conviene revisar cotizaciones de flete antes de cerrar embarques.",
+      "claves": [
+        "El Brent subió US$1,81 (2,1%) hasta US$87,99 el barril",
+        "conviene revisar cotizaciones de flete antes de cerrar embarques"
+      ],
+      "fuentes": [
+        {
+          "nombre": "The Peninsula (QNA)",
+          "url": "https://thepeninsulaqatar.com/article/17/12/2026/oil-prices-rise-brent-crude-hits-8799-a-barrel",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Media",
+      "impacto": "Un crudo más caro presiona los recargos por combustible en los fletes. Quien importa con flete a cotizar puede ver subas en las próximas semanas.",
+      "agregado": "2026-12-17T07:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-16",
+      "categoria": "Mundo",
+      "titulo": "EE.UU. y Colombia cierran un acuerdo comercial que libera de aranceles a flores, ropa y aceite de palma",
+      "resumen": "EE.UU. y Colombia terminaron de negociar un acuerdo comercial recíproco: unos US$2.100 millones de exportaciones colombianas dejarían de pagar el arancel de 12,5% y otros productos bajarían a 10%. La parte de las exportaciones colombianas a EE.UU. exenta del arancel recíproco subiría de 69% a 81%, y Colombia eliminaría aranceles y cupos restantes a productos agrícolas de EE.UU.",
+      "porque": "Colombia compite con Argentina en varios rubros agro y gana acceso preferencial a EE.UU.: es una referencia de qué puede negociar Argentina en su propio acuerdo con Washington.",
+      "claves": [
+        "unos US$2.100 millones de exportaciones colombianas dejarían de pagar el arancel de 12,5%",
+        "es una referencia de qué puede negociar Argentina en su propio acuerdo con Washington"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Reuters vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/us-colombia-tie-trade-deal-233352262.html",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Los exportadores argentinos que venden a EE.UU. productos que también ofrece Colombia enfrentan un competidor con menos arancel. Las negociaciones siguen para cerrar el texto final.",
+      "agregado": "2026-12-17T07:58:00-03:00"
+    },
     {
       "fecha": "2026-12-16",
       "categoria": "Dólar",
@@ -718,50 +762,6 @@
       "urgencia": "Informativa",
       "impacto": "Si negociás fletes para enero, el petróleo en baja es un argumento para pedir menos recargo por combustible.",
       "agregado": "2026-12-08T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-07",
-      "categoria": "Dólar",
-      "titulo": "Dólar: el mayorista cierra el lunes en $1.621 y el CCL sube a $1.761",
-      "resumen": "El dólar mayorista cerró el lunes 7 de diciembre en $1.621, el mismo nivel récord del viernes. En el Banco Nación cerró a $1.595 para la compra y $1.645 para la venta. El MEP cerró en $1.657,95 y el contado con liquidación en $1.761,41, con una brecha de 8,7% frente al oficial.",
-      "porque": "El tipo de cambio define el costo en pesos de cada importación y lo que recibe quien exporta.",
-      "claves": [
-        "cerró el lunes 7 de diciembre en $1.621",
-        "una brecha de 8,7%"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Ámbito",
-          "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-lunes-7-diciembre-n6353411",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Informativa",
-      "impacto": "El mayorista se mantiene en máximos: usalo como referencia para cotizar importaciones esta semana.",
-      "agregado": "2026-12-07T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-07",
-      "categoria": "Mundo",
-      "titulo": "El petróleo sube más de 1% por los ataques a petroleros en el Golfo y un dron sobre Riad",
-      "resumen": "El lunes a primera hora, el Brent subía 1,3% a US$92,86 por barril y el WTI 1,2% a US$84,18, por el temor a demoras tras minas y ataques a petroleros en el golfo Pérsico y el impacto de un dron de los hutíes en Riad. Las exportaciones del Golfo están en torno al 80% del nivel previo a la guerra y Aramco recortó por tercer mes el precio de su crudo para Asia.",
-      "porque": "El petróleo pega en el costo del flete marítimo y en el recargo por combustible que paga quien importa.",
-      "claves": [
-        "el Brent subía 1,3% a US$92,86 por barril",
-        "recargo por combustible"
-      ],
-      "fuentes": [
-        {
-          "nombre": "ICIS",
-          "url": "https://www.icis.com/explore/resources/news/2026/12/07/11244752/oil-rises-on-mideast-supply-concerns-amid-shipping-incidents-houthi-saudi-tensions/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Seguí el Brent si negociás fletes para enero: los recargos por combustible se ajustan con él.",
-      "agregado": "2026-12-07T07:58:00-03:00"
     }
   ]
 }
