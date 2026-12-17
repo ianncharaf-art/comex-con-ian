@@ -3,6 +3,54 @@
   "items": [
     {
       "fecha": "2026-12-17",
+      "categoria": "Dólar",
+      "titulo": "Las reservas saltan a US$51.574 millones, máximo desde 2019, y el BCRA supera su meta anual de compras",
+      "resumen": "Las reservas brutas subieron US$1.326 millones hasta US$51.574 millones (provisorio), el nivel más alto desde septiembre de 2019, por el ingreso del desembolso del FMI y la suba del oro. El BCRA compró US$36 millones y acumula US$17.002 millones en 2026, por encima del techo de su meta de US$17.000 millones. El mayorista cerró en $1.619 y el riesgo país bajó a 832 puntos.",
+      "porque": "Para quien importa: más reservas y un mayorista estable lejos del techo de la banda dan previsibilidad para pagar al exterior en las próximas semanas.",
+      "claves": [
+        "el nivel más alto desde septiembre de 2019",
+        "El mayorista cerró en $1.619 y el riesgo país bajó a 832 puntos"
+      ],
+      "fuentes": [
+        {
+          "nombre": "iProfesional",
+          "url": "https://www.iprofesional.com/finanzas/472558-reservas-banco-central-record-7-anos-calma-mercado-diciembre-2026",
+          "oficial": false
+        },
+        {
+          "nombre": "BAE Negocios",
+          "url": "https://www.baenegocios.com/finanzas/las-reservas-del-bcra-dieron-un-salto-y-el-riesgo-pais-cayo-por-debajo-de-los-850-puntos/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Informativa",
+      "impacto": "El tipo de cambio sigue estable para cotizar importaciones. Las reservas altas reducen el riesgo de cambios bruscos en el corto plazo.",
+      "agregado": "2026-12-17T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-17",
+      "categoria": "Mundo",
+      "titulo": "Canadá y EE.UU. siguen sin acuerdo y se acerca el arancel de 50% a autos y acero canadienses",
+      "resumen": "Trump dijo que desde el 1 de enero de 2027 los aranceles de EE.UU. a autos, camiones, autopartes y acero de Canadá subirán a 50%. Según Reuters, el primer ministro Mark Carney dijo el 16 de diciembre que no hay un acuerdo nuevo por ahora, y las partes volverán a hablar esta semana o la próxima.",
+      "porque": "Si EE.UU. sube a 50% el arancel al acero y los autos canadienses, se reacomodan proveedores y precios en América del Norte, y puede abrir lugar a otros orígenes, incluida la región.",
+      "claves": [
+        "desde el 1 de enero de 2027 los aranceles de EE.UU. a autos, camiones, autopartes y acero de Canadá subirán a 50%"
+      ],
+      "fuentes": [
+        {
+          "nombre": "The Union Star (Reuters, CBC)",
+          "url": "https://www.theunionstar.com/breaking-news-december-17-2026/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Es contexto para quien sigue el mercado de acero y autopartes. Conviene ver si se firma la orden antes del 1 de enero.",
+      "agregado": "2026-12-17T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-17",
       "categoria": "Mundo",
       "titulo": "El petróleo sube por segundo día: el Brent llega a US$87,99",
       "resumen": "El Brent subió US$1,81 (2,1%) hasta US$87,99 el barril y el WTI ganó US$1,56 hasta US$79,90 en las primeras operaciones del jueves en Asia, tras subir cerca de 3% el miércoles desde mínimos de cuatro meses. Ayudó una caída inesperada de 2,1 millones de barriles en los inventarios de crudo de EE.UU.",
