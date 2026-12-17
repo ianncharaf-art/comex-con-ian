@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T12:14:06+00:00",
+ "actualizado": "2026-12-17T12:13:57+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -747,6 +747,24 @@
    "noticia": "Trump y Xi acordaron colaborar en semiconductores y estudiar extender la tregua comercial que vence el 10 de enero (sin fecha nueva); hablaron de tierras raras, compras agrícolas y un consejo para el comercio bilateral. En el G20, India se comprometió a comprar al menos US$500.000 M a EE.UU. y Vietnam eliminará aranceles y comprará al menos US$20.000 M.",
    "fuente": "https://www.democrata.es/en/international/expansion-trump-and-xi-agree-to-cooperate-on-semiconductors-and-study-expanding-the-commercial-truce/",
    "guion": "GANCHO (2 s): \"Los dos países que más comercian se sentaron a cenar. Y eso te toca.\"\n\n1. Trump y Xi acordaron cooperar en chips. (CHIPS: COOPERAN)\n2. Y van a estudiar extender la tregua comercial que vence el 10 de enero. Todavía no hay fecha nueva. (TREGUA: VENCE 10/01)\n3. Hablaron de tierras raras, compras de productos del campo y un consejo para manejar su comercio. (CAMPO Y TIERRAS RARAS)\n4. En la misma cumbre, India prometió comprarle a EE.UU. al menos US$500.000 millones y Vietnam va a eliminar sus aranceles. (INDIA Y VIETNAM)\n\nMI LECTURA: cuando EE.UU. y China se pelean o se amigan, cambian precios y fletes en todo el mundo; si le comprás a China, seguí esta fecha del 10 de enero.\n\nCIERRE: \"¿Creés que la tregua se extiende o no? Te leo.\"\n\nFUENTE (caption): Bloomberg vía Expansión, 16/12/2026."
+  },
+  "guion-2026-12-16-2": {
+   "kind": "guion",
+   "fecha": "2026-12-16",
+   "para": "Graciela",
+   "titulo": "Recesión técnica: dos trimestres seguidos de caída. Lo único que creció fue exportar.",
+   "noticia": "INDEC: PBI del 3er trimestre 2026 -1,6% contra el anterior (desestacionalizado) y -1,3% interanual, segunda caída seguida (recesión técnica); en el trimestre exportaciones -3%, inversión -4,1%, consumo privado +0,9%; interanual, las exportaciones fueron lo único que creció (+1,2%).",
+   "fuente": "https://www.a24.com/economia/el-pbi-cayo-16-el-tercer-trimestre-2026-y-se-confirmo-la-recesion-tecnica-n1626572",
+   "guion": "GANCHO (2 s): \"La economía cayó dos trimestres seguidos. Eso tiene nombre.\"\n\n1. El PBI cayó 1,6% en el tercer trimestre contra el anterior, y 1,3% contra el año pasado. (PBI -1,6%)\n2. Es la segunda caída seguida: lo que se llama recesión técnica. (RECESIÓN TÉCNICA)\n3. La inversión bajó 4,1% y las exportaciones 3% en el trimestre; el consumo subió apenas 0,9%. (INVERSIÓN -4,1%)\n4. Pero contra el año pasado, lo único que creció fueron las exportaciones: 1,2%. (SOLO CRECIÓ EXPORTAR)\n\nMI LECTURA: si el mercado de acá está flojo, importar para vender más caro se complica; mirá bien la rotación de tu stock antes de pedir más.\n\nCIERRE: \"¿Lo estás notando en tus ventas? Contame.\"\n\nFUENTE (caption): INDEC vía A24, 16/12/2026."
+  },
+  "guion-2026-12-16-3": {
+   "kind": "guion",
+   "fecha": "2026-12-16",
+   "para": "Tomi",
+   "titulo": "Colombia consiguió que EE.UU. le saque aranceles a flores, ropa y aceite de palma.",
+   "noticia": "EE.UU. y Colombia cerraron un acuerdo comercial recíproco: unos US$2.100 M de exportaciones colombianas dejarían de pagar el arancel de 12,5% y otros bajarían a 10%; la parte exenta subiría de 69% a 81%; Colombia eliminaría aranceles y cupos restantes a productos agrícolas de EE.UU.",
+   "fuente": "https://finance.yahoo.com/economy/policy/articles/us-colombia-tie-trade-deal-233352262.html",
+   "guion": "GANCHO (2 s): \"Colombia negoció con EE.UU. y le sacaron aranceles a las flores.\"\n\n1. EE.UU. y Colombia cerraron un acuerdo comercial. (ACUERDO EE.UU.-COLOMBIA)\n2. Unos US$2.100 millones de productos colombianos dejarían de pagar el arancel de 12,5%: flores, ropa, aceite de palma. (US$2.100 M SIN ARANCEL)\n3. Lo que entra libre a EE.UU. pasaría de 69% a 81% de lo que exporta Colombia. (69% → 81%)\n4. A cambio, Colombia saca aranceles y cupos a productos del campo de EE.UU. (A CAMBIO: CAMPO)\n\nMI LECTURA: un acuerdo es un ida y vuelta; un país gana mercado para lo suyo y abre la puerta a lo del otro, y eso cambia quién compite contra quién.\n\nCIERRE: \"¿Qué le pedirías a EE.UU. si negociaras por Argentina? Te leo.\"\n\nFUENTE (caption): Reuters vía Yahoo Finance, 16/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
