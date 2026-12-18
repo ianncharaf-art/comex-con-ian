@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T12:13:57+00:00",
+ "actualizado": "2026-12-18T12:15:17+00:00",
  "items": {
   "guion-2026-10-19-1": {
    "fecha": "2026-10-19",
@@ -765,6 +765,24 @@
    "noticia": "EE.UU. y Colombia cerraron un acuerdo comercial recíproco: unos US$2.100 M de exportaciones colombianas dejarían de pagar el arancel de 12,5% y otros bajarían a 10%; la parte exenta subiría de 69% a 81%; Colombia eliminaría aranceles y cupos restantes a productos agrícolas de EE.UU.",
    "fuente": "https://finance.yahoo.com/economy/policy/articles/us-colombia-tie-trade-deal-233352262.html",
    "guion": "GANCHO (2 s): \"Colombia negoció con EE.UU. y le sacaron aranceles a las flores.\"\n\n1. EE.UU. y Colombia cerraron un acuerdo comercial. (ACUERDO EE.UU.-COLOMBIA)\n2. Unos US$2.100 millones de productos colombianos dejarían de pagar el arancel de 12,5%: flores, ropa, aceite de palma. (US$2.100 M SIN ARANCEL)\n3. Lo que entra libre a EE.UU. pasaría de 69% a 81% de lo que exporta Colombia. (69% → 81%)\n4. A cambio, Colombia saca aranceles y cupos a productos del campo de EE.UU. (A CAMBIO: CAMPO)\n\nMI LECTURA: un acuerdo es un ida y vuelta; un país gana mercado para lo suyo y abre la puerta a lo del otro, y eso cambia quién compite contra quién.\n\nCIERRE: \"¿Qué le pedirías a EE.UU. si negociaras por Argentina? Te leo.\"\n\nFUENTE (caption): Reuters vía Yahoo Finance, 16/12/2026."
+  },
+  "guion-2026-12-18-1": {
+   "kind": "guion",
+   "fecha": "2026-12-18",
+   "para": "Graciela",
+   "titulo": "Reservas en máximo desde 2019: qué le importa a un importador",
+   "noticia": "Las reservas brutas subieron US$1.326 millones hasta US$51.574 millones (provisorio), el nivel más alto desde septiembre de 2019, por el desembolso del FMI y la suba del oro. El BCRA compró US$36 millones y acumula US$17.002 millones en 2026, por encima de su meta de US$17.000 millones. Mayorista $1.619, riesgo país 832.",
+   "fuente": "https://www.iprofesional.com/finanzas/472558-reservas-banco-central-record-7-anos-calma-mercado-diciembre-2026",
+   "guion": "GANCHO: El Banco Central tiene más dólares que en cualquier momento desde 2019. Y si importás, eso te importa más de lo que pensás.\n\n1. Las reservas llegaron a US$51.574 millones, lo más alto desde septiembre de 2019. (Texto: US$51.574 M, máximo en 7 años)\n2. Pero ojo: buena parte del salto vino del desembolso del FMI y de la suba del oro, no solo de compras. (Texto: FMI + oro)\n3. Igual el BCRA compró US$17.002 millones en el año y pasó su meta de US$17.000 millones. (Texto: meta cumplida)\n4. Por lo tanto el mercado está tranquilo: mayorista a $1.619 y riesgo país en 832. (Texto: $1.619 / 832 pts)\n\nMI LECTURA: Para el que importa, un Central con más dólares es una señal de calma, no una garantía. Yo lo uso para planificar con algo más de aire, pero sigo cotizando con margen por si el dólar se mueve.\n\nCIERRE: ¿Vos ya estás planificando las compras de marzo o esperás a ver qué pasa? Te leo. Y seguime que todos los días traduzco estas noticias a lo que te toca a vos.\n\nFUENTE: iProfesional, 17/12/2026."
+  },
+  "guion-2026-12-18-2": {
+   "kind": "guion",
+   "fecha": "2026-12-18",
+   "para": "Tomi",
+   "titulo": "Arancel del 50% en 2 semanas: lo que enseña Canadá",
+   "noticia": "Trump dijo que desde el 1 de enero de 2027 los aranceles de EE.UU. a autos, camiones, autopartes y acero de Canadá subirán a 50%. Según Reuters, Mark Carney dijo el 16 de diciembre que no hay acuerdo nuevo por ahora; las partes volverán a hablar esta semana o la próxima.",
+   "fuente": "https://www.theunionstar.com/breaking-news-december-17-2026/",
+   "guion": "GANCHO: Imaginate comprar mercadería hoy y que cuando llegue pague el doble de arancel. A Canadá le puede pasar el 1 de enero.\n\n1. EE.UU. anunció que desde el 1/1/2027 los autos, camiones, autopartes y acero canadienses van a pagar 50%. (Texto: 50% desde el 1/1)\n2. Pero Canadá y EE.UU. siguen negociando: Carney dijo el 16/12 que todavía no hay acuerdo. (Texto: sin acuerdo)\n3. Por lo tanto, el que hoy está comprando no sabe cuánto va a pagar cuando su carga cruce. (Texto: ¿cuánto pago?)\n4. Y esto no es solo de allá: en general el arancel que pagás es el que rige cuando despachás, no cuando compraste (chequear con tu despachante). (Texto: cuenta la fecha del despacho)\n\nMI LECTURA: Lo que aprendo de esto es que en comex el costo no está cerrado hasta que la mercadería se nacionaliza. Si arrancás, dejá siempre un colchón para cambios de reglas.\n\nCIERRE: ¿Sabías que el arancel se mide al despachar? Contame en comentarios y seguime para más cosas que nadie te explica cuando arrancás.\n\nFUENTE: The Union Star (Reuters, CBC), 17/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
