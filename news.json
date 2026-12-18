@@ -3,6 +3,98 @@
   "items": [
     {
       "fecha": "2026-12-18",
+      "categoria": "INDEC",
+      "titulo": "Superávit comercial de US$3.259 millones en noviembre con exportaciones récord",
+      "resumen": "Según el INDEC, en noviembre las exportaciones sumaron US$9.202 millones (+13,1% interanual) y las importaciones US$5.943 millones (+6,2%), con un superávit de US$3.259 millones. El intercambio total fue de US$15.145 millones (+10,3%) y el saldo acumulado de enero a noviembre llega a US$27.876 millones.",
+      "porque": "Las importaciones siguen creciendo, aunque menos que las exportaciones: el superávit sostiene la oferta de dólares que necesita quien paga al exterior.",
+      "claves": [
+        "las exportaciones sumaron US$9.202 millones (+13,1% interanual) y las importaciones US$5.943 millones (+6,2%)",
+        "el saldo acumulado de enero a noviembre llega a US$27.876 millones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Es el dato oficial del mes para estudiar el comercio exterior. Un superávit alto da más previsibilidad cambiaria para importar.",
+      "agregado": "2026-12-18T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-18",
+      "categoria": "Dólar",
+      "titulo": "El dólar cierra la semana en $1.624, las reservas llegan a US$51.822 millones y el riesgo país baja de 800",
+      "resumen": "El mayorista cerró en $1.624, con una baja semanal de $5 (-0,3%), y el oficial del Banco Nación en $1.650. El BCRA compró US$36 millones el viernes y US$348 millones en la semana; las reservas subieron a US$51.822 millones, US$2.140 millones más en la semana, impulsadas por el desembolso del FMI. El riesgo país tocó 788 puntos.",
+      "porque": "Para quien importa: un mayorista que baja y reservas en máximos desde 2019 dan margen para planificar pagos al exterior antes de fin de año.",
+      "claves": [
+        "El mayorista cerró en $1.624, con una baja semanal de $5 (-0,3%)",
+        "El riesgo país tocó 788 puntos"
+      ],
+      "fuentes": [
+        {
+          "nombre": "BAE Negocios",
+          "url": "https://www.baenegocios.com/finanzas/el-dolar-cerro-la-semana-en-baja-y-el-riesgo-pais-perforo-los-800-puntos/",
+          "oficial": false
+        },
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/18/el-banco-central-supero-su-meta-maxima-de-compra-de-dolares-tras-sumar-mas-de-usd-17000-millones-en-2026/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Informativa",
+      "impacto": "El tipo de cambio sigue estable para cotizar importaciones. La baja del riesgo país puede abaratar el financiamiento.",
+      "agregado": "2026-12-18T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-18",
+      "categoria": "Mundo",
+      "titulo": "EE.UU. acepta devolver aranceles ilegales a importadores chicos: hasta US$30.000 millones",
+      "resumen": "El gobierno de EE.UU. aceptó empezar a procesar devoluciones para importadores más chicos que habían quedado afuera de los reintegros de aranceles que la Corte Suprema declaró cobrados ilegalmente. Según Reuters, podrían recuperar hasta US$30.000 millones; el gobierno tiene 60 días para ampliar el acceso a su sistema electrónico de devoluciones. Al 24 de noviembre, la aduana había devuelto US$138.000 millones de unos US$166.000 millones estimados.",
+      "porque": "Muestra que los aranceles de EE.UU. siguen cambiando por fallos judiciales: quien exporta a ese mercado tiene que seguir de cerca qué tasas rigen.",
+      "claves": [
+        "podrían recuperar hasta US$30.000 millones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Reuters vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/us-agrees-extend-trump-tariff-201338578.html",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Es contexto sobre la política arancelaria de EE.UU. Afecta a los importadores de ese país, que son clientes de exportadores argentinos.",
+      "agregado": "2026-12-18T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-18",
+      "categoria": "Mundo",
+      "titulo": "El puerto de Los Ángeles va a batir su récord anual tras la tregua comercial entre EE.UU. y China",
+      "resumen": "El puerto de Los Ángeles movió 10.082.586 TEU en los primeros 11 meses de 2026, 7% más que un año antes, y se encamina a superar su récord anual de 10,7 millones de 2021. En noviembre el volumen subió 25% interanual, el mayor de la historia para ese mes, con importaciones cargadas +22%.",
+      "porque": "La fuerte demanda de contenedores en el Pacífico de EE.UU. compite por barcos y equipos con otras rutas, incluidas las de Asia a Sudamérica.",
+      "claves": [
+        "se encamina a superar su récord anual de 10,7 millones de 2021",
+        "compite por barcos y equipos con otras rutas, incluidas las de Asia a Sudamérica"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Reuters vía GV Wire",
+          "url": "https://gvwire.com/2026/12/18/los-angeles-container-port-set-to-break-volume-record-after-us-china-trade-truce/",
+          "oficial": false
+        }
+      ],
+      "sector": "Logística y Fletes",
+      "urgencia": "Informativa",
+      "impacto": "Más demanda en la ruta Asia-EE.UU. puede sostener los fletes altos. Conviene reservar espacio con tiempo antes del Año Nuevo chino.",
+      "agregado": "2026-12-18T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-18",
       "categoria": "Exportación",
       "titulo": "Récord minero: las exportaciones llegan a US$8.089 millones en 2026, impulsadas por el litio",
       "resumen": "Entre enero y noviembre las exportaciones mineras sumaron US$8.089 millones FOB, 48,5% más que un año antes y 33% por encima de todo 2025. El carbonato de litio exportó US$2.051 millones (+155,9%) y ya es el 25,4% del total; el oro sumó US$4.767 millones y la plata US$922 millones. Los principales destinos fueron Suiza (30%), China (26%) y EE.UU. (18%).",
