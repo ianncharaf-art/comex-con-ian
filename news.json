@@ -1,6 +1,116 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "items": [
+    {
+      "fecha": "2026-12-18",
+      "categoria": "Exportación",
+      "titulo": "Récord minero: las exportaciones llegan a US$8.089 millones en 2026, impulsadas por el litio",
+      "resumen": "Entre enero y noviembre las exportaciones mineras sumaron US$8.089 millones FOB, 48,5% más que un año antes y 33% por encima de todo 2025. El carbonato de litio exportó US$2.051 millones (+155,9%) y ya es el 25,4% del total; el oro sumó US$4.767 millones y la plata US$922 millones. Los principales destinos fueron Suiza (30%), China (26%) y EE.UU. (18%).",
+      "porque": "La minería ya pesa casi un 8% de las exportaciones: es una de las fuentes de dólares que sostiene el superávit y abre negocio en logística, insumos y servicios para proveedores.",
+      "claves": [
+        "Entre enero y noviembre las exportaciones mineras sumaron US$8.089 millones FOB",
+        "El carbonato de litio exportó US$2.051 millones (+155,9%)"
+      ],
+      "fuentes": [
+        {
+          "nombre": "iProfesional",
+          "url": "https://www.iprofesional.com/energia/472590-exportaciones-mineras-record-historico-de-8089-millones-de-dolares-en-2026",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Para quien estudia o trabaja en comex, la minería es el rubro exportador que más crece. Genera demanda de fletes, equipos importados y servicios.",
+      "agregado": "2026-12-18T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-18",
+      "categoria": "Comercio exterior",
+      "titulo": "La Cámara de Exportadores marca el puerto de Buenos Aires como la gran deuda logística de 2027",
+      "resumen": "La CERA repasó la agenda logística: las concesiones del puerto de Buenos Aires vencen en mayo de 2027 y por el complejo Buenos Aires-Dock Sud pasa más del 80% de los contenedores del país, pero su muelle tiene unos 33 pies de calado contra 39 previstos en el canal del Río de la Plata. También destacó la licitación del Belgrano Cargas, con ofertas hasta el 21 de diciembre, y el régimen de cabotaje que espera tratamiento en Diputados.",
+      "porque": "El calado y las concesiones del puerto definen qué barcos llegan y cuánto cuesta el flete de contenedores para importar y exportar.",
+      "claves": [
+        "por el complejo Buenos Aires-Dock Sud pasa más del 80% de los contenedores del país",
+        "las concesiones del puerto de Buenos Aires vencen en mayo de 2027"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae Movant",
+          "url": "https://www.infobae.com/movant/2026/12/18/la-camara-de-exportadores-repaso-la-agenda-logistica-de-puertos-trenes-y-rutas-para-2027/",
+          "oficial": false
+        }
+      ],
+      "sector": "Logística y Fletes",
+      "urgencia": "Media",
+      "impacto": "Quien mueve contenedores por Buenos Aires depende de cómo se renueven las concesiones en 2027. Un puerto con más calado podría bajar costos de flete.",
+      "agregado": "2026-12-18T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-18",
+      "categoria": "Acuerdos",
+      "titulo": "El Senado debate el martes 22 el acuerdo comercial con EE.UU.",
+      "resumen": "El Senado tratará el martes 22 de diciembre al mediodía el Acuerdo de Comercio e Inversión Recíproco con EE.UU. Según lo informado, EE.UU. daría trato de nación más favorecida a 1.675 posiciones arancelarias argentinas, y Argentina eliminaría aranceles de importación a 221 posiciones, con una tasa reducida de 2% para 20 posiciones, en su mayoría autopartes, y cupos para vehículos, carnes y productos agroindustriales.",
+      "porque": "Si se aprueba, cambian los aranceles para importar desde EE.UU. maquinaria, químicos y dispositivos médicos, y mejora el acceso de productos argentinos a ese mercado.",
+      "claves": [
+        "El Senado tratará el martes 22 de diciembre al mediodía",
+        "Argentina eliminaría aranceles de importación a 221 posiciones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Diario El Norte",
+          "url": "https://diarioelnorte.com.ar/el-senado-debatira-el-martes-el-acuerdo-comercial-con-ee-uu/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Media",
+      "impacto": "Quien importa desde EE.UU. maquinaria, químicos o autopartes debería revisar si su posición está en la lista. Conviene seguir la votación del martes.",
+      "vence": "2026-12-22",
+      "agregado": "2026-12-18T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-18",
+      "categoria": "Exportación",
+      "titulo": "El consumo de carne cae a 44,4 kilos, el más bajo desde 2005, mientras las exportaciones suben 37%",
+      "resumen": "El consumo de carne vacuna por habitante bajó a 44,4 kilos (promedio de 12 meses) en noviembre, 10,9% menos que un año antes y el nivel más bajo desde 2005, según CICCRA. La faena de noviembre fue de 1,036 millones de cabezas, la más baja para ese mes desde 2016. Entre enero y octubre las exportaciones de carne crecieron 8,7% en volumen y 37,4% en dólares, hasta US$4.163,4 millones, con China como destino del 72,7% del volumen de octubre.",
+      "porque": "La carne se va cada vez más afuera: más dólares por exportación, pero menos faena puede limitar el volumen exportable en 2027.",
+      "claves": [
+        "las exportaciones de carne crecieron 8,7% en volumen y 37,4% en dólares, hasta US$4.163,4 millones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "El Argentino",
+          "url": "https://elargentino.com.ar/economia/18/12/2026/el-consumo-de-carne-se-hundio-a-444-kilos-mientras-suben-las-exportaciones/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Muestra la dependencia del sector cárnico de China. Una faena en baja puede achicar la oferta exportable el año que viene.",
+      "agregado": "2026-12-18T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-18",
+      "categoria": "Mundo",
+      "titulo": "Seis petroleros atacados en dos días cerca de Ormuz y la Guardia Revolucionaria anuncia una “nueva fase” de control",
+      "resumen": "El UKMTO registró seis incidentes con petroleros en dos días (tres el miércoles y tres el jueves) en el estrecho de Ormuz, el Golfo Pérsico y el Golfo de Omán. Un proyectil incendió al petrolero de bandera liberiana Diamond Shine, sin víctimas, y el Navig8 Prestige JKB, de bandera de Singapur, tuvo fuego en la sala de máquinas. La Guardia Revolucionaria iraní anunció una nueva fase de gestión y control del tráfico marítimo.",
+      "porque": "Cada ataque en Ormuz empuja el petróleo, los seguros y los recargos de flete, que terminan en el costo de lo que se importa.",
+      "claves": [
+        "El UKMTO registró seis incidentes con petroleros en dos días",
+        "empuja el petróleo, los seguros y los recargos de flete"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Euronews vía MCAC",
+          "url": "https://mcac.maryland.gov/2026/12/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Media",
+      "impacto": "Más tensión en Ormuz suele trasladarse a recargos por combustible y riesgo de guerra en los fletes. Conviene confirmar recargos antes de cerrar embarques.",
+      "agregado": "2026-12-18T11:58:00-03:00"
+    },
     {
       "fecha": "2026-12-17",
       "categoria": "Dólar",
@@ -764,52 +874,6 @@
       "urgencia": "Informativa",
       "impacto": "Contexto para negociar fletes: el petróleo se mueve en torno a US$90 sin una dirección clara.",
       "agregado": "2026-12-09T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-08",
-      "categoria": "Mundo",
-      "titulo": "China exporta 30,2% más en noviembre y su superávit comercial roza el récord",
-      "resumen": "Las exportaciones de China crecieron 30,2% interanual en noviembre y las importaciones 41,8%, la suba más rápida en más de cinco años. El superávit del mes fue de US$117.500 millones y el de los primeros 11 meses llega a US$1,16 billones, cerca del récord del año pasado. Las ventas a la UE subieron 24,6% y a EE.UU. 40,2%.",
-      "porque": "Con China exportando a este ritmo, hay más oferta y más competencia de precios para quien importa desde allá, pero también más demanda de bodega en las rutas desde Asia.",
-      "claves": [
-        "crecieron 30,2% interanual en noviembre",
-        "US$1,16 billones",
-        "más demanda de bodega en las rutas desde Asia"
-      ],
-      "fuentes": [
-        {
-          "nombre": "ABC News (AP)",
-          "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743615",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Si importás desde China, reservá espacio con tiempo: el volumen exportado sigue en máximos.",
-      "agregado": "2026-12-08T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-08",
-      "categoria": "Mundo",
-      "titulo": "El petróleo cae por cuarta rueda: pesa más el exceso de oferta que el riesgo en Ormuz",
-      "resumen": "El Brent bajó 0,3% a US$89,63 por barril y el WTI 0,4% a US$81,26, mínimos desde fines de noviembre y cuarta caída seguida. La OPEP+ mantendrá sus cuotas de producción en 2027 y Aramco recortó los precios de su crudo para Asia de enero a mínimos de décadas, aun con nuevos reportes de petroleros dañados por minas en Ormuz.",
-      "porque": "Un petróleo más barato alivia el recargo por combustible de los fletes, aunque el riesgo de guerra en el Golfo mantiene alto el seguro.",
-      "claves": [
-        "US$89,63 por barril",
-        "cuarta caída seguida",
-        "alivia el recargo por combustible de los fletes"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Arab News (Reuters)",
-          "url": "https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Si negociás fletes para enero, el petróleo en baja es un argumento para pedir menos recargo por combustible.",
-      "agregado": "2026-12-08T07:58:00-03:00"
     }
   ]
 }
