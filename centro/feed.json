@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T11:35:26+00:00",
+ "actualizado": "2026-12-19T12:14:22+00:00",
  "items": {
   "guion-2026-10-20-1": {
    "fecha": "2026-10-20",
@@ -765,6 +765,24 @@
    "noticia": "Trump dijo que desde el 1 de enero de 2027 los aranceles de EE.UU. a autos, camiones, autopartes y acero de Canadá subirán a 50%. Según Reuters, Mark Carney dijo el 16 de diciembre que no hay acuerdo nuevo por ahora; las partes volverán a hablar esta semana o la próxima.",
    "fuente": "https://www.theunionstar.com/breaking-news-december-17-2026/",
    "guion": "GANCHO: Imaginate comprar mercadería hoy y que cuando llegue pague el doble de arancel. A Canadá le puede pasar el 1 de enero.\n\n1. EE.UU. anunció que desde el 1/1/2027 los autos, camiones, autopartes y acero canadienses van a pagar 50%. (Texto: 50% desde el 1/1)\n2. Pero Canadá y EE.UU. siguen negociando: Carney dijo el 16/12 que todavía no hay acuerdo. (Texto: sin acuerdo)\n3. Por lo tanto, el que hoy está comprando no sabe cuánto va a pagar cuando su carga cruce. (Texto: ¿cuánto pago?)\n4. Y esto no es solo de allá: en general el arancel que pagás es el que rige cuando despachás, no cuando compraste (chequear con tu despachante). (Texto: cuenta la fecha del despacho)\n\nMI LECTURA: Lo que aprendo de esto es que en comex el costo no está cerrado hasta que la mercadería se nacionaliza. Si arrancás, dejá siempre un colchón para cambios de reglas.\n\nCIERRE: ¿Sabías que el arancel se mide al despachar? Contame en comentarios y seguime para más cosas que nadie te explica cuando arrancás.\n\nFUENTE: The Union Star (Reuters, CBC), 17/12/2026."
+  },
+  "guion-2026-12-18-3": {
+   "kind": "guion",
+   "fecha": "2026-12-18",
+   "para": "Graciela",
+   "titulo": "Por un solo puerto pasa más del 80% de los contenedores del país",
+   "noticia": "La CERA marcó al puerto de Buenos Aires como la gran deuda logística de 2027: sus concesiones vencen en mayo de 2027, por Buenos Aires-Dock Sud pasa más del 80% de los contenedores y el muelle tiene unos 33 pies de calado contra 39 previstos en el canal del Río de la Plata.",
+   "fuente": "https://www.infobae.com/movant/2026/12/18/la-camara-de-exportadores-repaso-la-agenda-logistica-de-puertos-trenes-y-rutas-para-2027/",
+   "guion": "GANCHO: Casi todo lo que importás en contenedor entra por un solo lugar. Y ese lugar tiene un problema.\n\n1. Por el complejo Buenos Aires-Dock Sud pasa más del 80% de los contenedores del país. (Texto: +80% de los contenedores)\n2. Pero su muelle tiene unos 33 pies de calado, contra 39 previstos en el canal del Río de la Plata. (Texto: 33 vs 39 pies)\n3. Por lo tanto, los barcos más grandes no pueden entrar cargados del todo, y eso termina en el flete que pagás. (Texto: barco grande = no entra lleno)\n4. Y hay fecha: las concesiones del puerto vencen en mayo de 2027, según la Cámara de Exportadores. (Texto: mayo 2027)\n\nMI LECTURA: Esto no lo cambiás vos, pero conviene seguirlo: lo que se decida con el puerto en 2027 puede mover costos y tiempos de todos los que traemos contenedores.\n\nCIERRE: ¿Sabías que casi todo entra por el mismo puerto? Guardalo y seguime, que esto lo voy a ir contando.\n\nFUENTE: Infobae Movant, 18/12/2026 (CERA)."
+  },
+  "guion-2026-12-18-4": {
+   "kind": "guion",
+   "fecha": "2026-12-18",
+   "para": "Tomi",
+   "titulo": "En EE.UU. le devuelven los aranceles a los importadores chicos",
+   "noticia": "EE.UU. aceptó procesar devoluciones para importadores chicos que habían quedado afuera de los reintegros de aranceles que la Corte Suprema declaró ilegales. Podrían recuperar hasta US$30.000 millones; el gobierno tiene 60 días para ampliar su sistema. Al 24/11 la aduana había devuelto US$138.000 millones de unos US$166.000 millones estimados.",
+   "fuente": "https://finance.yahoo.com/economy/policy/articles/us-agrees-extend-trump-tariff-201338578.html",
+   "guion": "GANCHO: En EE.UU. cobraron aranceles que no correspondían. Y ahora los están devolviendo.\n\n1. La Corte Suprema de EE.UU. declaró que esos aranceles se cobraron de forma ilegal. (Texto: aranceles ilegales)\n2. Al 24 de noviembre la aduana ya había devuelto US$138.000 millones, de unos US$166.000 millones estimados. (Texto: US$138.000 M devueltos)\n3. Pero los importadores chicos habían quedado afuera. Ahora el gobierno aceptó incluirlos: podrían recuperar hasta US$30.000 millones. (Texto: chicos: hasta US$30.000 M)\n4. Por lo tanto, la lección para cualquiera que importa: guardá cada papel de lo que pagaste. Sin comprobante, no reclamás nada. (Texto: guardá todo)\n\nMI LECTURA: Lo que más me llama la atención es que el chico siempre llega último. Si arrancás, ordená tus papeles desde el primer envío.\n\nCIERRE: ¿Vos guardás todos los comprobantes de lo que importás? Contame.\n\nFUENTE: Reuters vía Yahoo Finance, 18/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
