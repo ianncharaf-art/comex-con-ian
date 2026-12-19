@@ -1,6 +1,27 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-19",
   "items": [
+    {
+      "fecha": "2026-12-19",
+      "categoria": "Mundo",
+      "titulo": "Ormuz sigue 80% por debajo de lo normal y EE.UU. suma sanciones al petróleo iraní",
+      "resumen": "Según el último informe semanal del UKMTO, el tráfico por el estrecho de Ormuz sigue cerca de 80% por debajo de los niveles previos a la guerra: hubo 174 cruces en los siete días al 16 de diciembre, 119 de ellos de petroleros, y 12 incidentes. Además, EE.UU. impuso el viernes nuevas sanciones al comercio de petróleo y petroquímicos de Irán.",
+      "porque": "Con Ormuz casi cerrado, el petróleo y los recargos de flete y seguro siguen altos, y eso se traslada al costo de traer mercadería.",
+      "claves": [
+        "el tráfico por el estrecho de Ormuz sigue cerca de 80% por debajo de los niveles previos a la guerra"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Gulf News",
+          "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "El riesgo en Ormuz sigue sin bajar. Conviene contar con recargos por combustible y riesgo de guerra en los fletes de enero.",
+      "agregado": "2026-12-19T07:58:00-03:00"
+    },
     {
       "fecha": "2026-12-18",
       "categoria": "INDEC",
@@ -849,123 +870,6 @@
       "urgencia": "Informativa",
       "impacto": "Si importás desde Asia o Medio Oriente, contá con recargos de guerra que pueden seguir altos en diciembre.",
       "agregado": "2026-12-10T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "Dólar",
-      "titulo": "El BCRA hace su mayor compra de diciembre: US$65 millones y reservas en US$49.322 millones",
-      "resumen": "El Banco Central compró US$65 millones el miércoles, su mejor resultado diario de diciembre, y suma US$194 millones en las últimas cinco ruedas. En el año acumula US$16.674 millones. Las reservas brutas subieron US$71 millones, hasta US$49.322 millones, tercera suba seguida.",
-      "porque": "Más reservas le dan al BCRA margen para sostener el tipo de cambio, lo que reduce el riesgo de saltos bruscos en el costo de importar.",
-      "claves": [
-        "compró US$65 millones",
-        "hasta US$49.322 millones"
-      ],
-      "fuentes": [
-        {
-          "nombre": "C5N",
-          "url": "https://www.c5n.com/economia/el-banco-central-concreto-su-mayor-compra-dolares-diciembre-y-las-reservas-netas-se-acercan-los-us10000-millones-n256611",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Informativa",
-      "impacto": "Contexto para planificar pagos al exterior: el BCRA sigue comprando y las reservas suben de a poco.",
-      "agregado": "2026-12-10T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "Dólar",
-      "titulo": "El dólar vuelve a subir tras el feriado: mayorista en récord de $1.625",
-      "resumen": "El dólar mayorista subió 4 pesos y cerró en $1.625, un nuevo máximo nominal. En el Banco Nación la venta cerró en $1.650, también récord, y el contado con liquidación en $1.759,94. El techo de la banda cambiaria para el miércoles era de $2.001,72.",
-      "porque": "El tipo de cambio define el costo en pesos de cada importación y lo que recibe quien exporta.",
-      "claves": [
-        "cerró en $1.625, un nuevo máximo nominal",
-        "$1.650, también récord"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/09/el-dolar-retomo-la-suba-tras-el-feriado-y-alcanzo-un-nuevo-maximo/",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Media",
-      "impacto": "Si tenés pagos al exterior pendientes, el dólar sigue marcando máximos: conviene planificar cuándo comprar divisas.",
-      "agregado": "2026-12-09T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "Comercio exterior",
-      "titulo": "Comercio con Brasil: déficit de US$159 millones en noviembre y caen las exportaciones",
-      "resumen": "Según la Cámara Argentina de Comercio y Servicios, en noviembre Argentina exportó a Brasil US$1.094 millones (-0,5%) e importó US$1.252 millones (+3,1%), con un déficit de US$159 millones. Las exportaciones cortaron ocho meses seguidos de suba por menos ventas de autos, crudo y alcoholes. En 11 meses el déficit acumulado es de US$2.115 millones, menos de la mitad que en 2025.",
-      "porque": "Brasil es el principal socio comercial: con la tensión en el Mercosur, cualquier cambio en el intercambio pega directo en autos, alimentos e insumos.",
-      "claves": [
-        "déficit de US$159 millones",
-        "importó US$1.252 millones (+3,1%)"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Aduana News",
-          "url": "https://aduananews.com/argentina-y-brasil-registraron-un-intercambio-de-us-2346-millones-en-noviembre/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Informativa",
-      "impacto": "Si importás de Brasil (alúmina, verduras, pollo, aluminio), esos rubros son los que más crecieron.",
-      "agregado": "2026-12-09T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "ARCA · Aduana",
-      "titulo": "ARCA deja usar el IVA de exportación aprobado y no cobrado para pagar impuestos de importación",
-      "resumen": "Con las resoluciones generales 5932/2026 y 5933/2026, publicadas en el Boletín Oficial, ARCA permite a los exportadores usar devoluciones de IVA de exportación aprobadas pero todavía no pagadas para cancelar los mismos conceptos. Los exportadores de más de USD 2 millones anuales podrán usar beneficios de exportación para pagar percepciones de IVA y Ganancias y el IVA de importación. Las pymes con certificado vigente podrán usar el 100% del crédito; las no pyme, entre 20% y 40% según el mes. Ambos beneficios rigen desde el 11 de enero de 2027.",
-      "porque": "Quien importa y exporta puede usar créditos que hoy tiene trabados para pagar los tributos de sus importaciones, sin poner plata nueva.",
-      "claves": [
-        "rigen desde el 11 de enero de 2027",
-        "usar el 100% del crédito",
-        "pagar los tributos de sus importaciones, sin poner plata nueva"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Uno Entre Ríos",
-          "url": "https://www.unoentrerios.com.ar/economia/arca-amplia-herramientas-exportadores-n10296546.html",
-          "oficial": false
-        },
-        {
-          "nombre": "El Litoral",
-          "url": "https://www.ellitoral.com/puerto-negocios/arca-procedimientotributario-recuperodeiva-exportacion-sectorexportador-comercioexterior-resoluciongeneral59322026-iva_0_wWNutVqFRI.html",
-          "oficial": false
-        }
-      ],
-      "sector": "ARCA / Aduana",
-      "urgencia": "Alta",
-      "impacto": "Si exportás, revisá con tu contador qué créditos de IVA tenés aprobados: desde el 11 de enero podés usarlos para pagar tributos de importación.",
-      "vence": "2027-01-11",
-      "agregado": "2026-12-09T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "Mundo",
-      "titulo": "Petróleo estable: el riesgo en Ormuz compensa la suba de inventarios en EE.UU.",
-      "resumen": "El miércoles a la mañana el Brent subía 0,1% a US$90,84 por barril y el WTI a US$82,35, después de haber subido 1% el martes. Los inventarios de crudo de EE.UU. crecieron 2,23 millones de barriles según el API, más de lo esperado, mientras un dron hutí impactó una planta de gas en Arabia Saudita y EE.UU. sancionó una red de transporte de petróleo iraní.",
-      "porque": "El precio del petróleo define el recargo por combustible de los fletes que paga quien importa.",
-      "claves": [
-        "US$90,84 por barril",
-        "recargo por combustible"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Arab News (Reuters)",
-          "url": "https://www.arabnews.com/energy/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise-3015746",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Contexto para negociar fletes: el petróleo se mueve en torno a US$90 sin una dirección clara.",
-      "agregado": "2026-12-09T11:58:00-03:00"
     }
   ]
 }
