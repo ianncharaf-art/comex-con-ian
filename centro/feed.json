@@ -1,24 +1,6 @@
 {
- "actualizado": "2026-12-18T12:15:17+00:00",
+ "actualizado": "2026-12-19T11:35:26+00:00",
  "items": {
-  "guion-2026-10-19-1": {
-   "fecha": "2026-10-19",
-   "fuente": "https://www.indec.gob.ar/uploads/informesdeprensa/ica_10_263F42E3F39F.pdf",
-   "guion": "GANCHO (con el celu en la mano): \"Argentina le vendió al mundo más de 10 mil millones de dólares en un solo mes. Y compró menos que el año pasado.\"\n\n1. \"Salió el dato del INDEC de septiembre: exportaciones por 10.036 millones de dólares, 23,5% más que hace un año.\" (en pantalla: US$10.036 M · +23,5%)\n2. \"Las importaciones, en cambio, bajaron 1,8%: 7.060 millones.\" (en pantalla: US$7.060 M · -1,8%)\n3. \"La diferencia es el superávit: casi 3.000 millones de dólares a favor en un mes.\" (en pantalla: +US$2.976 M)\n4. \"Si importás, esto te importa: más dólares entrando le dan aire al mercado de cambios donde pagás a tu proveedor.\" Tu lectura en una frase: lo que ves en el rubro.\n\nCIERRE: \"¿Vos notás que se importa menos? Contame en qué rubro estás.\"\n\nTexto en pantalla: los 3 números grandes. Fuente en el caption: INDEC, Intercambio Comercial Argentino.",
-   "kind": "guion",
-   "noticia": "INDEC: en septiembre las exportaciones sumaron US$10.036 millones (+23,5%) y las importaciones US$7.060 millones (-1,8%). Superávit de US$2.976 millones.",
-   "para": "Graciela",
-   "titulo": "Argentina exportó un récord en septiembre. ¿Y por qué importamos menos?"
-  },
-  "guion-2026-10-19-2": {
-   "fecha": "2026-10-19",
-   "fuente": "https://www.infobae.com/economia/2026/10/19/el-banco-central-ya-compro-mas-de-usd-1000-millones-en-lo-que-va-de-octubre/",
-   "guion": "GANCHO: \"El Banco Central ya compró más de mil millones de dólares este mes. Te explico por qué eso le importa a cualquiera que quiera importar.\"\n\n1. \"En octubre lleva 1.001 millones de dólares comprados, y en el año más de 15.500 millones.\" (en pantalla: US$1.001 M en octubre)\n2. \"¿De dónde salen esos dólares? Principalmente de lo que se exporta y entra al mercado oficial.\"\n3. \"¿Por qué te importa? El dólar mayorista, hoy en $1.524,50, es el que se usa para pagarle a un proveedor de afuera.\" (en pantalla: $1.524,50)\n4. \"Más reservas significa más margen para que ese dólar no salte de golpe. Y si importás, lo que más te mata es la sorpresa.\"\n\nCIERRE: \"Guardalo y la próxima vez que escuches 'el Central compró' ya sabés qué significa.\"\n\nPerilla: profe canchero. Fuente en el caption.",
-   "kind": "guion",
-   "noticia": "BCRA: compró US$1.001 millones en octubre y US$15.569 millones en el año. Mayorista a $1.524,50. Reservas brutas US$50.152 millones.",
-   "para": "Tomi",
-   "titulo": "El Banco Central compró más de mil millones de dólares en octubre. ¿Y a mí qué?"
-  },
   "guion-2026-10-20-1": {
    "fecha": "2026-10-20",
    "fuente": "https://www.infobae.com/economia/2026/10/20/el-superavit-comercial-de-2026-podria-superar-los-usd-26000-millones-y-duplicar-el-resultado-de-2025/",
@@ -2530,6 +2512,225 @@
     {
      "titulo": "Empezá acá, primera destacada",
      "detalle": "Revisá que la destacada Empezá acá sea la primera de la fila y tenga 3 a 5 historias: quién sos, qué vas a contar y el carrusel de esta semana."
+    }
+   ]
+  },
+  "sem-2026-12-21": {
+   "kind": "semana",
+   "desde": "2026-12-21",
+   "hasta": "2026-12-27",
+   "foco": "Cerrar el año con los números claros: caja, plata del despacho y el acuerdo con EE.UU. que vota el Senado.",
+   "videos": [
+    {
+     "dia": "Lun 21/12",
+     "titulo": "Cada día que tu mercadería espera en el puerto, te cobran.",
+     "para": "Tomi",
+     "pilar": "Práctico: qué pedir y qué mirar",
+     "fecha": "2026-12-21",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Práctico: qué pedir y qué mirar · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «CADA DÍA TE COBRAN»\n\n[0-3 s · GANCHO] Cada día que tu mercadería espera en el puerto, te cobran.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Si los papeles no están listos o hay un error, la carga espera y el depósito suma todos los días. Por eso los papeles se revisan antes de que llegue, no cuando llega.\nEN PANTALLA: Vos a cámara + lista en pantalla que aparece de a un punto.\n\n[CIERRE] ¿Cuántos días de depósito se comieron alguna vez?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nCada día que tu mercadería espera en el puerto, te cobran.\n\n¿Cuántos días de depósito se comieron alguna vez?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Lun 21/12",
+     "titulo": "Te dijeron veinte días de producción y van cincuenta.",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "fecha": "2026-12-21",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Cómo no te caguen · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «20 DÍAS QUE FUERON 50»\n\n[0-3 s · GANCHO] Te dijeron veinte días de producción y van cincuenta.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Pedí la fecha por escrito y acordá qué pasa si se atrasan: un descuento o algo a cambio. Y nunca planifiques una venta con la fecha justa.\nEN PANTALLA: Vos a cámara, texto grande. Si podés, una captura o un objeto que ilustre.\n\n[CIERRE] ¿Cuánto se les atrasó un pedido?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nTe dijeron veinte días de producción y van cincuenta.\n\n¿Cuánto se les atrasó un pedido?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Lun 21/12",
+     "titulo": "El martes el Senado vota el acuerdo con EE.UU.",
+     "para": "Graciela",
+     "pilar": "Noticias · Valor",
+     "fecha": "2026-12-21",
+     "guion": "GANCHO (2 s): El martes el Senado vota un acuerdo que puede cambiar lo que pagás por traer cosas de EE.UU.\n\n1. El martes 22 al mediodía el Senado trata el Acuerdo de Comercio e Inversión Recíproco con EE.UU. (En pantalla: MARTES 22 · SENADO)\n2. Según lo informado, Argentina eliminaría aranceles de importación a 221 posiciones, con 2% para otras 20, la mayoría autopartes. (En pantalla: 221 posiciones a 0%)\n3. Pero no es solo para importar: EE.UU. daría trato de nación más favorecida a 1.675 posiciones argentinas. (En pantalla: 1.675 posiciones para exportar)\n4. Por lo tanto, antes de hacer cuentas, buscá si tu posición arancelaria está en la lista final. Desde cuándo rige, todavía no está claro (chequear). (En pantalla: ¿está tu producto?)\n\nCIERRE: ¿Tu producto está en la lista? Comentá el rubro y lo busco. Seguime que el miércoles te cuento qué pasó.\n\nCAPTION: El martes el Senado vota el acuerdo comercial con EE.UU.: 221 posiciones sin arancel de importación y 1.675 posiciones argentinas con trato de nación más favorecida, según lo informado. ¿Tu producto está? Comentá el rubro.\n#comex #importar #exportar #argentina #eeuu\n\nFUENTE: Diario El Norte, 18/12/2026."
+    },
+    {
+     "dia": "Mar 22/12",
+     "titulo": "Bajaste el precio diez por ciento para vender más y perdiste la mitad de tu ganancia.",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "fecha": "2026-12-22",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Error que cuesta plata · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «BAJASTE 10%, PERDISTE LA MITAD»\n\n[0-3 s · GANCHO] Bajaste el precio diez por ciento para vender más y perdiste la mitad de tu ganancia.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Si ganabas 20% y bajás 10%, te queda la mitad. Para ganar lo mismo tenés que vender el doble. Antes de bajar precio, hacé esta cuenta.\nEN PANTALLA: Vos a cámara + la cuenta en pantalla (números grandes).\n\n[CIERRE] ¿Bajarían el precio para vender más?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nBajaste el precio diez por ciento para vender más y perdiste la mitad de tu ganancia.\n\n¿Bajarían el precio para vender más?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Mar 22/12",
+     "titulo": "Récord de exportaciones en noviembre: qué significa",
+     "para": "Tomi",
+     "pilar": "Noticias · Valor",
+     "fecha": "2026-12-22",
+     "guion": "GANCHO (2 s): Argentina vendió afuera US$9.202 millones en un solo mes. ¿Y eso a vos qué te cambia?\n\n1. Según el INDEC, en noviembre las exportaciones sumaron US$9.202 millones, 13,1% más que hace un año. (En pantalla: US$9.202 M · +13,1%)\n2. Pero las importaciones también subieron: US$5.943 millones, 6,2% más. (En pantalla: IMPO +6,2%)\n3. Por lo tanto quedó un superávit de US$3.259 millones, y de enero a noviembre ya van US$27.876 millones. (En pantalla: superávit US$3.259 M)\n4. Mi lectura: entran más dólares de los que salen, y eso ayuda a que el dólar esté más tranquilo. Para el que arranca, también dice que exportar no es solo cosa de grandes. (En pantalla: entran más dólares)\n\nCIERRE: ¿Vos te ves más importando o exportando? Comentá.\n\nCAPTION: Noviembre cerró con exportaciones por US$9.202 millones y un superávit de US$3.259 millones, según el INDEC. ¿Importar o exportar? Te leo.\n#comex #exportar #importar #argentina #indec\n\nFUENTE: Infobae, 18/12/2026."
+    },
+    {
+     "dia": "Mié 23/12",
+     "titulo": "El dólar quieto, ¿es bueno o malo para el que importa?",
+     "para": "Tomi",
+     "pilar": "Opinión",
+     "fecha": "2026-12-23",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Opinión · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «DÓLAR QUIETO, ¿BUENO O MALO?»\n\n[0-3 s · GANCHO] El dólar quieto, ¿es bueno o malo para el que importa?\n\n[3-25 s · LO QUE TENÉS QUE SABER] Te deja calcular mejor, pero también hace que entren muchos a vender lo mismo y los precios bajen. Gana el que vende rápido y calcula bien.\nEN PANTALLA: Vos a cámara, directo, como charlando.\n\n[CIERRE] ¿Sienten más competencia que antes?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nEl dólar quieto, ¿es bueno o malo para el que importa?\n\n¿Sienten más competencia que antes?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Mié 23/12",
+     "titulo": "Busqué mochilas y bolsos afuera y en Mercado Libre. Te muestro cuánto queda de verdad.",
+     "para": "Tomi",
+     "pilar": "¿Cuánto deja?",
+     "fecha": "2026-12-23",
+     "guion": "VIDEO RÁPIDO · 20-30 s · ¿Cuánto deja? · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «¿CUÁNTO DEJA? MOCHILAS Y BOLSOS»\n\n[0-3 s · GANCHO] Busqué mochilas y bolsos afuera y en Mercado Libre. Te muestro cuánto queda de verdad.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Afuera sale [precio en Alibaba]. Acá se vende a [precio en Mercado Libre]. Le sumo flete, impuestos y comisión en la calculadora y queda [resultado]. Buen margen si tienen diseño, pero ocupan lugar y la competencia es grande.\nEN PANTALLA: Pantalla dividida: Alibaba / Mercado Libre / calculadora de la web.\n\n[CIERRE] ¿Lo traerías o no?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nBusqué mochilas y bolsos afuera y en Mercado Libre. Te muestro cuánto queda de verdad.\n\n¿Lo traerías o no?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Jue 24/12",
+     "titulo": "Antes de pagar el saldo, pedí ver la mercadería. Si no te dejan, sospechá.",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "fecha": "2026-12-24",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Cómo no te caguen · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «MOSTRAME ANTES DEL SALDO»\n\n[0-3 s · GANCHO] Antes de pagar el saldo, pedí ver la mercadería. Si no te dejan, sospechá.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Fotos, video o alguien que vaya a revisar. Una vez que pagaste todo y salió, ya no tenés con qué negociar.\nEN PANTALLA: Vos a cámara, texto grande. Si podés, una captura o un objeto que ilustre.\n\n[CIERRE] ¿Cómo controlan ustedes antes de pagar el saldo?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nAntes de pagar el saldo, pedí ver la mercadería. Si no te dejan, sospechá.\n\n¿Cómo controlan ustedes antes de pagar el saldo?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Jue 24/12",
+     "titulo": "Vendés un montón y nunca tenés plata. Se llama caja, y funde negocios que ganan.",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "fecha": "2026-12-24",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Error que cuesta plata · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «VENDÉS MUCHO Y NO TENÉS PLATA»\n\n[0-3 s · GANCHO] Vendés un montón y nunca tenés plata. Se llama caja, y funde negocios que ganan.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Si cobrás tarde y pagás antes, la plata no te alcanza aunque ganes. Mirá cuándo entra y cuándo sale, no solo cuánto ganás.\nEN PANTALLA: Vos a cámara + la cuenta en pantalla (números grandes).\n\n[CIERRE] ¿Les pasó tener ventas y no tener plata?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nVendés un montón y nunca tenés plata. Se llama caja, y funde negocios que ganan.\n\n¿Les pasó tener ventas y no tener plata?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Vie 25/12",
+     "titulo": "¿Cuánta plata tenés que tener el día que retirás tu importación? Más de la que pensás.",
+     "para": "Tomi",
+     "pilar": "Práctico: qué pedir y qué mirar",
+     "fecha": "2026-12-25",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Práctico: qué pedir y qué mirar · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «LA PLATA DEL DÍA DEL DESPACHO»\n\n[0-3 s · GANCHO] ¿Cuánta plata tenés que tener el día que retirás tu importación? Más de la que pensás.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Los impuestos se pagan antes de retirar la mercadería, y el IVA se calcula sobre una base más grande que el precio del producto. Si no tenés esa plata lista, la carga espera y te cobran depósito.\nEN PANTALLA: Vos a cámara + lista en pantalla que aparece de a un punto.\n\n[CIERRE] ¿Lo tenían en cuenta?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\n¿Cuánta plata tenés que tener el día que retirás tu importación? Más de la que pensás.\n\n¿Lo tenían en cuenta?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Vie 25/12",
+     "titulo": "¿Cuánta plata hace falta para arrancar a importar? Mi respuesta honesta.",
+     "para": "Tomi",
+     "pilar": "Opinión",
+     "fecha": "2026-12-25",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Opinión · Cierre: escribime\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «¿CUÁNTA PLATA HACE FALTA?»\n\n[0-3 s · GANCHO] ¿Cuánta plata hace falta para arrancar a importar? Mi respuesta honesta.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Menos de lo que creés para aprender, más de lo que creés para que sea negocio. Con poco podés probar con muestras; para traer en serio hay gastos fijos que con montos chicos no cierran.\nEN PANTALLA: Vos a cámara, directo, como charlando.\n\n[CIERRE] Si querés arrancar y no sabés con cuánto, escribime por privado y lo vemos según tu caso.\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\n¿Cuánta plata hace falta para arrancar a importar? Mi respuesta honesta.\n\nSi querés arrancar y no sabés con cuánto, escribime por privado y lo vemos según tu caso.\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Sáb 26/12",
+     "titulo": "Me preguntan por qué muestro todo lo que aprendo si todavía no sé tanto.",
+     "para": "Tomi",
+     "pilar": "Mi día a día",
+     "fecha": "2026-12-26",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Mi día a día · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «POR QUÉ MUESTRO TODO»\n\n[0-3 s · GANCHO] Me preguntan por qué muestro todo lo que aprendo si todavía no sé tanto.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Porque explicarlo me obliga a entenderlo, y si me equivoco, alguien me corrige y aprendo el doble. Prefiero mostrar el camino que esperar a ser experto.\nEN PANTALLA: Clips rápidos tuyos o vos a cámara.\n\n[CIERRE] ¿Vos mostrarías tu proceso o esperarías?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nMe preguntan por qué muestro todo lo que aprendo si todavía no sé tanto.\n\n¿Vos mostrarías tu proceso o esperarías?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Sáb 26/12",
+     "titulo": "Alguien te \"consigue\" el proveedor y se queda una comisión que vos no sabés.",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "fecha": "2026-12-26",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Cómo no te caguen · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «LA COMISIÓN QUE NO VES»\n\n[0-3 s · GANCHO] Alguien te \"consigue\" el proveedor y se queda una comisión que vos no sabés.\n\n[3-25 s · LO QUE TENÉS QUE SABER] No está mal pagar por un servicio, pero tiene que estar claro cuánto y por qué. Pedí ver la cotización original. Si no te la muestran, preguntate qué esconden.\nEN PANTALLA: Vos a cámara, texto grande. Si podés, una captura o un objeto que ilustre.\n\n[CIERRE] ¿Prefieren ir directo o con alguien que les busque proveedor?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nAlguien te \"consigue\" el proveedor y se queda una comisión que vos no sabés.\n\n¿Prefieren ir directo o con alguien que les busque proveedor?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Dom 27/12",
+     "titulo": "El error que hacen casi todos al empezar: mezclar la plata del negocio con la propia.",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "fecha": "2026-12-27",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Error que cuesta plata · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «LA PLATA DEL NEGOCIO NO ES TUYA»\n\n[0-3 s · GANCHO] El error que hacen casi todos al empezar: mezclar la plata del negocio con la propia.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Si gastás la ganancia antes de reponer stock, te quedás sin con qué comprar. Separá cuentas desde el día uno, aunque sea chico.\nEN PANTALLA: Vos a cámara + la cuenta en pantalla (números grandes).\n\n[CIERRE] ¿Separan la plata o está todo junto?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nEl error que hacen casi todos al empezar: mezclar la plata del negocio con la propia.\n\n¿Separan la plata o está todo junto?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Dom 27/12",
+     "titulo": "Antes de elegir quién te trae la carga, hacé estas tres preguntas.",
+     "para": "Tomi",
+     "pilar": "Práctico: qué pedir y qué mirar",
+     "fecha": "2026-12-27",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Práctico: qué pedir y qué mirar · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «3 PREGUNTAS AL FLETE»\n\n[0-3 s · GANCHO] Antes de elegir quién te trae la carga, hacé estas tres preguntas.\n\n[3-25 s · LO QUE TENÉS QUE SABER] ¿Qué incluye el precio, en origen y en destino? ¿Cuántos días tarda? ¿Qué gastos hay cuando llega? Compará el total, no el número más bajo.\nEN PANTALLA: Vos a cámara + lista en pantalla que aparece de a un punto.\n\n[CIERRE] ¿Cómo eligen ustedes quién les trae la carga?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nAntes de elegir quién te trae la carga, hacé estas tres preguntas.\n\n¿Cómo eligen ustedes quién les trae la carga?\n\n#importar #emprender #negocios #comex #argentina"
+    }
+   ],
+   "carruseles": [
+    {
+     "titulo": "Lo que vota el Senado el martes: el acuerdo con EE.UU.",
+     "pilar": "Valor",
+     "destacada": "Noticias",
+     "slides": [
+      "Portada: foto real tuya con el celu mostrando la noticia + \"Lo que vota el Senado el *martes 22*\"",
+      "Es el *Acuerdo de Comercio e Inversión Recíproco* entre Argentina y EE.UU.",
+      "1. Importar: Argentina eliminaría aranceles a *221 posiciones*.",
+      "2. Tasa reducida: *2% para 20 posiciones*, en su mayoría autopartes.",
+      "3. Exportar: EE.UU. daría trato de nación más favorecida a *1.675 posiciones* argentinas.",
+      "4. Cupos: también hay cupos para *vehículos, carnes* y otros productos.",
+      "Lo que tenés que hacer: *buscá tu posición arancelaria* en la lista final antes de hacer cuentas.",
+      "Falta el voto y saber *desde cuándo rige* (chequear). No compres apurado.",
+      "Las noticias del día, traducidas, en mi web. *Link en mi bio*."
+     ],
+     "caption": "El martes 22 el Senado trata el acuerdo comercial con EE.UU. Te dejo lo que se sabe hasta ahora y lo que todavía falta. Guardalo para cuando salga la lista final. Las noticias del día, en el link de mi bio."
+    },
+    {
+     "titulo": "El día que retirás tu importación necesitás plata",
+     "pilar": "Práctico",
+     "destacada": "¿Cuánto cuesta?",
+     "slides": [
+      "Portada: foto real de cajas en el depósito + \"El día que retirás tu carga *necesitás plata*\"",
+      "Muchos calculan producto y flete. *Y se olvidan del día del despacho.*",
+      "1. Impuestos: se pagan *antes de retirar* la mercadería.",
+      "2. IVA: se calcula sobre una *base más grande* que el precio del producto.",
+      "3. Despachante y terminal: *pedí el detalle* de gastos antes de que llegue.",
+      "4. Depósito: cada día que la carga espera, *te cobran*.",
+      "Regla simple: tené la plata del despacho *lista antes de que llegue el barco*.",
+      "La calculadora de mi web te da una idea del total. *Link en mi bio*."
+     ],
+     "caption": "El producto y el flete no son todo: el día del despacho también se paga, y si no tenés la plata, la carga espera y suma depósito. Guardalo antes de tu primera importación. Calculadora en el link de mi bio."
+    },
+    {
+     "titulo": "Vendés mucho y nunca tenés plata",
+     "pilar": "Negocios",
+     "destacada": "Empezá acá",
+     "slides": [
+      "Portada: foto real tuya en el depósito + \"Vendés mucho y *nunca tenés plata*\"",
+      "No es mala suerte. Se llama *caja*, y funde negocios que ganan.",
+      "1. Cobrás tarde: vendés hoy y la plata *entra semanas después*.",
+      "2. Pagás antes: el proveedor te pide *anticipo* antes de producir.",
+      "3. Mezclás plata: gastás la ganancia *antes de reponer stock*.",
+      "Por lo tanto: ganás en papel, pero *no tenés con qué comprar*.",
+      "Arreglo: *separá cuentas* desde el día uno y anotá cuándo entra y cuándo sale.",
+      "Más cosas para arrancar sin fundirte, en mi web. *Link en mi bio*."
+     ],
+     "caption": "Podés ganar plata y quedarte sin plata al mismo tiempo. Tres razones y un arreglo simple. ¿Te pasó? Más en el link de mi bio."
+    }
+   ],
+   "stories": [
+    {
+     "titulo": "Lunes: encuesta acuerdo EE.UU.",
+     "detalle": "Story con la noticia del Senado y encuesta \"¿El acuerdo con EE.UU. te toca? Sí / No sé\". A los que digan \"no sé\", respondeles con el video del día."
+    },
+    {
+     "titulo": "Martes: qué pasó en el Senado",
+     "detalle": "A la noche, una story con lo que salió del Senado y la fuente. Si no se votó o se postergó, decilo así; no adelantes nada."
+    },
+    {
+     "titulo": "Miércoles: detrás de escena de la tanda",
+     "detalle": "Clip de 10 s grabando la tanda del miércoles (los videos de Navidad). Texto: \"Grabando lo de Navidad antes de Navidad\"."
+    },
+    {
+     "titulo": "Jueves: caja de preguntas para 2027",
+     "detalle": "Caja: \"¿Qué querés aprender de importar o exportar en 2027?\". Las mejores van a videos de \"Respondo tu comentario\" en enero."
+    },
+    {
+     "titulo": "Viernes: slider mochilas",
+     "detalle": "Slider \"¿Cuánto creés que deja una mochila importada?\" enganchado con el video de mochilas del miércoles. Al otro día mostrás el resultado real que calculaste."
+    },
+    {
+     "titulo": "Sábado: quiz del despacho",
+     "detalle": "Quiz \"¿Qué se paga antes de retirar la carga?\" con opciones: impuestos / nada / solo el flete. Respuesta: impuestos, y linkeá el carrusel del despacho."
+    },
+    {
+     "titulo": "Domingo: lo que aprendí en 2026",
+     "detalle": "Una sola story a cámara: lo que más aprendiste este año en comex, en 15 s. Cerrá con \"en enero arranca la serie nueva\"."
+    }
+   ],
+   "perfil": [
+    {
+     "titulo": "Limpiá la destacada Noticias",
+     "detalle": "Dejá solo las 5 a 7 noticias más recientes y archivá las de octubre y noviembre: una destacada con noticias viejas parece abandonada. Sumá la del acuerdo con EE.UU."
+    },
+    {
+     "titulo": "Texto alternativo y palabras clave",
+     "detalle": "Al subir cada Reel y carrusel, en Configuración avanzada escribí el texto alternativo con las palabras que busca tu público (importar, despacho, aranceles, Mercado Libre). Ayuda a que te encuentren en la búsqueda de Instagram. Todavía no hay métricas cargadas en el Centro: cuando subas las de diciembre, ajustamos con números."
     }
    ]
   }
