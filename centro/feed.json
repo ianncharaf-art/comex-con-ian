@@ -1,15 +1,6 @@
 {
- "actualizado": "2026-12-19T12:14:22+00:00",
+ "actualizado": "2026-12-20T12:14:19+00:00",
  "items": {
-  "guion-2026-10-20-1": {
-   "fecha": "2026-10-20",
-   "fuente": "https://www.infobae.com/economia/2026/10/20/el-superavit-comercial-de-2026-podria-superar-los-usd-26000-millones-y-duplicar-el-resultado-de-2025/",
-   "guion": "GANCHO: \"Si pensás que Argentina vive de vender soja, mirá este número.\"\n\n1. \"En septiembre, combustibles y energía exportaron 1.781 millones de dólares. Casi el doble que hace un año: más 89%.\" (en pantalla: US$1.781 M · +89,1%)\n2. \"Hoy la energía ya es el 16% de todo lo que Argentina exporta en el año.\" (en pantalla: 16,1% de las exportaciones)\n3. \"Por eso una consultora, ABECEB, proyecta que este año el país le venda al mundo 26 mil millones de dólares más de lo que compra. El año pasado fueron 11 mil.\" (en pantalla: 2025: US$11.320 M → 2026: +US$26.000 M)\n4. \"Ojo: es una proyección, no un dato cerrado. Pero muestra hacia dónde va la cosa.\"\n\nTU LECTURA (una frase): qué ves vos desde el rubro, por ejemplo si en la familia se habla de Vaca Muerta o de más movimiento en los puertos.\n\nCIERRE: \"¿Sabías que el petróleo ya pesa tanto en lo que exportamos? Guardalo para la próxima vez que alguien te diga que Argentina es solo campo.\"\n\nPerilla: profe canchero. Fuente para el caption: Infobae con datos de ABECEB e INDEC.",
-   "kind": "guion",
-   "noticia": "ABECEB proyecta un superávit comercial de más de US$26.000 millones en 2026 (US$11.320 millones en 2025). En septiembre combustibles y energía exportaron US$1.781 millones (+89,1%) y ya son el 16,1% de lo exportado en el año.",
-   "para": "Tomi",
-   "titulo": "Argentina ya no le vende al mundo solo soja: la energía casi duplicó sus exportaciones"
-  },
   "guion-2026-10-22-1": {
    "fecha": "2026-10-22",
    "fuente": "https://infobae.com/economia/2026/10/22/el-dolar-volvio-a-subir-y-anoto-un-nuevo-maximo-nominal",
@@ -783,6 +774,24 @@
    "noticia": "EE.UU. aceptó procesar devoluciones para importadores chicos que habían quedado afuera de los reintegros de aranceles que la Corte Suprema declaró ilegales. Podrían recuperar hasta US$30.000 millones; el gobierno tiene 60 días para ampliar su sistema. Al 24/11 la aduana había devuelto US$138.000 millones de unos US$166.000 millones estimados.",
    "fuente": "https://finance.yahoo.com/economy/policy/articles/us-agrees-extend-trump-tariff-201338578.html",
    "guion": "GANCHO: En EE.UU. cobraron aranceles que no correspondían. Y ahora los están devolviendo.\n\n1. La Corte Suprema de EE.UU. declaró que esos aranceles se cobraron de forma ilegal. (Texto: aranceles ilegales)\n2. Al 24 de noviembre la aduana ya había devuelto US$138.000 millones, de unos US$166.000 millones estimados. (Texto: US$138.000 M devueltos)\n3. Pero los importadores chicos habían quedado afuera. Ahora el gobierno aceptó incluirlos: podrían recuperar hasta US$30.000 millones. (Texto: chicos: hasta US$30.000 M)\n4. Por lo tanto, la lección para cualquiera que importa: guardá cada papel de lo que pagaste. Sin comprobante, no reclamás nada. (Texto: guardá todo)\n\nMI LECTURA: Lo que más me llama la atención es que el chico siempre llega último. Si arrancás, ordená tus papeles desde el primer envío.\n\nCIERRE: ¿Vos guardás todos los comprobantes de lo que importás? Contame.\n\nFUENTE: Reuters vía Yahoo Finance, 18/12/2026."
+  },
+  "guion-2026-12-19-1": {
+   "kind": "guion",
+   "fecha": "2026-12-19",
+   "para": "Graciela",
+   "titulo": "El paso por donde sale el petróleo del Golfo sigue 80% por debajo de lo normal",
+   "noticia": "Según el UKMTO, el tráfico por el estrecho de Ormuz sigue cerca de 80% por debajo de los niveles previos a la guerra: 174 cruces en los siete días al 16/12, 119 de petroleros, y 12 incidentes. EE.UU. sumó sanciones al petróleo y petroquímicos de Irán.",
+   "fuente": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327",
+   "guion": "GANCHO: Un paso de agua al otro lado del mundo te puede subir lo que pagás de flete.\n\n1. Por el estrecho de Ormuz está pasando cerca de 80% menos barcos que antes de la guerra. (Texto: -80% de tráfico)\n2. En una semana cruzaron 174 barcos, 119 eran petroleros, y hubo 12 incidentes. (Texto: 174 cruces · 12 incidentes)\n3. Pero además EE.UU. sumó sanciones al petróleo y a los petroquímicos de Irán. (Texto: + sanciones)\n4. Por lo tanto, mientras eso siga así, el combustible de los barcos y los recargos de las navieras pueden seguir moviéndose (chequear con tu forwarder). (Texto: ¿recargo por combustible?)\n\nMI LECTURA: Si importás, no alcanza con mirar el dólar: pedile a tu forwarder que te diga si la cotización tiene recargo por combustible y hasta cuándo vale.\n\nCIERRE: ¿Les subieron algún recargo este mes? Contame en comentarios.\n\nFUENTE: Gulf News, 19/12/2026 (UKMTO)."
+  },
+  "guion-2026-12-20-1": {
+   "kind": "guion",
+   "fecha": "2026-12-20",
+   "para": "Tomi",
+   "titulo": "Más de la mitad de la plata que ganó el país vendiendo afuera vino de la energía",
+   "noticia": "En noviembre la balanza energética tuvo superávit de US$1.779 millones (exportó US$1.918 M, importó US$139 M), más de la mitad del superávit total de US$3.259 millones. El crudo sumó US$719 M más que un año antes y el maíz US$347 M. Abeceb proyecta superávit anual de más de US$30.000 millones.",
+   "fuente": "https://mendozatoday.com.ar/economia/la-energia-aporto-mas-de-la-mitad-del-superavit-comercial-de-noviembre/",
+   "guion": "GANCHO: Si pensás que Argentina gana dólares solo con el campo, mirá esto.\n\n1. En noviembre el país tuvo un superávit comercial de US$3.259 millones. (Texto: superávit US$3.259 M)\n2. Pero más de la mitad vino de la energía: US$1.779 millones, el mejor mes del año. (Texto: energía US$1.779 M)\n3. Exportamos energía por US$1.918 millones y compramos solo US$139 millones. (Texto: vendemos 1.918 / compramos 139)\n4. Por lo tanto el petróleo ya pesa: el crudo sumó US$719 millones más que hace un año, y el maíz US$347 millones. (Texto: crudo +US$719 M)\n\nMI LECTURA: Para el que quiere meterse en comex, esto dice dónde se está moviendo la plata grande. No todo es importar de China: exportar también es una puerta.\n\nCIERRE: ¿Sabías que la energía ya pesa más que muchos productos del campo? Guardalo.\n\nFUENTE: Mendoza Today, 20/12/2026 (datos INDEC, Abeceb)."
   },
   "sem-2026-10-26": {
    "carruseles": [
