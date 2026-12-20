@@ -3,6 +3,50 @@
   "items": [
     {
       "fecha": "2026-12-20",
+      "categoria": "Acuerdos",
+      "titulo": "Exportadores: el acuerdo con EE.UU. da poco a cambio y vino, peras y langostinos siguen con trabas",
+      "resumen": "Según la Cámara de Exportadores (CERA), de las 1.675 posiciones del acuerdo con EE.UU. solo cuatro son excepciones nuevas al arancel adicional, y Argentina mantiene un adicional de 10%. Vino, aceite de oliva, langostinos y peras siguen con trabas: en 2025 se vendieron a EE.UU. unos US$211 millones en camarones y langostinos, casi US$168 millones en vino embotellado y más de US$121 millones en peras y jugo de pera. La CERA advierte además un choque con el Arancel Externo Común del Mercosur.",
+      "porque": "Antes de festejar el acuerdo, quien exporta a EE.UU. tiene que revisar si su producto está entre las excepciones: la mayoría ya tenía ese trato.",
+      "claves": [
+        "solo cuatro son excepciones nuevas al arancel adicional",
+        "quien exporta a EE.UU. tiene que revisar si su producto está entre las excepciones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/el-lado-b-del-acuerdo-con-trump-las-concesiones-de-milei-y-lo-que-quedo-afuera/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Media",
+      "impacto": "Para exportadores de vino, peras o pesca, el acuerdo no cambia mucho por ahora. El Senado lo trata el martes 22.",
+      "agregado": "2026-12-20T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-20",
+      "categoria": "Exportación",
+      "titulo": "Récord de exportaciones de servicios del conocimiento, pero Argentina pierde 40% de su porción mundial",
+      "resumen": "Las exportaciones argentinas de servicios basados en conocimiento llegaron a un récord de US$10.493 millones en los 12 meses a junio de 2026 (+10,2%), y ya son el 9% de lo que el país vende afuera. Pero según el informe Argenconomics de Argencon, la participación argentina en el mercado mundial cayó 40% entre 2010 y 2025, de 0,37% a 0,22%, y Costa Rica la superó por primera vez.",
+      "porque": "Exportar servicios (software, consultoría, diseño) es una puerta de entrada al comercio exterior sin mover mercadería, y hay mercado que otros países están ganando.",
+      "claves": [
+        "un récord de US$10.493 millones en los 12 meses a junio de 2026",
+        "la participación argentina en el mercado mundial cayó 40% entre 2010 y 2025"
+      ],
+      "fuentes": [
+        {
+          "nombre": "El Cronista",
+          "url": "https://www.cronista.com/negocios/argentina-tiene-una-receta-de-exportacion-millonaria-pero-otros-paises-le-comen-una-porcion-cada-vez-mayor-de-la-torta/",
+          "oficial": false
+        }
+      ],
+      "sector": "Régimen Courier / PyMEs",
+      "urgencia": "Informativa",
+      "impacto": "Muestra una vía de exportación para pymes y profesionales. Competidores como Costa Rica, México y Colombia crecen más rápido.",
+      "agregado": "2026-12-20T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-20",
       "categoria": "Exportación",
       "titulo": "La energía aportó más de la mitad del superávit comercial de noviembre",
       "resumen": "La balanza comercial energética tuvo en noviembre un superávit de US$1.779 millones, el mayor resultado mensual de 2026, con exportaciones de energía por US$1.918 millones e importaciones por US$139 millones. Eso cubrió más de la mitad del superávit total de US$3.259 millones; el petróleo crudo sumó US$719 millones más que un año antes y el maíz US$347 millones. Abeceb proyecta un superávit anual de más de US$30.000 millones.",
