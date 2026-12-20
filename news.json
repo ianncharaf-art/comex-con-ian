@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "items": [
+    {
+      "fecha": "2026-12-20",
+      "categoria": "Exportación",
+      "titulo": "La energía aportó más de la mitad del superávit comercial de noviembre",
+      "resumen": "La balanza comercial energética tuvo en noviembre un superávit de US$1.779 millones, el mayor resultado mensual de 2026, con exportaciones de energía por US$1.918 millones e importaciones por US$139 millones. Eso cubrió más de la mitad del superávit total de US$3.259 millones; el petróleo crudo sumó US$719 millones más que un año antes y el maíz US$347 millones. Abeceb proyecta un superávit anual de más de US$30.000 millones.",
+      "porque": "El superávit depende cada vez más del petróleo: si el precio del crudo baja, entran menos dólares, y eso puede pesar sobre el tipo de cambio para importar.",
+      "claves": [
+        "un superávit de US$1.779 millones, el mayor resultado mensual de 2026",
+        "Eso cubrió más de la mitad del superávit total de US$3.259 millones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Mendoza Today",
+          "url": "https://mendozatoday.com.ar/economia/la-energia-aporto-mas-de-la-mitad-del-superavit-comercial-de-noviembre/",
+          "oficial": false
+        },
+        {
+          "nombre": "El Litoral",
+          "url": "https://www.ellitoral.com/economia/superavitcomercial-indec-argentina-noviembre-balanzacomercial-ahora-hoy_0_EHM6prDgpn.html",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Ayuda a entender de dónde salen los dólares del superávit. Un petróleo más barato en 2027 podría achicarlo.",
+      "agregado": "2026-12-20T07:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-20",
+      "categoria": "Mundo",
+      "titulo": "Irán amenaza los trasbordos de petróleo entre barcos, la vía que mantenía el crudo del Golfo en movimiento",
+      "resumen": "La Guardia Revolucionaria iraní advirtió que los buques que hacen trasbordos de crudo de barco a barco tendrán un monitoreo de inteligencia intensificado, tras ataques a ese tipo de buques. Según Washington, el bloqueo de EE.UU. llevó a cero las exportaciones marítimas de petróleo de Irán, que eran de unos dos millones de barriles diarios.",
+      "porque": "Los trasbordos eran la salida para el petróleo del Golfo con Ormuz casi cerrado: si se cortan, sube el crudo y con él los fletes y el costo de importar.",
+      "claves": [
+        "si se cortan, sube el crudo y con él los fletes y el costo de importar"
+      ],
+      "fuentes": [
+        {
+          "nombre": "The National",
+          "url": "https://thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Suma riesgo a la oferta de petróleo del Golfo. Puede volver a empujar los recargos por combustible en los fletes.",
+      "agregado": "2026-12-20T07:58:00-03:00"
+    },
     {
       "fecha": "2026-12-19",
       "categoria": "Mundo",
@@ -820,56 +868,6 @@
       "urgencia": "Informativa",
       "impacto": "Para cotizar envíos aéreos desde Asia, tomá las tarifas actuales como un pico y compará con marítimo si el plazo lo permite.",
       "agregado": "2026-12-11T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-10",
-      "categoria": "Dólar",
-      "titulo": "El dólar mayorista marca otro récord: $1.628 y cuarta suba seguida",
-      "resumen": "El tipo de cambio mayorista de referencia del BCRA cerró a $1.628,09, $3,65 más que el miércoles, y marcó un nuevo récord nominal en su cuarta suba al hilo. En el Banco Nación el dólar cerró a $1.655 para la venta. El blue bajó $5 a $1.670 y el CCL cerró cerca de $1.752,50. El BCRA compró US$99 millones en las primeras tres ruedas de diciembre.",
-      "porque": "Quien paga importaciones o liquida exportaciones lo hace con un mayorista en récord nominal: conviene recalcular costos y precios con el tipo de cambio del día.",
-      "claves": [
-        "cerró a $1.628,09",
-        "En el Banco Nación el dólar cerró a $1.655 para la venta",
-        "El BCRA compró US$99 millones en las primeras tres ruedas de diciembre"
-      ],
-      "fuentes": [
-        {
-          "nombre": "El Argentino Diario",
-          "url": "https://elargentinodiario.com.ar/zona-destacada/10/12/2026/el-dolar-mayorista-marco-otro-record-nominal-y-cerro-a-1-628-en-el-bcra/",
-          "oficial": false
-        },
-        {
-          "nombre": "Ámbito",
-          "url": "https://www.ambito.com/finanzas/el-dolar-blue-anoto-su-tercera-baja-4-ruedas-y-la-brecha-el-oficial-perforo-un-nivel-clave-n6354584",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Media",
-      "impacto": "El costo en pesos de pagar a proveedores del exterior sigue subiendo; revisá cotizaciones y listas de precios con el mayorista de hoy.",
-      "agregado": "2026-12-10T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-10",
-      "categoria": "Mundo",
-      "titulo": "Petroleros frenan antes de Fujairah: al menos seis esperan en el golfo de Omán tras los ataques",
-      "resumen": "Al menos seis petroleros que iban a los centros de transbordo de Fujairah y Sohar están detenidos en el golfo de Omán y el mar Arábigo, según datos de seguimiento citados por Bloomberg. Entre el 3 y el 6 de diciembre, cuando se intensificaron los ataques, el fondeadero de Fujairah perdió más de 40 buques, aunque todavía quedan unos 120.",
-      "porque": "Fujairah era la salida alternativa a Ormuz: si los barcos dejan de ir, se complica el suministro de petróleo y suben los costos de flete y seguro en toda la región.",
-      "claves": [
-        "Al menos seis petroleros",
-        "suben los costos de flete y seguro"
-      ],
-      "fuentes": [
-        {
-          "nombre": "gCaptain (Bloomberg)",
-          "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Si importás desde Asia o Medio Oriente, contá con recargos de guerra que pueden seguir altos en diciembre.",
-      "agregado": "2026-12-10T11:58:00-03:00"
     }
   ]
 }
