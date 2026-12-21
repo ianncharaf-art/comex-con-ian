@@ -3,6 +3,76 @@
   "items": [
     {
       "fecha": "2026-12-21",
+      "categoria": "Dólar",
+      "titulo": "Las reservas superan los US$52.000 millones por primera vez desde 2019 y el mayorista cierra en $1.628",
+      "resumen": "El BCRA compró US$71 millones el lunes y acumula US$613 millones en diciembre y US$17.094 millones en 2026. Las reservas brutas cerraron en US$52.128 millones, US$306 millones más, el nivel más alto desde septiembre de 2019. El mayorista cerró en $1.628 y el oficial del Banco Nación en $1.655 para la venta.",
+      "porque": "Para quien importa: el mayorista sigue estable y las reservas en máximos de siete años dan previsibilidad para pagar al exterior.",
+      "claves": [
+        "Las reservas brutas cerraron en US$52.128 millones",
+        "El mayorista cerró en $1.628"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/21/el-banco-central-volvio-a-comprar-dolares-y-las-reservas-superaron-los-usd-52000-millones-por-primera-vez-desde-2019/",
+          "oficial": false
+        },
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-lunes-21-diciembre-n6358281",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Informativa",
+      "impacto": "El tipo de cambio sigue estable para cotizar importaciones. Las reservas altas reducen el riesgo de saltos cambiarios a fin de año.",
+      "agregado": "2026-12-21T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-21",
+      "categoria": "Exportación",
+      "titulo": "EE.UU. superó a China como segundo comprador de productos argentinos en noviembre",
+      "resumen": "Según cifras del INDEC, en noviembre Brasil siguió como primer destino (US$1.116,94 millones, +1,9%), y EE.UU. (US$981,65 millones, +15,6%) pasó a China (US$980,49 millones, -26,7%) por poco más de US$1 millón. Las ventas a EE.UU. crecieron por el petróleo crudo, y las de China cayeron por menos oleaginosas. Chile (+33,5%) y Vietnam (+99,3%) fueron los destinos que más crecieron.",
+      "porque": "Cambia el mapa de destinos: EE.UU. gana peso justo cuando se discute el acuerdo comercial bilateral en el Senado.",
+      "claves": [
+        "EE.UU. (US$981,65 millones, +15,6%) pasó a China (US$980,49 millones, -26,7%)"
+      ],
+      "fuentes": [
+        {
+          "nombre": "News Digitales",
+          "url": "https://www.newsdigitales.com/internacionales/353099-quien-le-compra-mas-a-la-argentina-y-como-estados-unidos-supero-a-china/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Muestra hacia dónde se mueven las exportaciones argentinas. Vietnam y Chile aparecen como mercados en crecimiento.",
+      "agregado": "2026-12-21T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-21",
+      "categoria": "Mundo",
+      "titulo": "La UE y el Reino Unido postergan dos años las reglas de origen para autos eléctricos y evitan aranceles de 10%",
+      "resumen": "La Unión Europea y el Reino Unido acordaron extender hasta fines de 2028 la flexibilidad en las reglas de origen para autos eléctricos y baterías, con lo que evitan los aranceles de 10% que iban a regir desde el 1 de enero de 2027. Las cámaras automotrices ACEA y SMMT celebraron la decisión.",
+      "porque": "Muestra cómo las reglas de origen definen si un producto paga arancel o no: es un concepto clave para cualquier acuerdo comercial, también los de Mercosur.",
+      "claves": [
+        "evitan los aranceles de 10% que iban a regir desde el 1 de enero de 2027",
+        "las reglas de origen definen si un producto paga arancel o no"
+      ],
+      "fuentes": [
+        {
+          "nombre": "The News",
+          "url": "https://www.thenews.com.pk/latest/1428570-eu-and-uk-delay-ev-trade-rules-by-two-years-to-avoid-10-tariffs",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Es un buen ejemplo para entender reglas de origen. No afecta en forma directa a la operación argentina.",
+      "agregado": "2026-12-21T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-21",
       "categoria": "ARCA · Aduana",
       "titulo": "Asueto el 24 y el 31: cómo quedan los vencimientos de ARCA y los plazos para responder",
       "resumen": "El Decreto 1512/2026, publicado hoy en el Boletín Oficial, fija asueto administrativo los jueves 24 y 31 de diciembre. Los vencimientos del 24 pasan al lunes 28 y los del 31 al lunes 4 de enero de 2027, salvo los que ARCA ya adelantó al miércoles 23 (IVA de noviembre para CUIT terminados en 8 y 9, impuestos internos y el segundo anticipo de combustibles). Entre Navidad y Año Nuevo solo quedan como días hábiles el 28, 29 y 30 de diciembre.",
