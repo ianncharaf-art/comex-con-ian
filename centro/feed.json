@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:14:19+00:00",
+ "actualizado": "2026-12-21T12:14:26+00:00",
  "items": {
   "guion-2026-10-22-1": {
    "fecha": "2026-10-22",
@@ -792,6 +792,24 @@
    "noticia": "En noviembre la balanza energética tuvo superávit de US$1.779 millones (exportó US$1.918 M, importó US$139 M), más de la mitad del superávit total de US$3.259 millones. El crudo sumó US$719 M más que un año antes y el maíz US$347 M. Abeceb proyecta superávit anual de más de US$30.000 millones.",
    "fuente": "https://mendozatoday.com.ar/economia/la-energia-aporto-mas-de-la-mitad-del-superavit-comercial-de-noviembre/",
    "guion": "GANCHO: Si pensás que Argentina gana dólares solo con el campo, mirá esto.\n\n1. En noviembre el país tuvo un superávit comercial de US$3.259 millones. (Texto: superávit US$3.259 M)\n2. Pero más de la mitad vino de la energía: US$1.779 millones, el mejor mes del año. (Texto: energía US$1.779 M)\n3. Exportamos energía por US$1.918 millones y compramos solo US$139 millones. (Texto: vendemos 1.918 / compramos 139)\n4. Por lo tanto el petróleo ya pesa: el crudo sumó US$719 millones más que hace un año, y el maíz US$347 millones. (Texto: crudo +US$719 M)\n\nMI LECTURA: Para el que quiere meterse en comex, esto dice dónde se está moviendo la plata grande. No todo es importar de China: exportar también es una puerta.\n\nCIERRE: ¿Sabías que la energía ya pesa más que muchos productos del campo? Guardalo.\n\nFUENTE: Mendoza Today, 20/12/2026 (datos INDEC, Abeceb)."
+  },
+  "guion-2026-12-20-2": {
+   "kind": "guion",
+   "fecha": "2026-12-20",
+   "para": "Graciela",
+   "titulo": "El lado B del acuerdo con EE.UU.: lo que dicen los exportadores",
+   "noticia": "Según la CERA, de las 1.675 posiciones del acuerdo con EE.UU. solo 4 son excepciones nuevas al arancel adicional y Argentina mantiene un adicional de 10%. Vino, aceite de oliva, langostinos y peras siguen con trabas (en 2025: US$211 M en camarones y langostinos, casi US$168 M en vino embotellado, más de US$121 M en peras y jugo). Advierte choque con el Arancel Externo Común del Mercosur.",
+   "fuente": "https://www.cronista.com/economia-politica/el-lado-b-del-acuerdo-con-trump-las-concesiones-de-milei-y-lo-que-quedo-afuera/",
+   "guion": "GANCHO: Todos hablan del acuerdo con EE.UU. Pero los exportadores dicen que la letra chica es otra.\n\n1. El acuerdo nombra 1.675 posiciones argentinas, pero según la Cámara de Exportadores solo 4 son excepciones nuevas al arancel adicional. (Texto: 1.675 posiciones, 4 excepciones)\n2. Y Argentina sigue pagando un adicional de 10% para entrar a EE.UU. (Texto: +10% sigue)\n3. Pero hay productos que quedaron afuera: vino, aceite de oliva, langostinos y peras. Solo en camarones y langostinos se vendieron US$211 millones en 2025. (Texto: vino, peras, langostinos: afuera)\n4. Por lo tanto, además está el choque con el Arancel Externo Común del Mercosur, que la CERA marca como problema. (Texto: ¿y el Mercosur?)\n\nMI LECTURA: Un titular de \"1.675 posiciones\" no te dice nada de tu producto. Lo que vale es buscar tu posición arancelaria y ver qué cambia de verdad.\n\nCIERRE: ¿Tu rubro gana o pierde con este acuerdo? Comentalo. Y guardalo para cuando salga la lista final.\n\nFUENTE: El Cronista, 20/12/2026 (CERA)."
+  },
+  "guion-2026-12-20-3": {
+   "kind": "guion",
+   "fecha": "2026-12-20",
+   "para": "Tomi",
+   "titulo": "Se puede exportar sin mandar un solo contenedor",
+   "noticia": "Las exportaciones argentinas de servicios basados en conocimiento llegaron a un récord de US$10.493 millones en los 12 meses a junio de 2026 (+10,2%), el 9% de lo que vende el país. Pero la participación mundial cayó 40% entre 2010 y 2025 (de 0,37% a 0,22%) y Costa Rica la superó por primera vez (Argencon).",
+   "fuente": "https://www.cronista.com/negocios/argentina-tiene-una-receta-de-exportacion-millonaria-pero-otros-paises-le-comen-una-porcion-cada-vez-mayor-de-la-torta/",
+   "guion": "GANCHO: Argentina exporta más de US$10.000 millones en algo que no entra en ningún contenedor.\n\n1. Son los servicios del conocimiento: software, diseño, consultoría. Llegaron a un récord de US$10.493 millones en un año. (Texto: US$10.493 M, récord)\n2. Crecieron 10,2% y ya son el 9% de todo lo que el país vende afuera. (Texto: 9% de lo que exportamos)\n3. Pero ojo: en el mundo vamos perdiendo lugar. La porción argentina cayó 40% entre 2010 y 2025, de 0,37% a 0,22%. (Texto: -40% de porción mundial)\n4. Por lo tanto, otros nos pasan: Costa Rica nos superó por primera vez. (Texto: Costa Rica nos pasó)\n\nMI LECTURA: Cuando pensamos en comex pensamos en barcos, pero exportar también puede ser vender lo que sabés hacer. Y ahí hay lugar para pibes como nosotros.\n\nCIERRE: ¿Sabías que esto también es exportar? Contame qué sabés hacer que se podría vender afuera.\n\nFUENTE: El Cronista, 20/12/2026 (Argencon)."
   },
   "sem-2026-10-26": {
    "carruseles": [
