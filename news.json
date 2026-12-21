@@ -3,6 +3,72 @@
   "items": [
     {
       "fecha": "2026-12-21",
+      "categoria": "ARCA · Aduana",
+      "titulo": "Asueto el 24 y el 31: cómo quedan los vencimientos de ARCA y los plazos para responder",
+      "resumen": "El Decreto 1512/2026, publicado hoy en el Boletín Oficial, fija asueto administrativo los jueves 24 y 31 de diciembre. Los vencimientos del 24 pasan al lunes 28 y los del 31 al lunes 4 de enero de 2027, salvo los que ARCA ya adelantó al miércoles 23 (IVA de noviembre para CUIT terminados en 8 y 9, impuestos internos y el segundo anticipo de combustibles). Entre Navidad y Año Nuevo solo quedan como días hábiles el 28, 29 y 30 de diciembre.",
+      "porque": "Los vencimientos adelantados al 23 de diciembre no se corren por el asueto: quien tenga esas obligaciones tiene que cumplir antes.",
+      "claves": [
+        "Los vencimientos del 24 pasan al lunes 28 y los del 31 al lunes 4 de enero de 2027",
+        "Los vencimientos adelantados al 23 de diciembre no se corren por el asueto"
+      ],
+      "fuentes": [
+        {
+          "nombre": "iProfesional",
+          "url": "https://www.iprofesional.com/impuestos/472830-arca-como-cambian-vencimientos-y-plazos-respuesta-fiestas",
+          "oficial": false
+        }
+      ],
+      "sector": "ARCA / Aduana",
+      "urgencia": "Alta",
+      "impacto": "Quien opera con ARCA tiene solo tres días hábiles entre fiestas. Conviene adelantar trámites y pagos antes del 23.",
+      "vence": "2026-12-23",
+      "agregado": "2026-12-21T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-21",
+      "categoria": "Exportación",
+      "titulo": "Las 10 estrellas exportadoras de 2026: petróleo, harina de soja y maíz encabezan un año récord",
+      "resumen": "Según un informe de la Cámara de Exportadores (CERA) con datos del INDEC, entre enero y octubre se exportaron US$87.328 millones (+22,1%). Los principales productos fueron petróleo (US$8.923 millones), harina de soja (US$7.891 millones) y maíz (US$7.769 millones). El petróleo creció 65%, y oro, maíz y carbonato de litio sumaron cada uno más de US$1.000 millones extra. La CERA proyecta un récord de US$104.500 millones para 2026.",
+      "porque": "Ver qué productos crecen sirve para detectar dónde hay negocio en servicios, logística e insumos para exportadores.",
+      "claves": [
+        "La CERA proyecta un récord de US$104.500 millones para 2026",
+        "El petróleo creció 65%"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/21/cuales-son-las-10-estrellas-exportadoras-de-argentina-y-cuales-los-10-bienes-cuyas-ventas-al-exterior-mas-crecieron-en-2026/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Informativa",
+      "impacto": "Es un buen mapa de los rubros que más exportan. Brasil, EE.UU. y China siguen como principales destinos.",
+      "agregado": "2026-12-21T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-21",
+      "categoria": "Mundo",
+      "titulo": "El seguro de los portacontenedores sube 24% en 2027 por el accidente del Dali",
+      "resumen": "Los clubes de protección e indemnidad del International Group subirán 23,9% el costo del reaseguro para portacontenedores en 2027/28, contra 2,5% para el resto de los buques. Es la tercera suba fuerte seguida (23,6% y 15% en los dos años anteriores), impulsada por el siniestro del Dali en Baltimore, con reservas de más de US$2.800 millones.",
+      "porque": "El seguro es un costo más que las navieras trasladan a los fletes de contenedores.",
+      "claves": [
+        "subirán 23,9% el costo del reaseguro para portacontenedores en 2027/28"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Seatrade Maritime",
+          "url": "https://www.seatrade-maritime.com/insurance/containership-reinsurance-costs-to-jump-24-in-2027",
+          "oficial": false
+        }
+      ],
+      "sector": "Logística y Fletes",
+      "urgencia": "Informativa",
+      "impacto": "Puede sumar presión a los fletes de contenedores en 2027. Es contexto para cotizar a largo plazo.",
+      "agregado": "2026-12-21T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-21",
       "categoria": "Mundo",
       "titulo": "Dos buques más atacados en Ormuz y el riesgo en el estrecho sigue en nivel “severo”",
       "resumen": "El UKMTO informó que el domingo dos buques mercantes, un granelero y un petrolero, fueron alcanzados por proyectiles en Ormuz, sin víctimas. El centro de información marítima JMIC mantiene la amenaza en el estrecho como severa. EE.UU. dice que 174 barcos fueron obligados a volver desde que reimpuso el bloqueo naval a Irán, y Marco Rubio afirmó que los flujos de energía por Ormuz se recuperaron a cerca del 80% de lo normal.",
