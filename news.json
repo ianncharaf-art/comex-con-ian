@@ -4,6 +4,50 @@
     {
       "fecha": "2026-12-22",
       "categoria": "Acuerdos",
+      "titulo": "Se cayó la sesión del Senado: el acuerdo comercial con EE.UU. queda sin tratar por falta de quórum",
+      "resumen": "El oficialismo no reunió los 37 senadores necesarios y la sesión convocada para votar el acuerdo comercial con Estados Unidos (ARTI) se cayó. Según A24, no dieron quórum el peronismo ni los tres senadores de Convicción Federal, y la UCR dio libertad de acción. No se informó una nueva fecha; el Gobierno había pensado inicialmente postergarlo hasta febrero.",
+      "porque": "Mientras el Senado no lo apruebe, el acuerdo no puede entrar en vigor y los cambios de aranceles para exportar e importar con EE.UU. siguen en suspenso. El texto sólo puede aprobarse o rechazarse, no modificarse.",
+      "claves": [
+        "la sesión convocada para votar el acuerdo comercial con Estados Unidos (ARTI) se cayó",
+        "los cambios de aranceles para exportar e importar con EE.UU. siguen en suspenso"
+      ],
+      "fuentes": [
+        {
+          "nombre": "A24",
+          "url": "https://www.a24.com/politica/senado-se-postergo-la-sesion-tratar-el-acuerdo-comercial-eeuu-falta-quorum-n1628377",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Media",
+      "impacto": "Quien planificaba operaciones con EE.UU. contando con la baja de aranceles tiene que seguir calculando con las condiciones actuales hasta que haya nueva sesión.",
+      "agregado": "2026-12-22T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Dólar",
+      "titulo": "El BCRA compró sólo US$17 millones y las reservas cortaron la racha de subas: US$52.105 millones",
+      "resumen": "El Banco Central compró US$17 millones el martes 22/12, contra US$71 millones el lunes. Las reservas brutas bajaron US$23 millones a US$52.105 millones y el dólar mayorista cerró estable en $1.628. En diciembre acumula compras por US$630 millones y en el año, US$17.110 millones.",
+      "porque": "El mayorista quieto en $1.628 da previsibilidad para cotizar y pagar importaciones de fin de año, y las reservas siguen en el nivel más alto desde 2019.",
+      "claves": [
+        "el dólar mayorista cerró estable en $1.628",
+        "Las reservas brutas bajaron US$23 millones a US$52.105 millones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ámbito",
+          "url": "https://www.ambito.com/finanzas/el-bcra-desacelero-la-compra-dolares-y-las-reservas-bajaron-primera-vez-12-jornadas-n6358783",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Informativa",
+      "impacto": "Referencia del día para cotizar en pesos operaciones de comercio exterior.",
+      "agregado": "2026-12-22T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Acuerdos",
       "titulo": "Acuerdo con EE.UU.: la industria advierte por 33 plantas expuestas y un cupo de 10.000 autos sin arancel",
       "resumen": "En la previa de la sesión del Senado, el diputado Juan Marino señaló que el acuerdo llegó sin estudios de impacto y que su equipo identificó 33 plantas industriales de 29 empresas en cinco provincias y CABA que podrían enfrentar más competencia. Un documento que circuló entre senadores indica que el cupo permitiría importar hasta 10.000 vehículos por año sin arancel. Si se aprueba, el acuerdo entraría en vigor 60 días después del intercambio de notificaciones.",
       "porque": "Para quien importa: el acuerdo no rige de inmediato, sino 60 días después de las notificaciones, así que conviene planificar compras desde EE.UU. con esa fecha en mente.",
