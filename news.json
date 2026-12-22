@@ -4,6 +4,49 @@
     {
       "fecha": "2026-12-22",
       "categoria": "Acuerdos",
+      "titulo": "Acuerdo con EE.UU.: la industria advierte por 33 plantas expuestas y un cupo de 10.000 autos sin arancel",
+      "resumen": "En la previa de la sesión del Senado, el diputado Juan Marino señaló que el acuerdo llegó sin estudios de impacto y que su equipo identificó 33 plantas industriales de 29 empresas en cinco provincias y CABA que podrían enfrentar más competencia. Un documento que circuló entre senadores indica que el cupo permitiría importar hasta 10.000 vehículos por año sin arancel. Si se aprueba, el acuerdo entraría en vigor 60 días después del intercambio de notificaciones.",
+      "porque": "Para quien importa: el acuerdo no rige de inmediato, sino 60 días después de las notificaciones, así que conviene planificar compras desde EE.UU. con esa fecha en mente.",
+      "claves": [
+        "el cupo permitiría importar hasta 10.000 vehículos por año sin arancel",
+        "el acuerdo entraría en vigor 60 días después del intercambio de notificaciones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "LM Neuquén",
+          "url": "https://www.lmneuquen.com/pais/sesion-el-senado-se-debate-el-acuerdo-estados-unidos-reparos-la-industria-n1265860",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Media",
+      "impacto": "Los sectores industriales que compiten con productos de EE.UU. pueden sentir más competencia. Los importadores ganan acceso, pero recién a los 60 días de la notificación.",
+      "agregado": "2026-12-22T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "ARCA · Aduana",
+      "titulo": "La Aduana de Iguazú abre encomiendas retenidas cuyos destinatarios no pudieron ser notificados",
+      "resumen": "La Dirección Regional Aduanera Noreste de ARCA abrió hoy, de 9 a 9:30, siete encomiendas retenidas en el depósito de la Aduana de Iguazú, bajo el artículo 123 del Código Aduanero. Como no pudo notificar a los remitentes en su domicilio, los citó por edicto en el Boletín Oficial del 18 de diciembre.",
+      "porque": "Quien compra por courier tiene que tener el domicilio y los datos al día: si la Aduana no puede notificar, la encomienda queda retenida y se abre sin el destinatario.",
+      "claves": [
+        "Quien compra por courier tiene que tener el domicilio y los datos al día"
+      ],
+      "fuentes": [
+        {
+          "nombre": "La Voz de Cataratas",
+          "url": "https://lavozdecataratas.com/2026/12/22/la-aduana-de-iguazu-realizara-la-apertura-de-encomiendas-retenidas-durante-controles-aduaneros/",
+          "oficial": false
+        }
+      ],
+      "sector": "Régimen Courier / PyMEs",
+      "urgencia": "Informativa",
+      "impacto": "Es un recordatorio práctico para compras por courier. Datos mal cargados pueden terminar en una encomienda retenida.",
+      "agregado": "2026-12-22T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Acuerdos",
       "titulo": "Hoy al mediodía el Senado vota el acuerdo comercial con EE.UU., con dudas por el quórum",
       "resumen": "El Senado está citado hoy al mediodía para votar el Acuerdo de Comercio e Inversión Recíproco con EE.UU., único tema de la sesión. Necesita 37 senadores para el quórum, que la noche anterior estaba en duda. El acuerdo daría trato de nación más favorecida a 1.675 posiciones argentinas y eliminaría aranceles argentinos a 221 posiciones.",
       "porque": "Si se aprueba, cambian aranceles de importación de productos de EE.UU. y el acceso de exportaciones argentinas a ese mercado; si no hay quórum, todo se demora.",
