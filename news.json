@@ -1,6 +1,28 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "items": [
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Acuerdos",
+      "titulo": "Hoy al mediodía el Senado vota el acuerdo comercial con EE.UU., con dudas por el quórum",
+      "resumen": "El Senado está citado hoy al mediodía para votar el Acuerdo de Comercio e Inversión Recíproco con EE.UU., único tema de la sesión. Necesita 37 senadores para el quórum, que la noche anterior estaba en duda. El acuerdo daría trato de nación más favorecida a 1.675 posiciones argentinas y eliminaría aranceles argentinos a 221 posiciones.",
+      "porque": "Si se aprueba, cambian aranceles de importación de productos de EE.UU. y el acceso de exportaciones argentinas a ese mercado; si no hay quórum, todo se demora.",
+      "claves": [
+        "El Senado está citado hoy al mediodía para votar el Acuerdo de Comercio e Inversión Recíproco con EE.UU.",
+        "Necesita 37 senadores para el quórum"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/22/con-dudas-por-el-quorum-el-senado-sesiona-para-votar-el-acuerdo-comercial-con-los-estados-unidos/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mercosur y Acuerdos",
+      "urgencia": "Media",
+      "impacto": "Quien importa desde EE.UU. o exporta a ese mercado tiene que seguir el resultado de hoy. Si se aprueba, conviene revisar la lista de posiciones.",
+      "agregado": "2026-12-22T07:58:00-03:00"
+    },
     {
       "fecha": "2026-12-21",
       "categoria": "Dólar",
@@ -858,101 +880,6 @@
       "urgencia": "Informativa",
       "impacto": "La baja del petróleo de fin de semana es frágil; si vas a cotizar fletes o insumos derivados del petróleo, considerá que el precio puede rebotar.",
       "agregado": "2026-12-13T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-12",
-      "categoria": "Mundo",
-      "titulo": "Fletes desde Asia: suben hacia Europa, bajan hacia EE.UU. y la puntualidad se derrumba",
-      "resumen": "Según Xeneta, al 10 de diciembre el contenedor de 40 pies desde Lejano Oriente costaba US$4.043 al Norte de Europa (+3,5% semanal) y US$6.246 al Mediterráneo (+1,1%), mientras bajaba a US$6.995 a la Costa Oeste de EE.UU. (-0,6%). Solo el 6,4% de los servicios a Norte de Europa llegó a tiempo en diciembre. Xeneta prevé que hacia mitad de mes el Mediterráneo se acerque a US$7.000 por FEU, un máximo de 2026.",
-      "porque": "Las rutas Asia-Europa y Asia-Sudamérica compiten por los mismos barcos: cuando sube Europa y cae la puntualidad, conviene sumar días de margen a las importaciones desde China.",
-      "claves": [
-        "Solo el 6,4% de los servicios a Norte de Europa llegó a tiempo en diciembre",
-        "conviene sumar días de margen a las importaciones desde China"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Global Trade Magazine (Xeneta)",
-          "url": "https://www.globaltrademag.com/container-rates-diverge-as-service-quality-weakens/",
-          "oficial": false
-        }
-      ],
-      "sector": "Logística y Fletes",
-      "urgencia": "Informativa",
-      "impacto": "Para cargas desde Asia con llegada en enero, planificá con atrasos posibles y pedí cotizaciones con validez corta.",
-      "agregado": "2026-12-12T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-12",
-      "categoria": "Mundo",
-      "titulo": "Irán restringirá el paso por Ormuz a buques que toquen puertos israelíes desde el 1 de enero",
-      "resumen": "Irán anunció que los buques que visiten puertos israelíes desde el 1 de enero tendrán restricciones de paso por el estrecho de Ormuz por hasta dos años. Además, según la Guardia Revolucionaria, un supertanquero con 2 millones de barriles de crudo se incendió el sábado tras chocar con una mina al sur del estrecho y quedó abandonado. El viernes el Brent había caído 5% a US$85,57.",
-      "porque": "Más restricciones y minas en Ormuz pueden volver a subir los seguros y los fletes, justo cuando el petróleo venía bajando.",
-      "claves": [
-        "restricciones de paso por el estrecho de Ormuz por hasta dos años",
-        "un supertanquero con 2 millones de barriles de crudo se incendió",
-        "pueden volver a subir los seguros y los fletes"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Yahoo News / Investing.com",
-          "url": "https://www.yahoo.com/news/world/articles/iran-war-threatens-gulf-shipping-071155171.html",
-          "oficial": false
-        },
-        {
-          "nombre": "Middle East Monitor",
-          "url": "https://www.middleeastmonitor.com/20261212-supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Media",
-      "impacto": "Si tu carga pasa por el Golfo o depende de combustible, la baja del petróleo del viernes puede no durar; conviene no cerrar fletes largos sin margen.",
-      "agregado": "2026-12-12T11:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-12",
-      "categoria": "Exportación",
-      "titulo": "Exportaciones argentinas en récord: +19% en valor y +15% en volumen en 12 meses",
-      "resumen": "Según la Agencia Argentina de Inversiones y Comercio Internacional (PromArgentina), las exportaciones de bienes marcaron máximos históricos en los últimos doce meses, con un crecimiento de más de 19% en valor y 15% en volumen, y récords en todos los sectores.",
-      "porque": "Que crezca también el volumen, y no solo el precio, muestra que hay más mercadería argentina saliendo al mundo: buen contexto para quien busca exportar.",
-      "claves": [
-        "un crecimiento de más de 19% en valor y 15% en volumen",
-        "récords en todos los sectores"
-      ],
-      "fuentes": [
-        {
-          "nombre": "CGTN en Español (Xinhua)",
-          "url": "https://espanol.cgtn.com/2026/12/12/ARTI1797047136455769",
-          "oficial": false
-        }
-      ],
-      "sector": "Mercosur y Acuerdos",
-      "urgencia": "Informativa",
-      "impacto": "Más exportaciones sostienen la oferta de dólares y el superávit comercial, contexto clave para el tipo de cambio.",
-      "agregado": "2026-12-12T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-12",
-      "categoria": "INDEC",
-      "titulo": "Semana clave: inflación el martes 15, PBI el 16 y comercio exterior de noviembre el 18",
-      "resumen": "El INDEC publicará el IPC de noviembre el martes 15/12 a las 16, el PBI del tercer trimestre el miércoles 16/12 y el intercambio comercial de noviembre el viernes 18/12. El REM espera 1,8% de inflación para noviembre, contra 2,2% de octubre. El Gobierno además espera que el directorio del FMI apruebe la tercera revisión, que habilitaría un desembolso de unos US$900 millones.",
-      "porque": "El dato de inflación y el de comercio exterior marcan el costo de reponer mercadería y el rumbo del dólar de cara a fin de año.",
-      "claves": [
-        "el intercambio comercial de noviembre el viernes 18/12",
-        "El REM espera 1,8% de inflación para noviembre",
-        "un desembolso de unos US$900 millones"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Canal 26",
-          "url": "https://www.canal26.com/economia/2026/12/12/el-gobierno-apuesta-a-una-inflacion-menor-al-2-y-un-nuevo-desembolso-del-fmi-semana-clave-para-milei-de-cara-a-2027/",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Informativa",
-      "impacto": "Agendá el 15 y el 18 de diciembre: con esos datos conviene revisar listas de precios y proyecciones de importación.",
-      "agregado": "2026-12-12T07:58:00-03:00"
     }
   ]
 }
