@@ -1,15 +1,6 @@
 {
- "actualizado": "2026-12-21T12:14:26+00:00",
+ "actualizado": "2026-12-22T12:14:26+00:00",
  "items": {
-  "guion-2026-10-22-1": {
-   "fecha": "2026-10-22",
-   "fuente": "https://infobae.com/economia/2026/10/22/el-dolar-volvio-a-subir-y-anoto-un-nuevo-maximo-nominal",
-   "guion": "GANCHO: \"El dólar mayorista subió cinco días seguidos y marcó un récord. Si importás, esto te toca.\"\n\n1. \"El mayorista cerró en 1.528 pesos, el valor nominal más alto hasta ahora. En el Banco Nación, el minorista ya está en 1.550.\" (en pantalla: Mayorista $1.528 · BNA $1.550)\n2. \"¿Por qué el mayorista y no el del banco? Porque es el que se usa para pagarle al proveedor de afuera.\" (en pantalla: pagás importaciones al mayorista)\n3. \"Mientras tanto el Banco Central sigue comprando: 1.210 millones de dólares en octubre. Pero las reservas bajaron 59 millones ese día.\" (en pantalla: BCRA +US$1.210 M en octubre)\n4. \"Ojo: es una suba chica, 0,1% en el día. Lo que importa es la tendencia cuando calculás el costo de tu próxima compra.\" (en pantalla: +0,1% · 5 subas seguidas)\n\nTU LECTURA (una frase): cómo lo manejan en la familia, por ejemplo si cotizan con un margen por si el dólar se mueve entre que comprás y pagás.\n\nCIERRE: \"¿Vos a qué dólar calculás tus costos? Contame en los comentarios.\"\n\nPerilla: directo. Fuente para el caption: Infobae y Ámbito, 22/10/2026.",
-   "kind": "guion",
-   "noticia": "Mayorista $1.528 (+0,1%), quinta suba seguida y máximo nominal; BNA $1.550. BCRA compró US$61 M (US$1.210 M en octubre). Reservas US$50.166 M (-US$59 M).",
-   "para": "Graciela",
-   "titulo": "El dólar mayorista tocó un récord nominal. ¿Qué pasa con lo que importás?"
-  },
   "guion-2026-10-23-1": {
    "fecha": "2026-10-23",
    "fuente": "https://www.infobae.com/economia/2026/10/23/el-dolar-termino-la-semana-con-nuevo-record-nominal-tras-seis-alzas-consecutivas/",
@@ -810,6 +801,24 @@
    "noticia": "Las exportaciones argentinas de servicios basados en conocimiento llegaron a un récord de US$10.493 millones en los 12 meses a junio de 2026 (+10,2%), el 9% de lo que vende el país. Pero la participación mundial cayó 40% entre 2010 y 2025 (de 0,37% a 0,22%) y Costa Rica la superó por primera vez (Argencon).",
    "fuente": "https://www.cronista.com/negocios/argentina-tiene-una-receta-de-exportacion-millonaria-pero-otros-paises-le-comen-una-porcion-cada-vez-mayor-de-la-torta/",
    "guion": "GANCHO: Argentina exporta más de US$10.000 millones en algo que no entra en ningún contenedor.\n\n1. Son los servicios del conocimiento: software, diseño, consultoría. Llegaron a un récord de US$10.493 millones en un año. (Texto: US$10.493 M, récord)\n2. Crecieron 10,2% y ya son el 9% de todo lo que el país vende afuera. (Texto: 9% de lo que exportamos)\n3. Pero ojo: en el mundo vamos perdiendo lugar. La porción argentina cayó 40% entre 2010 y 2025, de 0,37% a 0,22%. (Texto: -40% de porción mundial)\n4. Por lo tanto, otros nos pasan: Costa Rica nos superó por primera vez. (Texto: Costa Rica nos pasó)\n\nMI LECTURA: Cuando pensamos en comex pensamos en barcos, pero exportar también puede ser vender lo que sabés hacer. Y ahí hay lugar para pibes como nosotros.\n\nCIERRE: ¿Sabías que esto también es exportar? Contame qué sabés hacer que se podría vender afuera.\n\nFUENTE: El Cronista, 20/12/2026 (Argencon)."
+  },
+  "guion-2026-12-21-1": {
+   "kind": "guion",
+   "fecha": "2026-12-21",
+   "para": "Graciela",
+   "titulo": "Asueto el 24 y el 31: así se corren los vencimientos de ARCA",
+   "noticia": "El Decreto 1512/2026 fija asueto administrativo los jueves 24 y 31 de diciembre. Los vencimientos del 24 pasan al lunes 28 y los del 31 al lunes 4/1/2027, salvo los que ARCA ya adelantó al miércoles 23 (IVA de noviembre CUIT 8 y 9, impuestos internos, segundo anticipo de combustibles). Entre Navidad y Año Nuevo solo son hábiles el 28, 29 y 30.",
+   "fuente": "https://www.iprofesional.com/impuestos/472830-arca-como-cambian-vencimientos-y-plazos-respuesta-fiestas",
+   "guion": "GANCHO: Si tenés un vencimiento con ARCA estas fiestas, ojo: algunas fechas se corrieron y otras se adelantaron.\n\n1. Un decreto, el 1512/2026, puso asueto administrativo el jueves 24 y el jueves 31. (Texto: asueto 24 y 31)\n2. Lo que vencía el 24 pasa al lunes 28, y lo del 31 pasa al lunes 4 de enero. (Texto: 24 → 28 · 31 → 4/1)\n3. Pero cuidado: lo que ARCA ya había adelantado sigue el miércoles 23. Por ejemplo, el IVA de noviembre para CUIT terminados en 8 y 9. (Texto: ¡el 23 no se mueve!)\n4. Por lo tanto, entre Navidad y Año Nuevo solo quedan tres días hábiles: 28, 29 y 30. (Texto: solo 28, 29 y 30)\n\nMI LECTURA: En fiestas nadie atiende y todo se amontona. Yo hablaría hoy con el contador o el despachante y no dejaría nada para el 30.\n\nCIERRE: Guardalo y mandáselo a quien te lleva los números.\n\nFUENTE: iProfesional, 21/12/2026."
+  },
+  "guion-2026-12-21-2": {
+   "kind": "guion",
+   "fecha": "2026-12-21",
+   "para": "Tomi",
+   "titulo": "EE.UU. le ganó a China como comprador de Argentina por un millón de dólares",
+   "noticia": "Según el INDEC, en noviembre Brasil siguió primero (US$1.116,94 M, +1,9%) y EE.UU. (US$981,65 M, +15,6%) pasó a China (US$980,49 M, -26,7%) por poco más de US$1 millón, por el crudo y por menos oleaginosas a China. Chile (+33,5%) y Vietnam (+99,3%) fueron los que más crecieron.",
+   "fuente": "https://www.newsdigitales.com/internacionales/353099-quien-le-compra-mas-a-la-argentina-y-como-estados-unidos-supero-a-china/",
+   "guion": "GANCHO: En noviembre, EE.UU. le ganó a China como comprador de Argentina. Por un millón de dólares.\n\n1. Brasil sigue primero: nos compró US$1.116,94 millones. (Texto: 1. Brasil)\n2. Pero segundo quedó EE.UU. con US$981,65 millones, 15,6% más que hace un año. (Texto: 2. EE.UU. +15,6%)\n3. China quedó tercera con US$980,49 millones, 26,7% menos, porque compró menos oleaginosas. A EE.UU. le vendimos más petróleo crudo. (Texto: 3. China -26,7%)\n4. Por lo tanto, los que más crecieron fueron otros: Chile +33,5% y Vietnam +99,3%. (Texto: Vietnam +99,3%)\n\nMI LECTURA: Todos miramos a China para comprar, pero para vender hay que mirar el mapa entero. Vietnam casi duplicó lo que nos compra y casi nadie habla de eso.\n\nCIERRE: ¿A qué país le venderías vos si pudieras exportar algo? Comentá.\n\nFUENTE: News Digitales, 21/12/2026 (datos INDEC)."
   },
   "sem-2026-10-26": {
    "carruseles": [
