@@ -3,6 +3,28 @@
   "items": [
     {
       "fecha": "2026-12-23",
+      "categoria": "Dólar",
+      "titulo": "Reservas en US$52.672 millones, máximo desde 2019, y mayorista en $1.629",
+      "resumen": "El dólar mayorista cerró el miércoles 23/12 en $1.629, $1 más que la rueda anterior y 0,3% arriba en la semana. El BCRA compró US$21 millones en el día y suma US$651 millones en diciembre. Las reservas brutas subieron US$567 millones a US$52.672 millones, el nivel más alto desde septiembre de 2019.",
+      "porque": "Un mayorista casi quieto antes de las fiestas da previsibilidad para pagar importaciones y liquidar exportaciones de fin de año.",
+      "claves": [
+        "El dólar mayorista cerró el miércoles 23/12 en $1.629",
+        "Las reservas brutas subieron US$567 millones a US$52.672 millones"
+      ],
+      "fuentes": [
+        {
+          "nombre": "BAE Negocios",
+          "url": "https://www.baenegocios.com/finanzas/el-dolar-cerro-la-semana-casi-sin-cambios-y-las-reservas-rozaron-los-usd-53-000-millones/",
+          "oficial": false
+        }
+      ],
+      "sector": "BCRA / Cambiario",
+      "urgencia": "Informativa",
+      "impacto": "Referencia del último día hábil de la semana para cotizar en pesos operaciones de comercio exterior.",
+      "agregado": "2026-12-23T19:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-23",
       "categoria": "Mundo",
       "titulo": "Panamá movió 9,34 millones de TEUs hasta noviembre y apunta a superar los 10 millones en 2026",
       "resumen": "El Sistema Portuario Nacional de Panamá movilizó 9.342.743 TEUs entre enero y noviembre de 2026, un 3,09% más que un año antes, según datos de la Autoridad Marítima de Panamá recopilados por la Cámara Marítima. Superar los 10 millones al cierre del año dependerá de diciembre. La aduana panameña ampliará su horario a 15 horas diarias en las cinco principales terminales desde febrero de 2027.",
