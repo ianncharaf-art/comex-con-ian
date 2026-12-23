@@ -1,15 +1,6 @@
 {
- "actualizado": "2026-12-22T12:14:26+00:00",
+ "actualizado": "2026-12-23T12:14:16+00:00",
  "items": {
-  "guion-2026-10-23-1": {
-   "fecha": "2026-10-23",
-   "fuente": "https://www.infobae.com/economia/2026/10/23/el-dolar-termino-la-semana-con-nuevo-record-nominal-tras-seis-alzas-consecutivas/",
-   "guion": "GANCHO: \"Hay como cinco dólares en Argentina. Si querés importar, el que te importa es uno solo.\"\n\n1. \"El viernes el mayorista cerró en 1.529,50 pesos. Sexta suba seguida y récord nominal.\" (en pantalla: Mayorista $1.529,50 · 6 subas seguidas)\n2. \"El mayorista es el que se usa para pagarle a un proveedor de afuera. El del Banco Nación, 1.550, es el que ves vos cuando comprás en el banco.\" (en pantalla: Importás → mayorista · Banco → $1.550)\n3. \"En la semana subió 0,8% y en todo el año 5,1%. No es un salto, es goteo.\" (en pantalla: +0,8% semana · +5,1% año)\n4. \"Por eso cuando calculás cuánto te sale traer algo, no uses el dólar de hoy pelado: dejale un margen por si se mueve entre que pedís y pagás.\" (en pantalla: dejá margen)\n\nTU LECTURA (una frase): cómo lo hacen en la empresa familiar cuando cotizan, sin dar números que no tengas.\n\nCIERRE: \"Guardalo para cuando hagas tu primera cuenta de importación.\"\n\nPerilla: profe canchero. Fuente para el caption: Infobae, 23/10/2026.",
-   "kind": "guion",
-   "noticia": "Mayorista $1.529,50 (+0,1%), sexta suba seguida y récord nominal; +0,8% en la semana y +5,1% en el año. BNA minorista $1.550.",
-   "para": "Tomi",
-   "titulo": "El dólar subió seis días seguidos. Te explico cuál es el que te importa si querés traer algo de afuera."
-  },
   "guion-2026-10-26-1": {
    "fecha": "2026-10-26",
    "fuente": "https://www.infobae.com/economia/2026/10/26/exportaciones-importaciones-acuerdos-y-desacuerdos-comercio-politica-e-ideologia-en-la-relacion-entre-argentina-y-brasil/",
@@ -819,6 +810,24 @@
    "noticia": "Según el INDEC, en noviembre Brasil siguió primero (US$1.116,94 M, +1,9%) y EE.UU. (US$981,65 M, +15,6%) pasó a China (US$980,49 M, -26,7%) por poco más de US$1 millón, por el crudo y por menos oleaginosas a China. Chile (+33,5%) y Vietnam (+99,3%) fueron los que más crecieron.",
    "fuente": "https://www.newsdigitales.com/internacionales/353099-quien-le-compra-mas-a-la-argentina-y-como-estados-unidos-supero-a-china/",
    "guion": "GANCHO: En noviembre, EE.UU. le ganó a China como comprador de Argentina. Por un millón de dólares.\n\n1. Brasil sigue primero: nos compró US$1.116,94 millones. (Texto: 1. Brasil)\n2. Pero segundo quedó EE.UU. con US$981,65 millones, 15,6% más que hace un año. (Texto: 2. EE.UU. +15,6%)\n3. China quedó tercera con US$980,49 millones, 26,7% menos, porque compró menos oleaginosas. A EE.UU. le vendimos más petróleo crudo. (Texto: 3. China -26,7%)\n4. Por lo tanto, los que más crecieron fueron otros: Chile +33,5% y Vietnam +99,3%. (Texto: Vietnam +99,3%)\n\nMI LECTURA: Todos miramos a China para comprar, pero para vender hay que mirar el mapa entero. Vietnam casi duplicó lo que nos compra y casi nadie habla de eso.\n\nCIERRE: ¿A qué país le venderías vos si pudieras exportar algo? Comentá.\n\nFUENTE: News Digitales, 21/12/2026 (datos INDEC)."
+  },
+  "guion-2026-12-22-1": {
+   "kind": "guion",
+   "fecha": "2026-12-22",
+   "para": "Graciela",
+   "titulo": "Se cayó la sesión: el acuerdo con EE.UU. quedó sin votar",
+   "noticia": "El oficialismo no reunió los 37 senadores necesarios y la sesión para votar el acuerdo comercial con EE.UU. (ARTI) se cayó. No dieron quórum el peronismo ni los tres senadores de Convicción Federal; la UCR dio libertad de acción. No hay nueva fecha; el Gobierno había pensado postergarlo hasta febrero.",
+   "fuente": "https://www.a24.com/politica/senado-se-postergo-la-sesion-tratar-el-acuerdo-comercial-eeuu-falta-quorum-n1628377",
+   "guion": "GANCHO: El acuerdo con EE.UU. que se votaba ayer no se votó. Y si estabas esperando para comprar, esto te importa.\n\n1. Para sesionar hacían falta 37 senadores, y no llegaron. (Texto: faltó quórum: 37)\n2. No dieron quórum el peronismo ni los tres senadores de Convicción Federal, y la UCR dejó libertad de acción. (Texto: sesión caída)\n3. Pero lo más importante: no hay fecha nueva. El Gobierno había pensado al principio dejarlo para febrero. (Texto: ¿febrero?)\n4. Por lo tanto, hoy las reglas para importar desde EE.UU. siguen siendo las mismas de siempre. (Texto: hoy no cambia nada)\n\nMI LECTURA: Yo no frenaría una compra esperando un acuerdo que ni siquiera tiene fecha. Se planifica con lo que rige hoy.\n\nCIERRE: ¿Estabas esperando este acuerdo para algo? Contame. Y seguime, que cuando haya fecha te aviso.\n\nFUENTE: A24, 22/12/2026."
+  },
+  "guion-2026-12-22-2": {
+   "kind": "guion",
+   "fecha": "2026-12-22",
+   "para": "Tomi",
+   "titulo": "La Aduana abre paquetes porque no encontró a quién avisarle",
+   "noticia": "La Dirección Regional Aduanera Noreste de ARCA abrió el 22/12, de 9 a 9:30, siete encomiendas retenidas en el depósito de la Aduana de Iguazú, bajo el artículo 123 del Código Aduanero. Como no pudo notificar a los remitentes en su domicilio, los citó por edicto en el Boletín Oficial del 18/12.",
+   "fuente": "https://lavozdecataratas.com/2026/12/22/la-aduana-de-iguazu-realizara-la-apertura-de-encomiendas-retenidas-durante-controles-aduaneros/",
+   "guion": "GANCHO: La Aduana abrió siete paquetes porque no pudo encontrar a sus dueños.\n\n1. Pasó en la Aduana de Iguazú: siete encomiendas retenidas en un control quedaron en el depósito. (Texto: 7 encomiendas retenidas)\n2. La Aduana intentó avisarles a los remitentes en su domicilio y no pudo. (Texto: no los encontraron)\n3. Por lo tanto los citó por edicto en el Boletín Oficial, que casi nadie lee, y el 22/12 abrió los paquetes. (Texto: aviso en el Boletín Oficial)\n4. Pero la lección sirve para cualquiera que recibe algo de afuera: si tu domicilio o tus datos están mal, te pueden avisar donde nunca vas a mirar. (Texto: tus datos, al día)\n\nMI LECTURA: Parece una pavada, pero tener el domicilio y el mail bien cargados es lo primero si vas a traer algo, aunque sea un paquete chico.\n\nCIERRE: ¿Alguna vez te quedó un paquete retenido? Contame qué pasó.\n\nFUENTE: La Voz de Cataratas, 22/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
