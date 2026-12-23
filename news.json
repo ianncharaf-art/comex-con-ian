@@ -2,6 +2,28 @@
   "actualizado": "2026-12-23",
   "items": [
     {
+      "fecha": "2026-12-23",
+      "categoria": "Mundo",
+      "titulo": "Panamá movió 9,34 millones de TEUs hasta noviembre y apunta a superar los 10 millones en 2026",
+      "resumen": "El Sistema Portuario Nacional de Panamá movilizó 9.342.743 TEUs entre enero y noviembre de 2026, un 3,09% más que un año antes, según datos de la Autoridad Marítima de Panamá recopilados por la Cámara Marítima. Superar los 10 millones al cierre del año dependerá de diciembre. La aduana panameña ampliará su horario a 15 horas diarias en las cinco principales terminales desde febrero de 2027.",
+      "porque": "Panamá es el gran centro de trasbordo para la carga que va y viene entre Asia, EE.UU. y la costa oeste de Sudamérica: más horas de aduana en sus terminales pueden acortar demoras en rutas que usan importadores argentinos.",
+      "claves": [
+        "9.342.743 TEUs entre enero y noviembre de 2026",
+        "ampliará su horario a 15 horas diarias en las cinco principales terminales desde febrero de 2027"
+      ],
+      "fuentes": [
+        {
+          "nombre": "MundoMaritimo",
+          "url": "http://www.mundomaritimo.cl/noticias/panama-proyecta-superar-los-10-millones-de-teus-movilizados-al-cierre-de-2026",
+          "oficial": false
+        }
+      ],
+      "sector": "Logística y Fletes",
+      "urgencia": "Informativa",
+      "impacto": "Contexto para quien trae o manda carga con trasbordo en Panamá: más volumen y más horario aduanero desde febrero.",
+      "agregado": "2026-12-23T11:58:00-03:00"
+    },
+    {
       "fecha": "2026-12-22",
       "categoria": "Mundo",
       "titulo": "La ONU reporta avances con Irán para un mecanismo de tránsito seguro por Ormuz, empezando por fertilizantes",
