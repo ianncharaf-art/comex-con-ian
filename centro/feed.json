@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T12:14:16+00:00",
+ "actualizado": "2026-12-24T12:14:07+00:00",
  "items": {
   "guion-2026-10-26-1": {
    "fecha": "2026-10-26",
@@ -828,6 +828,24 @@
    "noticia": "La Dirección Regional Aduanera Noreste de ARCA abrió el 22/12, de 9 a 9:30, siete encomiendas retenidas en el depósito de la Aduana de Iguazú, bajo el artículo 123 del Código Aduanero. Como no pudo notificar a los remitentes en su domicilio, los citó por edicto en el Boletín Oficial del 18/12.",
    "fuente": "https://lavozdecataratas.com/2026/12/22/la-aduana-de-iguazu-realizara-la-apertura-de-encomiendas-retenidas-durante-controles-aduaneros/",
    "guion": "GANCHO: La Aduana abrió siete paquetes porque no pudo encontrar a sus dueños.\n\n1. Pasó en la Aduana de Iguazú: siete encomiendas retenidas en un control quedaron en el depósito. (Texto: 7 encomiendas retenidas)\n2. La Aduana intentó avisarles a los remitentes en su domicilio y no pudo. (Texto: no los encontraron)\n3. Por lo tanto los citó por edicto en el Boletín Oficial, que casi nadie lee, y el 22/12 abrió los paquetes. (Texto: aviso en el Boletín Oficial)\n4. Pero la lección sirve para cualquiera que recibe algo de afuera: si tu domicilio o tus datos están mal, te pueden avisar donde nunca vas a mirar. (Texto: tus datos, al día)\n\nMI LECTURA: Parece una pavada, pero tener el domicilio y el mail bien cargados es lo primero si vas a traer algo, aunque sea un paquete chico.\n\nCIERRE: ¿Alguna vez te quedó un paquete retenido? Contame qué pasó.\n\nFUENTE: La Voz de Cataratas, 22/12/2026."
+  },
+  "guion-2026-12-22-3": {
+   "kind": "guion",
+   "fecha": "2026-12-22",
+   "para": "Graciela",
+   "titulo": "El acuerdo con EE.UU. tiene un lado que preocupa a la industria",
+   "noticia": "El diputado Juan Marino señaló que el acuerdo con EE.UU. llegó sin estudios de impacto y que su equipo identificó 33 plantas industriales de 29 empresas en cinco provincias y CABA que podrían enfrentar más competencia. Un documento entre senadores indica un cupo de hasta 10.000 vehículos por año sin arancel. Si se aprueba, entraría en vigor 60 días después del intercambio de notificaciones.",
+   "fuente": "https://www.lmneuquen.com/pais/sesion-el-senado-se-debate-el-acuerdo-estados-unidos-reparos-la-industria-n1265860",
+   "guion": "GANCHO: Si el acuerdo con EE.UU. sale, a algunos les baja el costo. Y a otros les aparece un competidor nuevo.\n\n1. Según un diputado, el acuerdo llegó sin estudios de impacto. Su equipo contó 33 plantas de 29 empresas que podrían tener más competencia. (Texto: 33 plantas expuestas)\n2. Están en cinco provincias y en CABA. (Texto: 5 provincias + CABA)\n3. Pero también hay un cupo: según un documento que circuló en el Senado, se podrían importar hasta 10.000 vehículos por año sin arancel. (Texto: 10.000 autos sin arancel)\n4. Por lo tanto, no es inmediato: si se aprueba, entra en vigor 60 días después de que los dos países se notifiquen. Y la sesión del martes se cayó. (Texto: +60 días)\n\nMI LECTURA: Todo acuerdo tiene ganadores y perdedores. Si importás, puede ser oportunidad; si fabricás algo parecido, es momento de hacer números.\n\nCIERRE: ¿Tu negocio gana o pierde si esto se aprueba? Contame. Guardalo para cuando vuelva al Senado.\n\nFUENTE: LM Neuquén, 22/12/2026."
+  },
+  "guion-2026-12-23-1": {
+   "kind": "guion",
+   "fecha": "2026-12-23",
+   "para": "Tomi",
+   "titulo": "Panamá movió más de 9 millones de contenedores en 11 meses",
+   "noticia": "El Sistema Portuario Nacional de Panamá movilizó 9.342.743 TEUs entre enero y noviembre de 2026, 3,09% más que un año antes. Superar los 10 millones al cierre del año depende de diciembre. La aduana panameña ampliará su horario a 15 horas diarias en las cinco principales terminales desde febrero de 2027.",
+   "fuente": "http://www.mundomaritimo.cl/noticias/panama-proyecta-superar-los-10-millones-de-teus-movilizados-al-cierre-de-2026",
+   "guion": "GANCHO: Si leés noticias de comercio y ves \"TEU\" y no entendés nada, este video es para vos.\n\n1. TEU es la medida de un contenedor de 20 pies. Uno de 40 cuenta como dos. (Texto: 1 TEU = contenedor de 20')\n2. Panamá movió 9.342.743 TEUs entre enero y noviembre, 3,09% más que el año pasado. (Texto: 9,34 millones de TEUs)\n3. Pero pasar los 10 millones en el año depende de cómo cierre diciembre. (Texto: ¿llega a 10 M?)\n4. Por lo tanto Panamá se prepara para más: desde febrero de 2027 su aduana va a atender 15 horas por día en las cinco terminales principales. (Texto: aduana 15 h/día)\n\nMI LECTURA: Cuando entendés una palabra como TEU, las noticias de puertos dejan de ser chino y empezás a ver por dónde se mueve la mercadería del mundo.\n\nCIERRE: ¿Qué otra palabra de comex querés que te explique? Comentala. Guardalo.\n\nFUENTE: MundoMarítimo, 23/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
