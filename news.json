@@ -1,6 +1,28 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "items": [
+    {
+      "fecha": "2026-12-25",
+      "categoria": "Mundo",
+      "titulo": "El petróleo cierra la semana casi plano: Brent US$90,80 pese a más ataques a buques",
+      "resumen": "El Brent subió 0,7% el jueves 24/12 y cerró en US$90,80 por barril; el WTI bajó 0,44% a US$80,93. En la semana, el Brent ganó 0,9%. Según Kpler, por Ormuz pasaron 11,9 millones de barriles diarios en los siete días al 22/12, cerca del 70% del nivel previo a la guerra, y la OMI registra 183 incidentes en el estrecho desde el 1/3.",
+      "porque": "Con el Brent cerca de US$90, el combustible y los fletes siguen caros para importar, y Argentina, que hoy exporta petróleo, cobra mejores precios por su crudo.",
+      "claves": [
+        "cerró en US$90,80 por barril",
+        "cerca del 70% del nivel previo a la guerra"
+      ],
+      "fuentes": [
+        {
+          "nombre": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Referencia para calcular recargos por combustible en fletes y para seguir el valor de las exportaciones energéticas argentinas.",
+      "agregado": "2026-12-25T07:58:00-03:00"
+    },
     {
       "fecha": "2026-12-24",
       "categoria": "Mundo",
@@ -862,74 +884,6 @@
       "urgencia": "Informativa",
       "impacto": "Para exportadores de agro, seguí los acuerdos de compras agrícolas EE.UU.-China; para importadores desde China, la tregua sigue vigente hasta el 10 de enero.",
       "agregado": "2026-12-16T07:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-15",
-      "categoria": "INDEC",
-      "titulo": "La inflación de noviembre fue 1,5%, la más baja del año",
-      "resumen": "El INDEC informó que la inflación de noviembre fue de 1,5%, contra 2,2% de octubre, la más baja del año. En los primeros once meses de 2026 acumula 28,3% y la variación interanual es de 31,9%. Las consultoras y el REM esperaban entre 1,6% y 1,8%.",
-      "porque": "Con inflación de 1,5% y un dólar que en noviembre subió menos, el costo en pesos de lo importado pierde menos frente a los precios internos: buen dato para revisar márgenes.",
-      "claves": [
-        "la inflación de noviembre fue de 1,5%",
-        "acumula 28,3%",
-        "buen dato para revisar márgenes"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/15/la-inflacion-en-noviembre-fue-de-15-y-acumulo-319-en-los-ultimos-doce-meses/",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Informativa",
-      "impacto": "Sirve para ajustar listas de precios: con 1,5% mensual, los aumentos de mercadería importada tienen menos margen para trasladarse.",
-      "agregado": "2026-12-15T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-15",
-      "categoria": "Dólar",
-      "titulo": "El BCRA compra US$101 millones y las reservas superan los US$50.000 millones; el mayorista baja a $1.625",
-      "resumen": "El BCRA compró US$101 millones, su mayor compra de diciembre, y acumula US$295 millones en el mes. Las reservas brutas subieron US$401 millones hasta US$50.133 millones. El dólar mayorista bajó $4 y cerró en $1.625, mientras el riesgo país subió a 978 puntos.",
-      "porque": "Con el BCRA volviendo a comprar y reservas por encima de US$50.000 millones, baja la presión sobre el tipo de cambio de corto plazo.",
-      "claves": [
-        "El BCRA compró US$101 millones",
-        "Las reservas brutas subieron US$401 millones hasta US$50.133 millones",
-        "cerró en $1.625"
-      ],
-      "fuentes": [
-        {
-          "nombre": "BAE Negocios",
-          "url": "https://www.baenegocios.com/finanzas/el-bcra-compro-usd-101-millones-y-las-reservas-superaron-los-usd-50-000-millones/",
-          "oficial": false
-        }
-      ],
-      "sector": "BCRA / Cambiario",
-      "urgencia": "Media",
-      "impacto": "El mayorista retrocede después de cinco subas; para pagos al exterior de esta semana, la referencia baja a $1.625.",
-      "agregado": "2026-12-15T19:58:00-03:00"
-    },
-    {
-      "fecha": "2026-12-15",
-      "categoria": "Mundo",
-      "titulo": "Trump y Xi se reúnen en el G20 con la tregua comercial a punto de vencer el 10 de enero",
-      "resumen": "Trump y Xi tenían previsto reunirse y cenar el martes en el G20 de Miami, sin grandes avances esperados según la Casa Blanca. La tregua comercial entre Estados Unidos y China vence el 10 de enero y Trump anticipó que se extenderá, aunque no hay acuerdo confirmado. El lunes Trump cerró acuerdos comerciales con India y Vietnam.",
-      "porque": "Si la tregua no se extiende, vuelven aranceles altos entre EE.UU. y China, lo que puede desviar mercadería china más barata a otros mercados, incluida la Argentina.",
-      "claves": [
-        "La tregua comercial entre Estados Unidos y China vence el 10 de enero",
-        "puede desviar mercadería china más barata a otros mercados"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Global Banking & Finance Review (Reuters)",
-          "url": "https://www.globalbankingandfinance.com/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry/",
-          "oficial": false
-        }
-      ],
-      "sector": "Mundo",
-      "urgencia": "Informativa",
-      "impacto": "Seguí qué pasa con la tregua antes del 10 de enero: si se rompe, pueden cambiar precios y fletes desde China.",
-      "agregado": "2026-12-15T19:58:00-03:00"
     }
   ]
 }
