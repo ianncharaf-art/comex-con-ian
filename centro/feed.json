@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T12:14:07+00:00",
+ "actualizado": "2026-12-25T12:14:04+00:00",
  "items": {
   "guion-2026-10-26-1": {
    "fecha": "2026-10-26",
@@ -846,6 +846,15 @@
    "noticia": "El Sistema Portuario Nacional de Panamá movilizó 9.342.743 TEUs entre enero y noviembre de 2026, 3,09% más que un año antes. Superar los 10 millones al cierre del año depende de diciembre. La aduana panameña ampliará su horario a 15 horas diarias en las cinco principales terminales desde febrero de 2027.",
    "fuente": "http://www.mundomaritimo.cl/noticias/panama-proyecta-superar-los-10-millones-de-teus-movilizados-al-cierre-de-2026",
    "guion": "GANCHO: Si leés noticias de comercio y ves \"TEU\" y no entendés nada, este video es para vos.\n\n1. TEU es la medida de un contenedor de 20 pies. Uno de 40 cuenta como dos. (Texto: 1 TEU = contenedor de 20')\n2. Panamá movió 9.342.743 TEUs entre enero y noviembre, 3,09% más que el año pasado. (Texto: 9,34 millones de TEUs)\n3. Pero pasar los 10 millones en el año depende de cómo cierre diciembre. (Texto: ¿llega a 10 M?)\n4. Por lo tanto Panamá se prepara para más: desde febrero de 2027 su aduana va a atender 15 horas por día en las cinco terminales principales. (Texto: aduana 15 h/día)\n\nMI LECTURA: Cuando entendés una palabra como TEU, las noticias de puertos dejan de ser chino y empezás a ver por dónde se mueve la mercadería del mundo.\n\nCIERRE: ¿Qué otra palabra de comex querés que te explique? Comentala. Guardalo.\n\nFUENTE: MundoMarítimo, 23/12/2026."
+  },
+  "guion-2026-12-25-1": {
+   "kind": "guion",
+   "fecha": "2026-12-25",
+   "para": "Graciela",
+   "titulo": "Atacan barcos y el petróleo casi no se mueve: por qué",
+   "noticia": "El Brent subió 0,7% el 24/12 y cerró en US$90,80; el WTI bajó 0,44% a US$80,93. En la semana el Brent ganó 0,9%. Según Kpler, por Ormuz pasaron 11,9 millones de barriles diarios en los siete días al 22/12, cerca del 70% del nivel previo a la guerra; la OMI registra 183 incidentes en el estrecho desde el 1/3.",
+   "fuente": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+   "guion": "GANCHO: Siguen atacando barcos en el Golfo y el petróleo casi no se movió en la semana. ¿Cómo puede ser?\n\n1. El Brent cerró en US$90,80 el barril y en toda la semana subió apenas 0,9%. (Texto: Brent US$90,80 · +0,9%)\n2. Pero los ataques no pararon: la OMI cuenta 183 incidentes en Ormuz desde el 1 de marzo. (Texto: 183 incidentes)\n3. Por lo tanto la clave es otra: según Kpler, por Ormuz ya pasan 11,9 millones de barriles por día, cerca del 70% de lo normal. (Texto: flujo al 70%)\n4. O sea, el mercado mira cuánto petróleo pasa, no cuántos titulares hay. (Texto: manda el flujo)\n\nMI LECTURA: Para el que importa, esto sirve para no asustarse con cada titular: lo que mueve el flete es si la mercadería pasa o no. Igual, yo pediría que la cotización diga hasta cuándo vale.\n\nCIERRE: ¿Notaste cambios en lo que te cotizan de flete este mes? Te leo.\n\nFUENTE: The National, 25/12/2026 (Kpler, OMI)."
   },
   "sem-2026-10-26": {
    "carruseles": [
