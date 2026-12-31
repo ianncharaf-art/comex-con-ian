@@ -1,42 +1,6 @@
 {
- "actualizado": "2026-12-26T11:33:48+00:00",
+ "actualizado": "2026-12-31T12:14:15+00:00",
  "items": {
-  "guion-2026-10-28-1": {
-   "fecha": "2026-10-28",
-   "fuente": "https://www.ambito.com/finanzas/por-tercera-rueda-al-hilo-el-bcra-no-compro-dolares-aunque-las-reservas-siguen-arriba-los-us50000-millones-n6339045",
-   "guion": "GANCHO: \"Tres días seguidos sin que el Banco Central compre un dólar. Y el mayorista, otra vez en récord.\"\n\n1. \"El mayorista cerró en 1.542 pesos, cuatro más que el día anterior. Es el valor nominal más alto hasta ahora.\" (en pantalla: Mayorista $1.542 · récord)\n2. \"El Central, que compraba todos los días, frenó: tres ruedas sin comprar. En octubre lleva 1.252 millones.\" (en pantalla: BCRA: 3 días sin comprar · US$1.252 M en octubre)\n3. \"Su promedio por día bajó a 66 millones, cuando en la primera quincena pasaba los 80.\" (en pantalla: US$80 M → US$66 M por día)\n4. \"Las reservas igual siguen arriba de los 50 mil millones: 50.601.\" (en pantalla: Reservas US$50.601 M)\n\nTU LECTURA (una frase): qué hace un importador cuando ve esto, por ejemplo cotizar con margen o adelantar pagos, según cómo lo manejan en la familia.\n\nCIERRE: \"¿Vos cotizás con el dólar de hoy o le dejás margen? Contame.\"\n\nPerilla: directo. Fuente para el caption: Ámbito, 28/10/2026.",
-   "kind": "guion",
-   "noticia": "Mayorista $1.542 (+$4), nuevo récord nominal. El BCRA no compró por tercera rueda: US$1.252 M en octubre, promedio diario US$66 M (más de US$80 M en la primera quincena). Reservas US$50.601 M (+US$21 M).",
-   "para": "Graciela",
-   "titulo": "El Banco Central dejó de comprar dólares tres días seguidos. Si importás, mirá esto."
-  },
-  "guion-2026-10-29-1": {
-   "fecha": "2026-10-29",
-   "fuente": "https://aceroyroca.com/2026/10/29/noticias-arca-exportacion-minerales-procesados/",
-   "guion": "GANCHO: \"Salió una resolución nueva de ARCA. Si exportás, mirá esto en 40 segundos.\"\n\n1. \"Es la Resolución General 5917 de este año y toca a quienes exportan minerales.\" (en pantalla: RG 5917/2026 · exportación de minerales)\n2. \"Antes, si el mineral salía de una mina, la exportación se registraba sí o sí en la aduana de esa zona, aunque se refinara en otra provincia.\" (en pantalla: antes: aduana de la mina)\n3. \"Ahora, si se funde y se refina en otra provincia, se puede registrar en cualquier aduana habilitada del país.\" (en pantalla: ahora: cualquier aduana habilitada)\n4. \"Lo que no cambia: tenés que poder seguir el material de punta a punta, tomar muestras y demostrar de dónde salió.\" (en pantalla: sigue: trazabilidad · muestras · origen)\n\nTU LECTURA (una frase): esto va en línea con otras simplificaciones de ARCA para el comercio exterior; si no exportás minerales no te toca, pero muestra hacia dónde van los cambios.\n\nCIERRE: \"¿Querés que te cuente cada resolución de ARCA que salga? Seguime y guardalo.\"\n\nPerilla: directo. Fuente para el caption: Acero y Roca, 29/10/2026, sobre la RG 5917/2026 de ARCA.",
-   "kind": "guion",
-   "noticia": "RG 5917/2026 de ARCA: los minerales que se funden y refinan en plantas de otra provincia o distrito aduanero se pueden registrar para exportar en cualquier aduana habilitada, no solo en la de la mina. Se mantienen trazabilidad, muestras y prueba de origen.",
-   "para": "Graciela",
-   "titulo": "ARCA cambió dónde se registran algunas exportaciones. Te cuento a quién le toca."
-  },
-  "guion-2026-10-29-2": {
-   "fecha": "2026-10-29",
-   "fuente": "https://www.ambito.com/finanzas/el-bcra-volvio-comprar-dolares-luego-3-ruedas-intervenciones-pero-las-reservas-bajaron-casi-us450-millones-n6339503",
-   "guion": "GANCHO: \"El Banco Central volvió a comprar dólares. Y aun así las reservas bajaron.\"\n\n1. \"Después de tres días sin comprar, el Central compró 47 millones. En octubre lleva 1.299 millones.\" (en pantalla: +US$47 M · octubre US$1.299 M)\n2. \"El mayorista aflojó 3 pesos y cerró en 1.539, abajo del récord de 1.542.\" (en pantalla: mayorista $1.539)\n3. \"Pero las reservas cayeron unos 447 millones y quedaron en 50.154 millones.\" (en pantalla: reservas -US$447 M)\n4. \"Y el 5 de noviembre hay que pagarle al FMI unos 877 millones de intereses.\" (en pantalla: FMI 5/11 · US$877 M)\n\nTU LECTURA (una frase): qué mirás vos de estos números antes de cerrar un pago a un proveedor, según cómo lo manejan en la empresa familiar.\n\nCIERRE: \"¿Seguís el dólar todos los días o solo cuando tenés que pagar? Contame.\"\n\nPerilla: directo. Fuente para el caption: Ámbito y BAE Negocios, 29/10/2026.",
-   "kind": "guion",
-   "noticia": "El BCRA compró US$47 M y suma US$1.299 M en octubre. Mayorista $1.539 (-$3); BNA $1.560. Reservas brutas -US$447 M, a US$50.154 M. Pago de intereses al FMI de unos US$877 M el 5/11.",
-   "para": "Graciela",
-   "titulo": "El Central volvió a comprar dólares, pero las reservas bajaron. Te explico."
-  },
-  "guion-2026-10-30-1": {
-   "fecha": "2026-10-30",
-   "fuente": "https://www.noticiasnqn.com.ar/noticias/2026/10/30/358854-el-dolar-oficial-acumulo-tres-semanas-de-subas-pero-avanzo-menos-que-los-precios-en-octubre",
-   "guion": "GANCHO: \"En octubre el dólar subió menos que los precios. Y eso cambia la cuenta de lo importado.\"\n\n1. \"El mayorista cerró octubre en 1.534 pesos. En todo el mes subió 17 pesos: 1,1%.\" (en pantalla: $1.534 · octubre +1,1%)\n2. \"Las consultoras estiman que la inflación del mes fue de entre 1,8% y 2%.\" (en pantalla: inflación estimada 1,8% a 2%)\n3. \"O sea: lo que se produce acá subió más que el dólar con el que se paga lo de afuera.\" (en pantalla: precios > dólar)\n4. \"Por eso, en términos reales, traer algo de afuera quedó un poco más barato que el mes pasado.\" (en pantalla: lo importado, relativamente más barato)\n\nTU LECTURA (una frase): por qué esto te sirve para decidir si conviene comprar acá o traerlo, siempre haciendo la cuenta completa.\n\nCIERRE: \"Guardalo y comentá qué producto querés que calcule.\"\n\nPerilla: profe canchero. Fuente para el caption: Noticias NQN y Ámbito, 30/10/2026.",
-   "kind": "guion",
-   "noticia": "Mayorista cerró el 30/10 en $1.534 (récord previo $1.542). En octubre subió $17 (1,1%); consultoras estiman inflación de 1,8% a 2%. BNA $1.560. BCRA: compras netas US$1.299 M en octubre.",
-   "para": "Tomi",
-   "titulo": "En octubre el dólar subió menos que los precios. Qué significa para lo importado."
-  },
   "guion-2026-11-02-1": {
    "fecha": "2026-11-02",
    "fuente": "https://www.0223.com.ar/nota/2026-11-2-17-34-0-el-dolar-mayorista-salto-cerca-de-los-1-550-en-el-inicio-de-noviembre-y-se-sostuvo-la-presion-cambiaria",
@@ -837,6 +801,24 @@
    "noticia": "El Brent subió 0,7% el 24/12 y cerró en US$90,80; el WTI bajó 0,44% a US$80,93. En la semana el Brent ganó 0,9%. Según Kpler, por Ormuz pasaron 11,9 millones de barriles diarios en los siete días al 22/12, cerca del 70% del nivel previo a la guerra; la OMI registra 183 incidentes en el estrecho desde el 1/3.",
    "fuente": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
    "guion": "GANCHO: Siguen atacando barcos en el Golfo y el petróleo casi no se movió en la semana. ¿Cómo puede ser?\n\n1. El Brent cerró en US$90,80 el barril y en toda la semana subió apenas 0,9%. (Texto: Brent US$90,80 · +0,9%)\n2. Pero los ataques no pararon: la OMI cuenta 183 incidentes en Ormuz desde el 1 de marzo. (Texto: 183 incidentes)\n3. Por lo tanto la clave es otra: según Kpler, por Ormuz ya pasan 11,9 millones de barriles por día, cerca del 70% de lo normal. (Texto: flujo al 70%)\n4. O sea, el mercado mira cuánto petróleo pasa, no cuántos titulares hay. (Texto: manda el flujo)\n\nMI LECTURA: Para el que importa, esto sirve para no asustarse con cada titular: lo que mueve el flete es si la mercadería pasa o no. Igual, yo pediría que la cotización diga hasta cuándo vale.\n\nCIERRE: ¿Notaste cambios en lo que te cotizan de flete este mes? Te leo.\n\nFUENTE: The National, 25/12/2026 (Kpler, OMI)."
+  },
+  "guion-2026-12-30-1": {
+   "kind": "guion",
+   "fecha": "2026-12-30",
+   "para": "Graciela",
+   "titulo": "El dólar subió 12% en 2026 y la inflación más del doble",
+   "noticia": "El mayorista cerró 2026 en $1.630, con suba anual de 12,03%, frente a una inflación de 28,3% hasta noviembre. El BCRA compró más de US$17.000 millones en el año, el segundo mayor saldo desde la convertibilidad. Las reservas cayeron US$2.416 millones el último día, a US$50.359 millones (preliminar), por movimientos de fin de mes.",
+   "fuente": "https://www.baenegocios.com/finanzas/el-dolar-cerro-2026-con-una-suba-del-12-menos-de-la-mitad-de-la-inflacion/",
+   "guion": "GANCHO: En 2026 el dólar subió 12%. Los precios, más del doble. Si importás, esto te cambia la cuenta.\n\n1. El mayorista cerró el año en $1.630, con una suba de 12,03%. (Texto: dólar +12%)\n2. Pero la inflación hasta noviembre fue de 28,3%. (Texto: inflación 28,3%)\n3. Por lo tanto, traer algo de afuera se abarató comparado con lo que sale hacerlo o comprarlo acá. Y eso trae más competencia. (Texto: importar, relativamente más barato)\n4. Además, el Banco Central compró más de US$17.000 millones en el año, el segundo mayor saldo desde la convertibilidad. (Texto: BCRA +US$17.000 M)\n\nMI LECTURA: Con el dólar quieto gana el que calcula bien y vende rápido, porque no sos el único que lo está trayendo. Yo arrancaría 2027 revisando márgenes, no solo precios.\n\nCIERRE: ¿Notaste más competencia en tu rubro este año? Contame. Y guardalo para tus cuentas de enero.\n\nFUENTE: BAE Negocios, 30/12/2026."
+  },
+  "guion-2026-12-31-1": {
+   "kind": "guion",
+   "fecha": "2026-12-31",
+   "para": "Tomi",
+   "titulo": "El petróleo cierra 2026 con la mayor suba en cinco años",
+   "noticia": "El Brent subió 4,3% a US$87,96 y el WTI 4,6% a US$79,86 el 31/12, tras un informe del New York Times de que Trump evalúa nuevos ataques contra Irán. El Brent cierra 2026 con una suba cercana al 45%, la mayor en cinco años. El ejército iraní dijo que 13 buques golpearon minas al este de Ormuz en dos noches.",
+   "fuente": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years",
+   "guion": "GANCHO: El petróleo subió casi 45% en 2026. Y eso lo pagás aunque nunca hayas comprado un barril.\n\n1. El último día del año el Brent saltó 4,3% y cerró en US$87,96. (Texto: Brent US$87,96)\n2. En todo 2026 subió cerca de 45%, la mayor suba en cinco años. (Texto: +45% en el año)\n3. Pero no es solo un número de la tele: los barcos y los camiones que mueven tu mercadería funcionan con combustible. (Texto: combustible = flete)\n4. Por lo tanto, cuando el petróleo se mueve así, el flete y los recargos pueden moverse también (chequear con tu forwarder). (Texto: ¿sube el flete?)\n\nMI LECTURA: Para el que arranca, aprender a mirar el petróleo es como mirar el pronóstico antes de salir: no lo controlás, pero te prepara.\n\nCIERRE: ¿Sabías que el petróleo pega en lo que pagás de flete? Guardalo.\n\nFUENTE: Euronews, 31/12/2026."
   },
   "sem-2026-10-26": {
    "carruseles": [
