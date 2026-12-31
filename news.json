@@ -3,6 +3,28 @@
   "items": [
     {
       "fecha": "2026-12-31",
+      "categoria": "Exportación",
+      "titulo": "Desde el 1/1 bajan las retenciones a granos y suben 32,53% las multas de ARCA",
+      "resumen": "Desde el 1 de enero de 2027 empieza la baja gradual de derechos de exportación: maíz y sorgo pasan a 8,25% y girasol a 4,25%, y la soja baja mes a mes desde el 24% actual hasta 21% en diciembre de 2027. Además, por la RG 5924/2026 de ARCA, las multas por infracciones de la Ley 11.683 (declaraciones juradas, regímenes de información, registración) suben 32,53%.",
+      "porque": "Exportadores de granos cobran un poco más por tonelada desde enero, y cualquier empresa con infracciones formales impagas pagará la multa con el ajuste: conviene regularizar.",
+      "claves": [
+        "maíz y sorgo pasan a 8,25% y girasol a 4,25%",
+        "las multas por infracciones de la Ley 11.683 (declaraciones juradas, regímenes de información, registración) suben 32,53%"
+      ],
+      "fuentes": [
+        {
+          "nombre": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/impuestos-multas-y-transporte-lo-que-cambia-en-la-economia-a-partir-de-manana-nid31122026/",
+          "oficial": false
+        }
+      ],
+      "sector": "ARCA / Aduana",
+      "urgencia": "Alta",
+      "impacto": "Quien exporta granos debe recalcular márgenes con las nuevas alícuotas desde el 1/1; quien tenga deberes formales pendientes con ARCA, ponerse al día antes de que se aplique el aumento.",
+      "agregado": "2026-12-31T11:58:00-03:00"
+    },
+    {
+      "fecha": "2026-12-31",
       "categoria": "Mundo",
       "titulo": "El petróleo salta más de 4% el último día del año: Brent US$87,96",
       "resumen": "El Brent subió 4,3% a US$87,96 y el WTI 4,6% a US$79,86 el jueves 31/12, tras un informe del New York Times según el cual Trump evalúa una nueva ronda de ataques contra Irán. El Brent cierra 2026 con una suba cercana al 45%, la mayor en cinco años. El ejército iraní dijo además que 13 buques golpearon minas al este de Ormuz en dos noches.",
