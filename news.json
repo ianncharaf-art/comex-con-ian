@@ -2,6 +2,28 @@
   "actualizado": "2027-01-01",
   "items": [
     {
+      "fecha": "2027-01-01",
+      "categoria": "Mundo",
+      "titulo": "Primer ataque del año: explosión en un petrolero frente a Sohar, Omán",
+      "resumen": "Según UKMTO, un petrolero reportó una explosión en su banda de babor por un proyectil no identificado, unas 9 millas náuticas al norte del puerto de Sohar, en el golfo de Omán, fuera del estrecho de Ormuz. No hubo víctimas reportadas; los daños y el buque no fueron informados y nadie reclamó el ataque.",
+      "porque": "Los ataques siguen en 2027 y en fondeaderos fuera de Ormuz, así que los recargos de riesgo de guerra en fletes y seguros no tienen fecha de salida.",
+      "claves": [
+        "unas 9 millas náuticas al norte del puerto de Sohar",
+        "los recargos de riesgo de guerra en fletes y seguros no tienen fecha de salida"
+      ],
+      "fuentes": [
+        {
+          "nombre": "The Defense Post",
+          "url": "https://thedefensepost.com/2027/01/01/projectile-causes-explosion-on-tanker-off-omans-sohar-ukmto-says/",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Informativa",
+      "impacto": "Quien cotiza fletes desde Medio Oriente o Asia debe seguir contando con recargos por riesgo en enero.",
+      "agregado": "2027-01-01T19:58:00-03:00"
+    },
+    {
       "fecha": "2026-12-31",
       "categoria": "Exportación",
       "titulo": "Desde el 1/1 bajan las retenciones a granos y suben 32,53% las multas de ARCA",
