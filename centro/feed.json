@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T12:14:15+00:00",
+ "actualizado": "2027-01-01T12:14:21+00:00",
  "items": {
   "guion-2026-11-02-1": {
    "fecha": "2026-11-02",
@@ -820,120 +820,14 @@
    "fuente": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years",
    "guion": "GANCHO: El petróleo subió casi 45% en 2026. Y eso lo pagás aunque nunca hayas comprado un barril.\n\n1. El último día del año el Brent saltó 4,3% y cerró en US$87,96. (Texto: Brent US$87,96)\n2. En todo 2026 subió cerca de 45%, la mayor suba en cinco años. (Texto: +45% en el año)\n3. Pero no es solo un número de la tele: los barcos y los camiones que mueven tu mercadería funcionan con combustible. (Texto: combustible = flete)\n4. Por lo tanto, cuando el petróleo se mueve así, el flete y los recargos pueden moverse también (chequear con tu forwarder). (Texto: ¿sube el flete?)\n\nMI LECTURA: Para el que arranca, aprender a mirar el petróleo es como mirar el pronóstico antes de salir: no lo controlás, pero te prepara.\n\nCIERRE: ¿Sabías que el petróleo pega en lo que pagás de flete? Guardalo.\n\nFUENTE: Euronews, 31/12/2026."
   },
-  "sem-2026-10-26": {
-   "carruseles": [
-    {
-     "caption": "Si llegaste hasta acá, ya sabés de qué va esta cuenta. Comentá qué producto querés que calcule primero 👇",
-     "destacada": "Empezá acá · fijalo primero en el perfil",
-     "pilar": "Vida de pibe de 18 que emprende + Boppa",
-     "slides": [
-      "Portada: foto tuya + \"Tengo 18 y soy tercera generación de importadores\"",
-      "Mi abuelo arrancó a importar. Mi viejo siguió. Yo crecí entre cajas y contenedores.",
-      "Estudio Comercio Internacional, así que ahora le pongo nombre a lo que vi toda la vida.",
-      "Acá te explico cuánto cuesta traer cualquier cosa, qué cambia en el comex y lo que nadie te cuenta.",
-      "Lo que no vas a ver: cursos, lujo ni humo. Números reales y errores reales.",
-      "Seguime y comentá qué producto querés que calcule primero. *Link en mi bio* para entrar y registrarte."
-     ],
-     "titulo": "Quién soy en 6 slides"
-    },
-    {
-     "caption": "Todos miran el precio de fábrica. El costo real aparece después. ¿Cuál de estos no sabías? Guardalo 📌",
-     "destacada": "¿Cuánto cuesta? · fijalo segundo",
-     "pilar": "Comercio exterior simple",
-     "slides": [
-      "Portada: \"El precio del proveedor NO es lo que te cuesta\"",
-      "1. Flete internacional: barco o avión, hasta el puerto de acá.",
-      "2. Seguro: protege la carga en el viaje.",
-      "3. Derechos de importación: dependen de la posición arancelaria (NCM) del producto.",
-      "4. Tasa de estadística e IVA + percepciones al despachar.",
-      "5. Despachante de aduana: sus honorarios.",
-      "6. Depósito fiscal y gastos en puerto mientras se libera la carga.",
-      "7. Flete interno: del puerto hasta tu depósito.",
-      "Guardalo antes de pedir tu primera cotización. Calculalo con el *link de mi bio*."
-     ],
-     "titulo": "Los costos que nadie te cuenta cuando importás"
-    },
-    {
-     "caption": "Si un proveedor te pasa un precio sin decir el incoterm, no sabés qué estás pagando. Guardalo 🍕",
-     "destacada": "Glosario",
-     "pilar": "Comercio exterior simple",
-     "slides": [
-      "Portada: \"3 palabras que tenés que saber antes de pedir un precio\"",
-      "EXW: vas vos a buscar la pizza al local. Todo el viaje corre por tu cuenta.",
-      "FOB: el local te la deja en la moto del delivery. Desde ahí, el envío lo pagás vos.",
-      "CIF: la pizza llega a la puerta de tu edificio con envío y seguro pagos. Subirla es cosa tuya.",
-      "Mismo producto, tres precios distintos. Siempre preguntá cuál te están pasando.",
-      "Guardalo para tu primera cotización. ¿Te explico DDP en el próximo? *Link en mi bio* para entrar."
-     ],
-     "titulo": "FOB, CIF y EXW explicados con un delivery de pizza"
-    }
-   ],
-   "desde": "2026-10-26",
-   "foco": "Semana 0: dejar la cuenta lista antes de arrancar el plan de noviembre",
-   "hasta": "2026-11-01",
-   "kind": "semana",
-   "perfil": [
-    {
-     "detalle": "Configuración > Tipo de cuenta > Cambiar a cuenta profesional > Creador. Categoría: \"Educación\" o \"Creador digital\". Te da estadísticas y botones.",
-     "titulo": "Instagram: pasá a cuenta profesional de creador"
-    },
-    {
-     "detalle": "Campo Nombre (no el usuario): \"Ian Charaf | Comercio exterior\". Ese campo aparece en la búsqueda, el usuario sigue siendo @iancharaf7.",
-     "titulo": "Instagram: nombre buscable"
-    },
-    {
-     "detalle": "18 años · 3ra generación de importadores 📦\nEstudio Comercio Internacional 🎓\nTe explico cuánto cuesta traer cualquier cosa 🌎\n👇 Calculadora y noticias gratis\nLink: comex-con-ian.vercel.app",
-     "titulo": "Instagram: bio"
-    },
-    {
-     "detalle": "Nombre: \"Ian | Comercio exterior\"\nBio (80 caracteres): \"3ra generación de importadores 📦 Te digo cuánto cuesta traerlo\"\nLink: si TikTok te deja ponerlo, el de tu web.",
-     "titulo": "TikTok: nombre y bio"
-    },
-    {
-     "detalle": "Cara clara, fondo simple. Si podés, con cajas o un contenedor atrás.",
-     "titulo": "Foto de perfil igual en las dos"
-    },
-    {
-     "detalle": "1. Empezá acá: carrusel \"Quién soy\" + video #1\n2. ¿Cuánto cuesta?: todos los episodios de la serie\n3. Noticias: lo que cambió cada semana\n4. Glosario: FOB, CIF, NCM, despachante...\n5. Preguntas: tus respuestas de los domingos\nTapas: fondo negro, ícono dorado, mismo estilo que tu web.",
-     "titulo": "Destacadas de Instagram (5)"
-    },
-    {
-     "detalle": "Instagram: 1) carrusel \"Quién soy\", 2) carrusel \"Costos que nadie te cuenta\", 3) tu mejor video del mes.\nTikTok: 1) video #1 \"Por qué empecé\", 2) el primer \"Cuánto cuesta traerlo\", 3) el video con más vistas.",
-     "titulo": "Fijados"
-    },
-    {
-     "detalle": "Cuando te aparezca la opción, armá una por serie: \"¿Cuánto cuesta traerlo?\", \"Qué cambió\", \"Familia de importadores\".",
-     "titulo": "TikTok: listas de reproducción"
-    }
-   ],
-   "stories": [
-    {
-     "detalle": "Opciones: Cuánto cuesta traer algo / Cómo funciona la aduana. Usá la respuesta para el primer video del martes.",
-     "titulo": "Lunes: encuesta \"¿Qué querés que explique primero?\""
-    },
-    {
-     "detalle": "Las mejores van al domingo de \"Preguntas de la semana\".",
-     "titulo": "Miércoles: caja de preguntas \"Preguntame lo que quieras de importar\""
-    },
-    {
-     "detalle": "Foto de 3 productos de tu casa, encuesta en cada uno, respuesta en la story siguiente.",
-     "titulo": "Viernes: \"Adiviná: ¿importado o nacional?\""
-    },
-    {
-     "detalle": "Tu setup, cuántos videos grabaste, \"mañana arranca\". Genera expectativa.",
-     "titulo": "Domingo: detrás de escena de la tanda"
-    }
-   ],
-   "videos": [
-    {
-     "dia": "Dom 1/11",
-     "fecha": "2026-11-01",
-     "guion": "Ya están en el tablero con fecha. Grabá en el mismo lugar, misma ropa o 2 cambios. Orden: el #1 \"Por qué empecé\" primero, que es el que vas a fijar.",
-     "para": "Los dos",
-     "pilar": "Vida de pibe de 18 que emprende + Boppa",
-     "titulo": "Grabar la tanda 1 (videos 1 a 10 del plan)"
-    }
-   ]
+  "guion-2026-12-31-2": {
+   "kind": "guion",
+   "fecha": "2026-12-31",
+   "para": "Graciela",
+   "titulo": "Arrancó 2027: bajan retenciones a granos y suben 32,53% las multas de ARCA",
+   "noticia": "Desde el 1/1/2027 empieza la baja gradual de derechos de exportación: maíz y sorgo a 8,25%, girasol a 4,25%, y la soja baja mes a mes del 24% al 21% en diciembre de 2027. Por la RG 5924/2026 de ARCA, las multas por infracciones de la Ley 11.683 (declaraciones juradas, regímenes de información, registración) suben 32,53%.",
+   "fuente": "https://www.lanacion.com.ar/economia/impuestos-multas-y-transporte-lo-que-cambia-en-la-economia-a-partir-de-manana-nid31122026/",
+   "guion": "GANCHO: Empezó 2027 con dos cambios: uno alivia al que exporta, el otro castiga al que se olvida de un papel.\n\n1. Bajan las retenciones: maíz y sorgo pasan a 8,25% y girasol a 4,25%. (Texto: maíz 8,25% · girasol 4,25%)\n2. La soja baja de a poco, mes a mes, del 24% actual hasta 21% en diciembre de 2027. (Texto: soja 24% → 21%)\n3. Pero ARCA también subió 32,53% las multas por infracciones formales: declaraciones juradas, regímenes de información y registración. (Texto: multas +32,53%)\n4. Por lo tanto, presentar algo tarde o mal ahora sale más caro. (Texto: el papel tarde, más caro)\n\nMI LECTURA: Lo de las retenciones es para el campo, pero lo de las multas nos toca a todos. Yo arrancaría el año preguntándole al contador qué vence en enero.\n\nCIERRE: Guardalo y mandáselo a quien te lleva los números.\n\nFUENTE: La Nación, 31/12/2026 (RG 5924/2026 de ARCA)."
   },
   "sem-2026-11-02": {
    "carruseles": [
