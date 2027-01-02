@@ -4,6 +4,28 @@
     {
       "fecha": "2027-01-02",
       "categoria": "Mundo",
+      "titulo": "Qatar vacía sus puertos de GNL y Omán saca buques de Sohar tras la amenaza iraní",
+      "resumen": "QatarEnergy suspendió las operaciones portuarias y ordenó a todos los buques, incluidos los de petróleo y gas, salir de inmediato de Ras Laffan y Mesaieed. Según Reuters, citado por Iran International, el puerto omaní de Sohar ordenó a los barcos moverse a aguas internacionales, Irak suspendió la carga de crudo en una plataforma marina y varias navieras cancelaron salidas.",
+      "porque": "Ras Laffan es uno de los mayores puertos de GNL del mundo: su cierre presiona el precio del gas y de los fertilizantes nitrogenados, y suma demoras para toda carga con origen o destino en el Golfo.",
+      "claves": [
+        "ordenó a todos los buques, incluidos los de petróleo y gas, salir de inmediato de Ras Laffan y Mesaieed",
+        "presiona el precio del gas y de los fertilizantes nitrogenados"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Iran International (Reuters)",
+          "url": "https://www.iranintl.com/en/202701021584",
+          "oficial": false
+        }
+      ],
+      "sector": "Mundo",
+      "urgencia": "Media",
+      "impacto": "Quien importa urea, GNL o insumos del Golfo debe prever subas de precio y reprogramaciones de embarques en enero.",
+      "agregado": "2027-01-02T11:58:00-03:00"
+    },
+    {
+      "fecha": "2027-01-02",
+      "categoria": "Mundo",
       "titulo": "Irán prohíbe a los petroleros atracar en terminales del Golfo y del golfo de Omán",
       "resumen": "Según un comunicado de la Guardia Revolucionaria difundido por IRNA, desde las 17:00 hora de Teherán del sábado 2/1 Irán prohíbe que los petroleros atraquen en terminales del Golfo y del golfo de Omán, y considerará a los puertos y buques que no cumplan \"objetivos legítimos\". El anuncio llega tras nuevos ataques de EE.UU. e Israel contra Irán; según Kpler, por Ormuz pasaban 10,9 millones de barriles diarios en la semana al 29/12, casi dos tercios del nivel previo a la guerra.",
       "porque": "Es la escalada más fuerte en semanas: amenaza las cargas en puertos como Fujairah o Sohar que sostenían las exportaciones del Golfo, y puede volver a disparar el petróleo, los fletes y los seguros.",
