@@ -1,15 +1,6 @@
 {
- "actualizado": "2027-01-01T12:14:21+00:00",
+ "actualizado": "2027-01-02T11:33:48+00:00",
  "items": {
-  "guion-2026-11-02-1": {
-   "fecha": "2026-11-02",
-   "fuente": "https://www.0223.com.ar/nota/2026-11-2-17-34-0-el-dolar-mayorista-salto-cerca-de-los-1-550-en-el-inicio-de-noviembre-y-se-sostuvo-la-presion-cambiaria",
-   "guion": "GANCHO: \"Primer día de noviembre y el dólar ya saltó. Pero no el que vos mirás.\"\n\n1. \"Vos mirás el del banco: en el Nación subió 5 pesos y quedó en 1.565, igual que el blue.\" (en pantalla: Banco Nación $1.565 = blue $1.565)\n2. \"El que importa para traer cosas de afuera es el mayorista: subió 11,50 y cerró en 1.545,50.\" (en pantalla: mayorista $1.545,50 · +0,8%)\n3. \"Con ese dólar se le paga al proveedor de afuera. Si sube, lo que traés te sale más en pesos.\" (en pantalla: al proveedor le pagás al mayorista)\n4. \"Igual está lejos del techo de la banda, 1.954,48: todavía queda un 26,5% de margen.\" (en pantalla: techo de la banda $1.954,48 · falta 26,5%)\n\nTU LECTURA (una frase): por qué antes de importar mirás el mayorista y no el blue.\n\nCIERRE: \"Guardalo: la próxima vez que alguien te diga 'subió el dólar', preguntale cuál.\"\n\nPerilla: profe canchero. Fuente para el caption: 0223 y El Cronista, 2/11/2026.",
-   "kind": "guion",
-   "noticia": "Primera rueda de noviembre: mayorista +$11,50 (0,8%), cierre $1.545,50, 26,5% abajo del techo de la banda ($1.954,48). BNA +$5, a $1.565, igual que el blue. CCL $1.656,65 (brecha 7,2%).",
-   "para": "Tomi",
-   "titulo": "Noviembre arrancó y el dólar ya saltó. Te explico qué es ese dólar y por qué te importa."
-  },
   "guion-2026-11-03-1": {
    "fecha": "2026-11-03",
    "fuente": "https://www.infobae.com/economia/2026/11/03/nueva-banda-cambiaria-hasta-que-precio-puede-subir-el-dolar-en-noviembre-sin-que-intervenga-el-bcra/",
@@ -2889,6 +2880,224 @@
     {
      "titulo": "Limpiá la grilla para enero",
      "detalle": "Archivá (no borres) los posts de prueba o que no tienen que ver con comex, así el que entra a tu perfil por primera vez ve solo lo que sos ahora. Todavía no hay métricas cargadas en el Centro: subí las de diciembre y ajustamos con números."
+    }
+   ]
+  },
+  "sem-2027-01-04": {
+   "kind": "semana",
+   "desde": "2027-01-04",
+   "hasta": "2027-01-10",
+   "foco": "Primera semana completa de 2027: proteger la plata del que arranca (fallados, estafas, proveedor barato) y seguir Ormuz por el flete.",
+   "videos": [
+    {
+     "dia": "Lun 4/1",
+     "titulo": "Lo que nadie te cuenta de vender productos importados: la atención al cliente.",
+     "para": "Tomi",
+     "pilar": "Opinión",
+     "fecha": "2027-01-04",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Opinión · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «LO QUE NADIE TE CUENTA»\n\n[0-3 s · GANCHO] Lo que nadie te cuenta de vender productos importados: la atención al cliente.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Preguntas, reclamos, cambios y garantías. Si no lo tenés pensado, se te come el tiempo y la reputación. Es parte del negocio.\nEN PANTALLA: Vos a cámara, directo, como charlando.\n\n[CIERRE] ¿Qué es lo que más les cuesta de vender?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nLo que nadie te cuenta de vender productos importados: la atención al cliente.\n\n¿Qué es lo que más les cuesta de vender?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Lun 4/1",
+     "titulo": "Si no acordaste qué pasa con los productos fallados, los pagás vos.",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "fecha": "2027-01-04",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Cómo no te caguen · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «¿Y LOS FALLADOS?»\n\n[0-3 s · GANCHO] Si no acordaste qué pasa con los productos fallados, los pagás vos.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Antes de cerrar, escribí qué porcentaje de fallas se acepta y qué hace el proveedor: repone, descuenta o manda extras. Después de pagar, ya no hay charla.\nEN PANTALLA: Vos a cámara, texto grande. Si podés, una captura o un objeto que ilustre.\n\n[CIERRE] ¿Qué porcentaje de fallados les vino en su última compra?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nSi no acordaste qué pasa con los productos fallados, los pagás vos.\n\n¿Qué porcentaje de fallados les vino en su última compra?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Lun 4/1",
+     "titulo": "EE.UU. les dijo a los barcos que no crucen Ormuz",
+     "para": "Graciela",
+     "pilar": "Noticias · Valor",
+     "fecha": "2027-01-04",
+     "guion": "GANCHO (2 s): EE.UU. les dijo a los barcos que no crucen el paso por donde sale el petróleo del Golfo.\n\n1. Según Bloomberg, EE.UU. aconsejó a los armadores no transitar el estrecho de Ormuz y suspendió su apoyo de seguridad, sin fecha de vuelta. (En pantalla: \"NO CRUCEN\")\n2. A fines de diciembre cruzaban unos 39 buques por día con ese apoyo. (En pantalla: 39 barcos/día)\n3. Pero además Irán prohibió desde el sábado 2/1 que los petroleros atraquen en terminales del Golfo y del golfo de Omán. (En pantalla: prohibido atracar)\n4. Por lo tanto, lo que ya venía complicado se complica más: en la semana al 29/12 pasaban 10,9 millones de barriles por día, casi dos tercios de lo normal según Kpler. (En pantalla: 10,9 M barriles/día)\n\nCIERRE: Si estás por cotizar flete, pedí que te digan hasta cuándo vale el precio y si tiene recargo por combustible (chequear con tu forwarder). ¿Ya te avisaron algún cambio? Contame.\n\nCAPTION: EE.UU. aconsejó no cruzar Ormuz y suspendió el apoyo de seguridad a los barcos; Irán prohibió a los petroleros atracar en el Golfo. Si importás, esto puede tocar tu flete. ¿Te avisaron algún recargo?\n#comex #importar #fletes #argentina\n\nFUENTE: Seoul Economic Daily (Bloomberg) y The National, 2/1/2027."
+    },
+    {
+     "dia": "Mar 5/1",
+     "titulo": "Elegiste al proveedor más barato y te costó el doble.",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "fecha": "2027-01-05",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Error que cuesta plata · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «ELEGISTE POR PRECIO Y PERDISTE»\n\n[0-3 s · GANCHO] Elegiste al proveedor más barato y te costó el doble.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Atrasos, fallados y mala comunicación también cuestan. Compará precio, tiempos, calidad y cómo te contesta. El barato muchas veces sale caro.\nEN PANTALLA: Vos a cámara + la cuenta en pantalla (números grandes).\n\n[CIERRE] ¿Más barato o más confiable?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nElegiste al proveedor más barato y te costó el doble.\n\n¿Más barato o más confiable?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Mar 5/1",
+     "titulo": "Arrancó 2027: bajan retenciones a granos y suben 32,53% las multas de ARCA",
+     "para": "Graciela",
+     "pilar": "Noticias · Práctico",
+     "fecha": "2027-01-05",
+     "guion": "GANCHO: Empezó 2027 con dos cambios: uno alivia al que exporta, el otro castiga al que se olvida de un papel.\n\n1. Bajan las retenciones: maíz y sorgo pasan a 8,25% y girasol a 4,25%. (Texto: maíz 8,25% · girasol 4,25%)\n2. La soja baja de a poco, mes a mes, del 24% actual hasta 21% en diciembre de 2027. (Texto: soja 24% → 21%)\n3. Pero ARCA también subió 32,53% las multas por infracciones formales: declaraciones juradas, regímenes de información y registración. (Texto: multas +32,53%)\n4. Por lo tanto, presentar algo tarde o mal ahora sale más caro. (Texto: el papel tarde, más caro)\n\nMI LECTURA: Lo de las retenciones es para el campo, pero lo de las multas nos toca a todos. Yo arrancaría el año preguntándole al contador qué vence en enero.\n\nCIERRE: Guardalo y mandáselo a quien te lleva los números.\n\nFUENTE: La Nación, 31/12/2026 (RG 5924/2026 de ARCA).\n\nCAPTION: Arrancó 2027: bajan las retenciones a granos y las multas de ARCA por infracciones formales suben 32,53% (RG 5924/2026). Guardalo y mandáselo a quien te lleva los números.\n#comex #arca #exportar #argentina"
+    },
+    {
+     "dia": "Mié 6/1",
+     "titulo": "Si es tu primera importación, pedile al proveedor el precio \"puesto en el barco\".",
+     "para": "Tomi",
+     "pilar": "Práctico: qué pedir y qué mirar",
+     "fecha": "2027-01-06",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Práctico: qué pedir y qué mirar · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «PRIMERA VEZ: PEDÍ ESTE PRECIO»\n\n[0-3 s · GANCHO] Si es tu primera importación, pedile al proveedor el precio \"puesto en el barco\".\n\n[3-25 s · LO QUE TENÉS QUE SABER] Se llama FOB: el proveedor se encarga de todo hasta subir la mercadería al barco allá. Vos te ocupás del viaje y de lo de acá. Es la forma más ordenada de arrancar y comparar.\nEN PANTALLA: Vos a cámara + lista en pantalla que aparece de a un punto.\n\n[CIERRE] ¿Qué precio les pasan sus proveedores?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nSi es tu primera importación, pedile al proveedor el precio \"puesto en el barco\".\n\n¿Qué precio les pasan sus proveedores?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Mié 6/1",
+     "titulo": "Mi semana en treinta segundos: trabajo, facultad y contenido.",
+     "para": "Tomi",
+     "pilar": "Mi día a día",
+     "fecha": "2027-01-06",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Mi día a día · Cierre: seguime\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «MI SEMANA EN 30 SEGUNDOS»\n\n[0-3 s · GANCHO] Mi semana en treinta segundos: trabajo, facultad y contenido.\n\n[3-25 s · LO QUE TENÉS QUE SABER] [Clips rápidos]. Lo más difícil: [lo tuyo]. Lo mejor: [lo tuyo].\nEN PANTALLA: Clips rápidos tuyos o vos a cámara.\n\n[CIERRE] Seguime para ver cómo sigue. ¿Cómo fue tu semana?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nMi semana en treinta segundos: trabajo, facultad y contenido.\n\nSeguime para ver cómo sigue. ¿Cómo fue tu semana?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Jue 7/1",
+     "titulo": "A veces conviene pagar más de flete para vender antes.",
+     "para": "Tomi",
+     "pilar": "Opinión",
+     "fecha": "2027-01-07",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Opinión · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «PAGAR MÁS FLETE PARA VENDER ANTES»\n\n[0-3 s · GANCHO] A veces conviene pagar más de flete para vender antes.\n\n[3-25 s · LO QUE TENÉS QUE SABER] El avión es más caro, pero llega en días. Si el producto es chico y deja buen margen, vendés y volvés a comprar mientras otro espera el barco.\nEN PANTALLA: Vos a cámara, directo, como charlando.\n\n[CIERRE] ¿Avión o barco? ¿Qué harían?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nA veces conviene pagar más de flete para vender antes.\n\n¿Avión o barco? ¿Qué harían?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Jue 7/1",
+     "titulo": "Un proveedor con cinco estrellas no siempre es un buen proveedor.",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "fecha": "2027-01-07",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Cómo no te caguen · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «5 ESTRELLAS NO ALCANZAN»\n\n[0-3 s · GANCHO] Un proveedor con cinco estrellas no siempre es un buen proveedor.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Mirá hace cuántos años vende, cuánto vende y pedí referencias de otros clientes. Las estrellas se pueden inflar; los años y los clientes, no.\nEN PANTALLA: Vos a cámara, texto grande. Si podés, una captura o un objeto que ilustre.\n\n[CIERRE] ¿En qué se fijan ustedes para elegir proveedor?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nUn proveedor con cinco estrellas no siempre es un buen proveedor.\n\n¿En qué se fijan ustedes para elegir proveedor?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Vie 8/1",
+     "titulo": "Compraste antes de saber a quién se lo ibas a vender.",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "fecha": "2027-01-08",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Error que cuesta plata · Cierre: escribime\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «¿A QUIÉN SE LO VENDÉS?»\n\n[0-3 s · GANCHO] Compraste antes de saber a quién se lo ibas a vender.\n\n[3-25 s · LO QUE TENÉS QUE SABER] La pregunta número uno no es qué traer: es a quién se lo vendés y por qué te compraría a vos. Si no tenés esa respuesta, no compres todavía.\nEN PANTALLA: Vos a cámara + la cuenta en pantalla (números grandes).\n\n[CIERRE] Si tenés una idea de producto y no sabés si cierra, escribime y hacemos la cuenta.\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nCompraste antes de saber a quién se lo ibas a vender.\n\nSi tenés una idea de producto y no sabés si cierra, escribime y hacemos la cuenta.\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Vie 8/1",
+     "titulo": "Después de retirar tu importación, pedile esto a tu despachante.",
+     "para": "Tomi",
+     "pilar": "Práctico: qué pedir y qué mirar",
+     "fecha": "2027-01-08",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Práctico: qué pedir y qué mirar · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «PEDÍ ESTO DESPUÉS DEL DESPACHO»\n\n[0-3 s · GANCHO] Después de retirar tu importación, pedile esto a tu despachante.\n\n[3-25 s · LO QUE TENÉS QUE SABER] El detalle de todo lo que pagaste: impuestos, gastos y honorarios, línea por línea. Con eso sabés tu costo real por unidad y ponés bien el precio. Sin eso, adivinás.\nEN PANTALLA: Vos a cámara + lista en pantalla que aparece de a un punto.\n\n[CIERRE] ¿Ustedes saben su costo real por unidad?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nDespués de retirar tu importación, pedile esto a tu despachante.\n\n¿Ustedes saben su costo real por unidad?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Sáb 9/1",
+     "titulo": "Busqué utensilios de silicona afuera y en Mercado Libre. Te muestro cuánto queda de verdad.",
+     "para": "Tomi",
+     "pilar": "¿Cuánto deja?",
+     "fecha": "2027-01-09",
+     "guion": "VIDEO RÁPIDO · 20-30 s · ¿Cuánto deja? · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «¿CUÁNTO DEJA?»\n\n[0-3 s · GANCHO] Busqué utensilios de silicona afuera y en Mercado Libre. Te muestro cuánto queda de verdad.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Afuera sale [precio en Alibaba]. Acá se vende a [precio en Mercado Libre]. Le sumo flete, impuestos y comisión en la calculadora y queda [resultado]. Son livianos y de buena rotación, pero lo que toca comida puede necesitar permiso.\nEN PANTALLA: Pantalla dividida: Alibaba / Mercado Libre / calculadora de la web.\n\n[CIERRE] ¿Lo traerías o no?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nBusqué utensilios de silicona afuera y en Mercado Libre. Te muestro cuánto queda de verdad.\n\n¿Lo traerías o no?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Sáb 9/1",
+     "titulo": "Te llega un mensaje: \"tu carga está retenida, pagá acá para liberarla\". Cuidado.",
+     "para": "Tomi",
+     "pilar": "Cómo no te caguen",
+     "fecha": "2027-01-09",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Cómo no te caguen · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «EL MENSAJE FALSO DE LA ADUANA»\n\n[0-3 s · GANCHO] Te llega un mensaje: \"tu carga está retenida, pagá acá para liberarla\". Cuidado.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Hay estafas que se hacen pasar por la aduana o el correo. No pagues por links que te llegan por mensaje: entrá vos a la página oficial o hablá con tu despachante.\nEN PANTALLA: Vos a cámara, texto grande. Si podés, una captura o un objeto que ilustre.\n\n[CIERRE] ¿Les llegó alguna vez un mensaje así?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nTe llega un mensaje: \"tu carga está retenida, pagá acá para liberarla\". Cuidado.\n\n¿Les llegó alguna vez un mensaje así?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Dom 10/1",
+     "titulo": "Calculaste todo justo y apareció un gasto que no esperabas. Y no tenías con qué.",
+     "para": "Tomi",
+     "pilar": "Error que cuesta plata",
+     "fecha": "2027-01-10",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Error que cuesta plata · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «SIN COLCHÓN NO HAY NEGOCIO»\n\n[0-3 s · GANCHO] Calculaste todo justo y apareció un gasto que no esperabas. Y no tenías con qué.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Siempre dejá un colchón para imprevistos [ejemplo: diez o quince por ciento]. En comercio exterior, algo siempre se atrasa o cuesta más.\nEN PANTALLA: Vos a cámara + la cuenta en pantalla (números grandes).\n\n[CIERRE] ¿Dejan colchón o calculan justo?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nCalculaste todo justo y apareció un gasto que no esperabas. Y no tenías con qué.\n\n¿Dejan colchón o calculan justo?\n\n#importar #emprender #negocios #comex #argentina"
+    },
+    {
+     "dia": "Dom 10/1",
+     "titulo": "Todos quieren traer cosas. Casi nadie mira la plata que hay en vender afuera.",
+     "para": "Tomi",
+     "pilar": "Opinión",
+     "fecha": "2027-01-10",
+     "guion": "VIDEO RÁPIDO · 20-30 s · Opinión · Cierre: debate\nSe graba en una toma o dos: hablás como a un amigo, sin explicar de más.\nTEXTO GRANDE EN PANTALLA (0-3 s): «LA PLATA QUE NADIE MIRA»\n\n[0-3 s · GANCHO] Todos quieren traer cosas. Casi nadie mira la plata que hay en vender afuera.\n\n[3-25 s · LO QUE TENÉS QUE SABER] Si hacés algo acá, como ropa, diseño o comida, venderlo afuera hoy es más fácil que antes. Y cobrás en dólares.\nEN PANTALLA: Vos a cámara, directo, como charlando.\n\n[CIERRE] ¿Qué producto argentino venderían afuera?\n\nEDICIÓN: cortes rápidos y subtítulos. Lo que está entre [corchetes] lo completás vos (2 minutos de búsqueda o tu dato real); si es un ejemplo, decí que es un ejemplo.\n\nCAPTION:\nTodos quieren traer cosas. Casi nadie mira la plata que hay en vender afuera.\n\n¿Qué producto argentino venderían afuera?\n\n#importar #emprender #negocios #comex #argentina"
+    }
+   ],
+   "carruseles": [
+    {
+     "titulo": "Los fallados: qué acordar antes de pagar",
+     "pilar": "Práctico",
+     "destacada": "Empezá acá",
+     "slides": [
+      "Portada: foto real de una caja abierta con un producto + \"Si no acordaste los *fallados*, los pagás vos\"",
+      "En cualquier pedido grande *algo llega fallado*. La pregunta es quién se hace cargo.",
+      "1. Porcentaje: acordá por escrito *cuántos fallados se aceptan* en el pedido.",
+      "2. Prueba: definí cómo los vas a demostrar: *fotos y video* al abrir las cajas.",
+      "3. Solución: reposición en el próximo pedido, *descuento* o devolución de plata.",
+      "4. Plazo: hasta cuándo podés reclamar después de *recibir la carga*.",
+      "Todo esto va *antes de pagar el saldo*. Después ya no tenés con qué negociar.",
+      "Más cosas para pedir por escrito, en mi web. *Link en mi bio*."
+     ],
+     "caption": "Los fallados no son mala suerte: son parte de importar. Lo que cambia es si lo acordaste antes. Cuatro puntos para poner por escrito. Guardalo. Link en mi bio."
+    },
+    {
+     "titulo": "El mensaje falso de la aduana",
+     "pilar": "Cómo no te caguen",
+     "destacada": "Preguntas",
+     "slides": [
+      "Portada: foto real de tu celu con un mensaje + \"*Tu carga está retenida*, pagá acá\"",
+      "Es una de las estafas más comunes cuando *esperás un paquete* de afuera.",
+      "1. Urgencia: te apuran con *\"pagá hoy o se pierde\"*.",
+      "2. Link raro: te mandan a pagar a una página que *no es oficial*.",
+      "3. Datos: te piden la *tarjeta o tu clave* por mensaje.",
+      "Qué hacer: no toques el link y *consultá por los canales oficiales* o con tu despachante.",
+      "Si ya pagaste, *avisá a tu banco* lo antes posible.",
+      "¿Te llegó uno así? Contame en comentarios. Más en mi web, *link en mi bio*."
+     ],
+     "caption": "\"Tu carga está retenida, pagá acá para liberarla.\" Si te llega este mensaje, frená. Tres señales de que es estafa y qué hacer. Compartilo con quien esté esperando un paquete."
+    },
+    {
+     "titulo": "Ormuz: por qué te importa si importás",
+     "pilar": "Valor",
+     "destacada": "Noticias",
+     "slides": [
+      "Portada: foto real tuya con el mapa en el celu + \"Un paso de agua que te puede *subir el flete*\"",
+      "Ormuz es el estrecho por donde sale *gran parte del petróleo* del Golfo.",
+      "1. EE.UU. aconsejó a los barcos *no cruzarlo* y suspendió su apoyo de seguridad.",
+      "2. Irán prohibió a los petroleros *atracar en terminales* del Golfo.",
+      "3. En la semana al 29/12 pasaban *10,9 millones de barriles* por día, casi dos tercios de lo normal.",
+      "Por lo tanto, el combustible de los barcos puede subir, y con él *los recargos* (chequear).",
+      "Lo que podés hacer: pedí que tu cotización diga *hasta cuándo vale*.",
+      "Las noticias del día, traducidas, en mi web. *Link en mi bio*."
+     ],
+     "caption": "Lo que pasa en Ormuz parece lejos, pero el combustible de los barcos es parte de lo que pagás de flete. Te lo explico en 8 slides. Noticias del día en el link de mi bio."
+    }
+   ],
+   "stories": [
+    {
+     "titulo": "Lunes: arranca la semana con Ormuz",
+     "detalle": "Story con la noticia de Ormuz y encuesta \"¿Te avisaron algún recargo de flete? Sí / No / No importo todavía\"."
+    },
+    {
+     "titulo": "Martes: serie USD 1.000",
+     "detalle": "Recordatorio a la tarde: \"Hoy 21:30, capítulo 8: ¿a cuánto lo vendería?\" con sticker de cuenta regresiva."
+    },
+    {
+     "titulo": "Miércoles: mi semana",
+     "detalle": "Detrás de escena de la tanda del miércoles, enganchado con el video \"mi semana en 30 segundos\"."
+    },
+    {
+     "titulo": "Jueves: quiz de estafas",
+     "detalle": "Quiz \"¿Cuál de estos mensajes es falso?\" con dos capturas inventadas por vos (marcadas como ejemplo). Linkeá el carrusel del mensaje falso."
+    },
+    {
+     "titulo": "Viernes: caja de fallados",
+     "detalle": "Caja \"¿Te llegó algo fallado alguna vez? ¿Qué hiciste?\". Las mejores respuestas, anónimas, para un video."
+    },
+    {
+     "titulo": "Sábado: slider silicona",
+     "detalle": "Slider \"¿Cuánto creés que deja un utensilio de silicona?\" enganchado con el video del día."
+    },
+    {
+     "titulo": "Domingo: la plata de vender",
+     "detalle": "Story a cámara de 15 s: \"¿Vos venderías productos de otros antes de importar?\" y encuesta."
+    }
+   ],
+   "perfil": [
+    {
+     "titulo": "Subtítulos automáticos activados",
+     "detalle": "Revisá que en Instagram (Configuración > Accesibilidad > Subtítulos) y en TikTok estén activados los subtítulos automáticos, además de los que quemás en el video. Mucha gente mira sin sonido."
+    },
+    {
+     "titulo": "Un Reel en colaboración",
+     "detalle": "La próxima vez que grabes con alguien del rubro, usá la función Colaboración de Instagram con esa persona (si acepta): sale en los dos perfiles y te ve gente nueva. Todavía no hay métricas cargadas en el Centro: subí las de diciembre y ajustamos con números."
     }
    ]
   }
